@@ -226,6 +226,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <title>${esc(safeTitle)}</title>
   <meta name="description" content="${esc(safeDesc)}" />
   <meta name="robots" content="index, follow" />
+  ${route === '/' ? '<meta name="msvalidate.01" content="281FBE3A6F63B8A37F0A1A50ADAB821E" />' : ''}
   <link rel="canonical" href="${esc(canonical)}" />
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
