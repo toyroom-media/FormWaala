@@ -201,8 +201,14 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     const limit = 62 - brand.length - 1;
     // Keep distinguishing text after "—" when the base has a real identifier (e.g. "IDBI Jobs 2026 — 1100 JAM")
     const stripped = base.replace(/\s+[—–]\s+(?:Dates|Pattern|Benefits|Free).*$/i, '').trim();
-    const target = stripped.length >= 10 ? stripped : base;
-    if (target.length + brand.length <= 62) return `${target}${brand}`;
+    const candidates = [
+      stripped,
+      stripped.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim(),
+      stripped.split(/\s+\/\s+/)[0].trim(),
+    ].filter(c => c.length >= 12);
+    const fit = candidates.find(c => c.length + brand.length <= 62);
+    if (fit) return `${fit}${brand}`;
+    const target = candidates[0] || base;
     const cut = target.slice(0, limit).replace(/\s+\S*$/, '').trim();
     return `${cut || target.slice(0, limit)}…${brand}`;
   })();
@@ -642,8 +648,18 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         a_hi: `${j.official_url}`,
       },
     ];
-    const jobSpecsHtml = exam && Array.isArray(exam.upload_specs) && exam.upload_specs.length
+    const jobSpecsHtml = j.tag === 'Result'
       ? `<section id="selection" class="fw-card" style="margin-bottom:1.25rem;">
+          <h2 class="fw-h2" style="margin-bottom:0.5rem;">${esc(j.board)} Scorecard &amp; Merit Check</h2>
+          <p style="font-size:0.9375rem;color:#334155;">Keep Roll Number / Registration ID and Date of Birth ready to download cut-offs, merit lists, or response sheets on <a href="${esc(j.official_url)}" target="_blank" rel="noopener noreferrer" class="fw-link">${esc(jobHost)} ↗</a>.</p>
+        </section>`
+      : j.tag === 'Admit Card'
+        ? `<section id="selection" class="fw-card" style="margin-bottom:1.25rem;">
+          <h2 class="fw-h2" style="margin-bottom:0.5rem;">${esc(j.board)} Hall Ticket Checklist</h2>
+          <p style="font-size:0.9375rem;color:#334155;">Print the call letter on A4 paper, verify exam city/shift timing, and carry an original photo ID matching your ${esc(jobHost)} application.</p>
+        </section>`
+        : exam && Array.isArray(exam.upload_specs) && exam.upload_specs.length
+          ? `<section id="selection" class="fw-card" style="margin-bottom:1.25rem;">
           <h2 class="fw-h2" style="margin-bottom:0.5rem;">${esc(exam.short_code)} — ${esc(exam.conducting_body)}</h2>
           <p style="font-size:0.875rem;color:#475569;margin-bottom:0.65rem;">${esc(j.title_en)} (${esc(j.vacancies)}) · ${esc(jobHost)}</p>
           <div class="fw-table-wrap">
@@ -653,7 +669,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
             </table>
           </div>
         </section>`
-      : `<section id="selection" class="fw-card" style="margin-bottom:1.25rem;">
+          : `<section id="selection" class="fw-card" style="margin-bottom:1.25rem;">
           <h2 class="fw-h2" style="margin-bottom:0.5rem;">${esc(j.board)} — ${esc(j.qualification)} (${esc(j.tag)})</h2>
           <p style="font-size:0.9375rem;color:#334155;">${esc(j.eligibility_en)} ${esc(j.vacancies)} · ${esc(j.fee_en)} · ${esc(jobHost)}</p>
         </section>`;
@@ -676,14 +692,14 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
       </div>
 
-      <div class="fw-pill-strip" style="margin-bottom:1.25rem;" aria-label="Jump to section">
+      <nav class="fw-pill-strip" style="margin-bottom:1.25rem;" aria-label="Jump to section">
         <a href="#dates" class="fw-chip" data-en="Important Dates" data-hi="प्रमुख तिथियाँ">Important Dates</a>
         <a href="#eligibility" class="fw-chip" data-en="Fee & Eligibility" data-hi="शुल्क व पात्रता">Fee &amp; Eligibility</a>
         <a href="#selection" class="fw-chip" data-en="Selection Process" data-hi="चयन प्रक्रिया">Selection Process</a>
         <a href="#how-to-apply" class="fw-chip" data-en="How to Apply" data-hi="आवेदन कैसे करें">How to Apply</a>
         <a href="#important-links" class="fw-chip" data-en="Important Links" data-hi="महत्वपूर्ण लिंक">Important Links</a>
         <a href="#faqs" class="fw-chip" data-en="FAQs" data-hi="सवाल-जवाब">FAQs</a>
-      </div>
+      </nav>
 
       <div id="dates" class="fw-grid-2" style="margin-bottom:1.25rem;">
         <div class="fw-table-wrap">
@@ -1359,10 +1375,10 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         a_hi: sc.benefits_hi.slice(0, 2).join(' '),
       },
       {
-        q_en: `Who qualifies & which papers are needed for ${sc.title_en}?`,
-        a_en: `${sc.eligibility_en[0] || ''} Papers: ${sc.docs_en.join(', ')}.`,
-        q_hi: `इस योजना के लिए कौन से दस्तावेज़ चाहिए?`,
-        a_hi: sc.docs_hi.join(', '),
+        q_en: `Who qualifies for ${sc.title_en}?`,
+        a_en: `${sc.eligibility_en[0] || ''} Keep ${sc.docs_en.length} required papers ready for ${scHost}.`,
+        q_hi: `${sc.title_hi} के लिए कौन पात्र है?`,
+        a_hi: sc.eligibility_hi[0] || sc.docs_hi.join(', '),
       },
     ];
     const schemeMetaBlock = `<section class="fw-card" style="margin-bottom:1.25rem;">
@@ -1974,22 +1990,22 @@ if (COMPARE.length > 0) {
         </div>
       </section>
 
-      <section>
-        <h2 class="fw-h2" style="margin-bottom:0.75rem;">More Comparisons</h2>
+      <nav aria-label="More comparisons">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;">More Guides</h2>
         <div class="fw-grid-3">
           ${others.map(o => `<a href="/compare/${o.slug}/" class="fw-card fw-card-hub">
-            <h3 class="fw-card-title">${esc(o.title)}</h3>
-            <span class="fw-link">Compare →</span>
+            <h3 class="fw-card-title">${esc(o.short_label || o.title)}</h3>
+            <span class="fw-link">Open →</span>
           </a>`).join('')}
         </div>
-      </section>
+      </nav>
     `;
     writeFile(
       `compare/${c.slug}/index.html`,
       pageShell({
         route: `/compare/${c.slug}/`,
         nav: 'compare',
-        title: `${c.title} | FormWaala`,
+        title: `${c.seo_title || c.title} | FormWaala`,
         description: c.summary,
         jsonLd: {
           '@context': 'https://schema.org',

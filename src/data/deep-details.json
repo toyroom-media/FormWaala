@@ -849,6 +849,358 @@
         ]
       ],
       "note": "DEPR and DSIM streams require specialized Master’s degrees in Economics or Statistics."
+    },
+    "rrb-ntpc-group-d-result-portal": {
+      "heading": "How to Check Zonal RRB Result PDFs",
+      "headers": [
+        "Step",
+        "What You Need"
+      ],
+      "rows": [
+        [
+          "Select Your Zone",
+          "Open only your applied RRB regional portal (Ajmer, Patna, Secunderabad, etc.)"
+        ],
+        [
+          "Merit List PDF",
+          "Search Roll Number with Ctrl+F in CBT-1 / CBT-2 shortlist PDF"
+        ],
+        [
+          "Scorecard Login",
+          "Registration Number + Date of Birth (shows normalized score & raw marks)"
+        ],
+        [
+          "Next Stage",
+          "Shortlisted candidates advance to CBT-2, CBAT/Typing, PET, or DV"
+        ],
+        [
+          "Fee",
+          "₹0 free download across all official railway board portals"
+        ]
+      ],
+      "note": "Never pay third-party sites for Railway merit lists; keep your original admit card until medical exam."
+    },
+    "sbi-po-clerk-result-portal": {
+      "heading": "SBI Result & Scorecard Checklist",
+      "headers": [
+        "Stage",
+        "Output Published on sbi.co.in"
+      ],
+      "rows": [
+        [
+          "Prelims Result",
+          "Qualifying status, sectional/overall marks & category cutoff"
+        ],
+        [
+          "Mains Result",
+          "Roll-number PDF of candidates shortlisted for Interview / LPT"
+        ],
+        [
+          "Final Allotment",
+          "Combined merit (Mains + Interview/GE) & Circle allocation"
+        ],
+        [
+          "Credentials",
+          "Registration/Roll Number + Date of Birth / Password"
+        ],
+        [
+          "LPT Note",
+          "Junior Associate (Clerk) verifies regional language proficiency"
+        ]
+      ],
+      "note": "Save downloaded scorecards immediately because SBI archive links expire shortly after each cycle."
+    },
+    "pnb-jobs-2026-apply-online-for-5138-apprentice-posts": {
+      "heading": "PNB Apprentice Application Guide",
+      "headers": [
+        "Item",
+        "Guidance"
+      ],
+      "rows": [
+        [
+          "Apprenticeship Act",
+          "Registration typically runs via NATS / BFSI portal as cited in notice"
+        ],
+        [
+          "Local Language",
+          "Select state/district whose local official language you read & write"
+        ],
+        [
+          "Selection Flow",
+          "Online objective test, document verification & local language check"
+        ],
+        [
+          "Stipend & Tenure",
+          "Fixed 1-year training engagement (check official PNB PDF for exact circle stipend)"
+        ],
+        [
+          "Documents",
+          "Graduation marksheet, Aadhaar, PAN & category certificate if claiming relaxation"
+        ]
+      ],
+      "note": "Apprenticeship training is distinct from regular permanent bank clerk/PO employment."
+    },
+    "ntpc-jobs-2026-apply-online-for-08-senior-manager-engineer-green": {
+      "heading": "NTPC Experienced Engineer Checklist",
+      "headers": [
+        "Area",
+        "Verify Before Submitting"
+      ],
+      "rows": [
+        [
+          "Discipline Match",
+          "Confirm exact B.E./B.Tech specialization matches the notified branch"
+        ],
+        [
+          "Post-Qualification Exp",
+          "Count relevant full-time executive/renewable-energy experience up to cutoff"
+        ],
+        [
+          "NOC Requirement",
+          "PSU/Govt employees need a No Objection Certificate at interview stage"
+        ],
+        [
+          "Shortlisting",
+          "Screening based on experience profile, written test (if notified) & interview"
+        ],
+        [
+          "Upload Limits",
+          "Keep degree, experience letters & photo/sign JPGs ready before starting"
+        ]
+      ],
+      "note": "Always download the complete advertisement PDF on careers.ntpc.co.in to verify pay band & service terms."
+    },
+    "apply-for-ssc-cgl-2025-staff-selection-commission-govt-job-alert": {
+      "heading": "SSC CGL Tier-I & Tier-II Snapshot",
+      "headers": [
+        "Tier / Module",
+        "Format"
+      ],
+      "rows": [
+        [
+          "Tier-I (Qualifying)",
+          "100 MCQs · 200 marks · 60 min (0.50 negative marking)"
+        ],
+        [
+          "Tier-II Paper-I",
+          "Math, Reasoning, English, GA, Computer Knowledge + DEST Typing"
+        ],
+        [
+          "Special Papers",
+          "Paper-II (Statistics for JSO) & optional specialist streams per notice"
+        ],
+        [
+          "Photo & Sign Rule",
+          "Live webcam capture inside ssc.gov.in + JPG signature (10–20 KB)"
+        ],
+        [
+          "OTR Account",
+          "Single One-Time Registration ID valid across SSC recruitments"
+        ]
+      ],
+      "note": "Check post-preference cutoff dates closely—physical standards apply to Inspector/CBI/CBN posts."
+    },
+    "manuu-jobs-2026-apply-online-for-11-professor-associate-professo": {
+      "heading": "University Faculty Application Check",
+      "headers": [
+        "Checklist Item",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Portal Format",
+          "Usually submitted through CU-Chayan / official university recruitment portal"
+        ],
+        [
+          "API / Research Score",
+          "Prepare UGC-compliant peer-reviewed publication & Ph.D. supervision record"
+        ],
+        [
+          "Hard Copy Rule",
+          "Verify whether signed printout + enclosures must reach registrar by post"
+        ],
+        [
+          "Interview Basis",
+          "Shortlisting follows Academic Score screening & selection committee interview"
+        ],
+        [
+          "Category / NOC",
+          "Attach current OBC-NCL/EWS certificate & employer NOC if employed"
+        ]
+      ],
+      "note": "Verify Urdu/subject-specific proficiency norms inside the official Maulana Azad National Urdu University PDF."
+    },
+    "apmip-recruitment-2026": {
+      "heading": "AP Micro Irrigation Notice Check",
+      "headers": [
+        "Verification Point",
+        "Action"
+      ],
+      "rows": [
+        [
+          "Recruiting Office",
+          "District / State APMIP Horticulture wing under AP Government"
+        ],
+        [
+          "Engagement Type",
+          "Confirm regular vs contractual/outsourcing tenure in official PDF"
+        ],
+        [
+          "Qualification Proof",
+          "B.Sc Agriculture / Horticulture / Diploma / Degree as notified"
+        ],
+        [
+          "Local Status",
+          "Keep AP study certificates (Classes 4–10) for local district zone quota"
+        ],
+        [
+          "Application Mode",
+          "Submit strictly via official APMIP/district portal or notified address"
+        ]
+      ],
+      "note": "Never transfer processing fees to personal UPI IDs; verify district collectorate notification PDFs."
+    },
+    "ttd-recruitment-2026": {
+      "heading": "TTD Tirupati Application Checklist",
+      "headers": [
+        "Check",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Authority",
+          "Tirumala Tirupati Devasthanams (official TTD recruitment portal)"
+        ],
+        [
+          "Post Stream",
+          "Confirm religious/traditional, medical, engineering, or administrative cadre"
+        ],
+        [
+          "Age & Reservation",
+          "Apply standard Andhra Pradesh / TTD bylaws age relaxations"
+        ],
+        [
+          "Required Records",
+          "Community, study/residence, and specialized experience certificates"
+        ],
+        [
+          "Scam Alert",
+          "TTD publishes genuine notifications strictly on its official website"
+        ]
+      ],
+      "note": "Check exact syllabus, written exam center city, and document scrutiny dates inside the official PDF."
+    },
+    "apcrda-recruitment-2026": {
+      "heading": "APCRDA Recruitment Quick Check",
+      "headers": [
+        "Point",
+        "What to Confirm"
+      ],
+      "rows": [
+        [
+          "Authority",
+          "Andhra Pradesh Capital Region Development Authority (Amaravati)"
+        ],
+        [
+          "Role Category",
+          "Urban planning, civil engineering, GIS, legal, finance, or support cadre"
+        ],
+        [
+          "Tenure Terms",
+          "Check deputation, contract, or regular appointment clause in notice"
+        ],
+        [
+          "Submission Window",
+          "Verify online form close time and envelope/postal deadlines if offline"
+        ],
+        [
+          "Upload Prep",
+          "Keep merged resume, degree proof, and experience PDF clean under portal limit"
+        ]
+      ],
+      "note": "Shortlisted profiles are contacted via official APCRDA email/website notices only."
+    },
+    "svims-recruitment-2026": {
+      "heading": "SVIMS Tirupati Medical/Staff Check",
+      "headers": [
+        "Requirement",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Institute",
+          "Sri Venkateswara Institute of Medical Sciences (Tirupati, AP)"
+        ],
+        [
+          "Registration Proof",
+          "Valid AP Medical / Nursing / Paramedical Council registration where needed"
+        ],
+        [
+          "Experience Letters",
+          "Hospital/teaching bed-strength experience on official letterhead"
+        ],
+        [
+          "Interview / Walk-In",
+          "Check exact venue, reporting time & original folder checklist"
+        ],
+        [
+          "Fee Mode",
+          "Verify authorized DD / SBI Collect / official payment gateway instructions"
+        ]
+      ],
+      "note": "Bring self-attested Xerox copies plus originals of all academic and council certificates."
+    },
+    "slsmpc-recruitment-2026": {
+      "heading": "SLSMPC Application & Verification Check",
+      "headers": [
+        "Check",
+        "Guidance"
+      ],
+      "rows": [
+        [
+          "Recruiting Wing",
+          "State Level Recruitment / Procurement & Administrative wing"
+        ],
+        [
+          "Service Terms",
+          "Confirm regular vs contractual posting window inside official PDF"
+        ],
+        [
+          "Eligibility Proof",
+          "Academic degree, regional language & local residence certificates"
+        ],
+        [
+          "Fee & Scam Check",
+          "Pay strictly through authorized treasury/gateway listed in notice"
+        ]
+      ],
+      "note": "Keep scanned certificates and recent passport photo ready in PDF/JPG before starting registration."
+    },
+    "tghc-recruitment-2026": {
+      "heading": "Telangana High Court (TGHC) Quick Check",
+      "headers": [
+        "Parameter",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Official Portal",
+          "tshc.gov.in (Telangana High Court Recruitment wing)"
+        ],
+        [
+          "Cadres",
+          "Junior Assistant, Typist, Stenographer, Office Subordinate, Driver & Process Server"
+        ],
+        [
+          "Selection Stages",
+          "CBT / OMR written test, skill/typing or driving test (post-specific) & DV"
+        ],
+        [
+          "Local Quota",
+          "Keep Telangana Class 4–10 study certificates for zonal reservation"
+        ]
+      ],
+      "note": "Verify exact post-wise hall ticket and district court allotment notices exclusively on tshc.gov.in."
     }
   },
   "exams": {
@@ -1532,6 +1884,126 @@
         ]
       ],
       "note": "Final merit normalizes Mains (250) to 75 marks + Group/Interview (50) to 25 marks (Total: 100)."
+    },
+    "uptet": {
+      "heading": "UPTET Paper-I vs Paper-II Structure",
+      "headers": [
+        "Section",
+        "Questions & Marks"
+      ],
+      "rows": [
+        [
+          "Paper-I (Classes 1–5)",
+          "CDP (30) · Hindi (30) · Lang-II (30) · Math (30) · EVS (30) = 150 marks"
+        ],
+        [
+          "Paper-II (Classes 6–8)",
+          "CDP (30) · Hindi (30) · Lang-II (30) · Math+Science or Social Studies (60)"
+        ],
+        [
+          "Qualifying Marks",
+          "General: 90/150 (60%) · OBC/SC/ST/PwD: 82/150 (55%)"
+        ],
+        [
+          "Negative Marking",
+          "None (pen-and-paper OMR test)"
+        ],
+        [
+          "Certificate Validity",
+          "Lifetime (as per NCTE/UPESSC guidelines)"
+        ]
+      ],
+      "note": "Conducted in Uttar Pradesh; keep D.El.Ed / B.Ed mark sheet & final year proof ready during DV."
+    },
+    "reet-rajasthan": {
+      "heading": "REET Level-1 & Level-2 Pattern",
+      "headers": [
+        "Component",
+        "Format & Rules"
+      ],
+      "rows": [
+        [
+          "Level-1 (Classes 1–5)",
+          "150 MCQs · 150 marks · 2 hrs 30 min (CDP, Lang I & II, Math, EVS)"
+        ],
+        [
+          "Level-2 (Classes 6–8)",
+          "150 MCQs · 150 marks (Math/Science or Social Science = 60 marks)"
+        ],
+        [
+          "Pass Marks (General)",
+          "60% (90 marks); relaxed slabs for TSP/SC/ST/OBC/EWS per RBSE"
+        ],
+        [
+          "Negative Marking",
+          "No negative marking in eligibility exam"
+        ],
+        [
+          "Validity",
+          "Lifetime eligibility certificate issued by RBSE Ajmer"
+        ]
+      ],
+      "note": "Separate Rajasthan Grade-III main recruitment exam (RSMSSB) follows REET qualification."
+    },
+    "mptet-varg": {
+      "heading": "MP TET Varg 1, 2 & 3 Overview",
+      "headers": [
+        "Cadre",
+        "Subjects & Stage"
+      ],
+      "rows": [
+        [
+          "Varg-3 (Primary 1–5)",
+          "150 MCQs (CDP, Hindi, Lang-II, Math, EVS) · CBT mode"
+        ],
+        [
+          "Varg-2 (Middle 6–8)",
+          "Qualifying + Subject Selection Test via MP ESB"
+        ],
+        [
+          "Varg-1 (Higher 9–12)",
+          "Postgraduate core subject paper + Pedagogy/GA"
+        ],
+        [
+          "Pass Cutoff",
+          "UR: 60% (90/150) · Reserved MP domicile: 50% (75/150)"
+        ],
+        [
+          "Conducting Board",
+          "MP Employees Selection Board (esb.mp.gov.in)"
+        ]
+      ],
+      "note": "Bhopal MP ESB uses Aadhaar-linked e-KYC verification for hall ticket biometric entry."
+    },
+    "htet-haryana": {
+      "heading": "HTET Levels 1, 2 & 3 Breakdown",
+      "headers": [
+        "Level",
+        "Target Post & Pattern"
+      ],
+      "rows": [
+        [
+          "Level-1 (PRT)",
+          "Primary Teacher (Classes 1–5) · 150 MCQs · 150 min"
+        ],
+        [
+          "Level-2 (TGT)",
+          "Trained Graduate Teacher (Classes 6–8) · 60 subject MCQs"
+        ],
+        [
+          "Level-3 (PGT)",
+          "Post Graduate Teacher (Classes 9–12) · Master’s subject core"
+        ],
+        [
+          "Haryana GK Section",
+          "10 dedicated marks inside General Studies (30 marks block)"
+        ],
+        [
+          "Qualifying Score",
+          "UR: 90/150 (60%) · SC/PH (Haryana): 82/150 (55%)"
+        ]
+      ],
+      "note": "BSEH Bhiwani mandates iris/thumb biometric verification post-exam before issuing final pass certificates."
     }
   },
   "schemes": {

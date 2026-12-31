@@ -2,6 +2,8 @@
   {
     "slug": "ilovepdf-alternative-on-device",
     "type": "Alternatives",
+    "short_label": "iLovePDF Alternatives",
+    "seo_title": "Free On-Device iLovePDF Alternatives",
     "title": "Free On-Device iLovePDF & Smallpdf Alternatives (2026)",
     "summary": "Compare privacy-first browser PDF tools that never upload Aadhaar, PAN, or marksheets to cloud servers.",
     "updated": "2026-12-31",
@@ -42,6 +44,8 @@
   {
     "slug": "sarkari-result-alternative",
     "type": "Alternatives",
+    "short_label": "Sarkari Result Alternatives",
+    "seo_title": "Clean Sarkari Result Alternatives",
     "title": "Clean Sarkari Result Alternatives (EN/HI + Built-In Tools)",
     "summary": "Compare modern, ad-light Indian govt job portals with official .gov.in links, bilingual support, and built-in photo/PDF resizers.",
     "updated": "2026-12-31",
@@ -81,6 +85,8 @@
   {
     "slug": "best-govt-exam-photo-resizers-india",
     "type": "Roundup",
+    "short_label": "Exam Photo Resizers",
+    "seo_title": "Best Exam Photo & Sign Resizers India",
     "title": "Best Free Govt Exam Photo & Signature Resizers (India 2026)",
     "summary": "Ranked overview of browser tools for resizing SSC, UPSC, RRB, IBPS, NEET, and PAN photos & signatures without blur or login.",
     "updated": "2026-12-31",
@@ -119,6 +125,8 @@
   {
     "slug": "free-pdf-compressor-comparison",
     "type": "Comparison",
+    "short_label": "PDF Compressors",
+    "seo_title": "Compress PDF Below 200KB: Local vs Cloud",
     "title": "Compress PDF Below 200KB: Local vs Cloud Tools Compared",
     "summary": "Side-by-side comparison of browser-based local PDF compression vs server-upload PDF compressors for govt forms and KYC docs.",
     "updated": "2026-12-31",
