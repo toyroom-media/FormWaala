@@ -73,10 +73,24 @@ const esc = v =>
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
 
+const minifyHtml = (html) => {
+  const saved = [];
+  const masked = String(html).replace(/<(script|style|pre|textarea)\b[^>]*>[\s\S]*?<\/\1>/gi, (m) => {
+    saved.push(m);
+    return `\u0000__SAVED_${saved.length - 1}__\u0000`;
+  });
+  return masked
+    .replace(/<!--(?!\[if)[\s\S]*?-->/g, '')
+    .replace(/>\s+</g, '><')
+    .trim()
+    .replace(/\u0000__SAVED_(\d+)__\u0000/g, (_, i) => saved[Number(i)]);
+};
+
 const writeFile = (rel, content) => {
   const full = path.join(ROOT, rel);
   fs.mkdirSync(path.dirname(full), { recursive: true });
-  fs.writeFileSync(full, content, 'utf8');
+  const out = rel.endsWith('.html') ? minifyHtml(content) : content;
+  fs.writeFileSync(full, out, 'utf8');
 };
 
 const bi = (en, hi, tag = 'span', extra = '') =>
@@ -139,39 +153,57 @@ function statusBadge(status) {
 function pageShell({ route, nav, title, description, jsonLd, body, extraScripts = '', dataTool = '' }) {
   const canonical = `${SITE_URL}${route}`;
   const navCurr = key => (nav === key ? ' aria-current="page"' : '');
+  const safeTitle = (() => {
+    const raw = String(title || 'FormWaala').replace(/\s+/g, ' ').trim();
+    if (raw.length <= 62) return raw;
+    const brand = ' | FormWaala';
+    const base = raw.endsWith(brand) ? raw.slice(0, -brand.length) : raw;
+    const limit = 62 - brand.length - 1;
+    // Keep distinguishing text after "—" when the base has a real identifier (e.g. "IDBI Jobs 2026 — 1100 JAM")
+    const stripped = base.replace(/\s+[—–]\s+(?:Dates|Pattern|Benefits|Free).*$/i, '').trim();
+    const target = stripped.length >= 10 ? stripped : base;
+    if (target.length + brand.length <= 62) return `${target}${brand}`;
+    const cut = target.slice(0, limit).replace(/\s+\S*$/, '').trim();
+    return `${cut || target.slice(0, limit)}…${brand}`;
+  })();
+  const safeDesc = (() => {
+    let raw = String(description || '').replace(/\s+/g, ' ').trim();
+    if (raw.length < 110) {
+      raw = `${raw} Free, fast, bilingual (EN/HI) utility on FormWaala — no login, no uploads, always linking official .gov.in portals.`.trim();
+    }
+    if (raw.length <= 155) return raw;
+    const cut = raw.slice(0, 152).replace(/\s+\S*$/, '').trim();
+    return `${cut}…`;
+  })();
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="light" />
-  <meta name="theme-color" content="#1D4ED8" />
-  <title>${esc(title)}</title>
-  <meta name="description" content="${esc(description)}" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#2563EB" />
+  <title>${esc(safeTitle)}</title>
+  <meta name="description" content="${esc(safeDesc)}" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="${esc(canonical)}" />
-  <link rel="manifest" href="/manifest.json" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="FormWaala" />
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <meta name="theme-color" content="#2563EB" />
   <meta name="apple-mobile-web-app-title" content="FormWaala" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="FormWaala" />
-  <meta property="og:title" content="${esc(title)}" />
-  <meta property="og:description" content="${esc(description)}" />
+  <meta property="og:title" content="${esc(safeTitle)}" />
+  <meta property="og:description" content="${esc(safeDesc)}" />
   <meta property="og:url" content="${esc(canonical)}" />
   <meta property="og:image" content="${SITE_URL}/og-default.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="FormWaala — Indian Govt Jobs, Exams, Schemes & 30 Free On-Device Tools" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="${esc(title)}" />
-  <meta name="twitter:description" content="${esc(description)}" />
+  <meta name="twitter:title" content="${esc(safeTitle)}" />
+  <meta name="twitter:description" content="${esc(safeDesc)}" />
   <meta name="twitter:image" content="${SITE_URL}/og-default.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -984,7 +1016,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           return `<a href="/tools/${t.id}/" data-filter-item data-fgroup="${esc(grp)}" data-fsearch="${esc(`${t.en.title} ${t.hi.title} ${t.en.desc} ${t.kw} ${grp}`)}" class="fw-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.75rem;">
             <div style="display:flex;flex-direction:column;gap:0.4rem;">
               <span class="fw-badge fw-badge-slate" style="width:fit-content;" data-en="${esc(grp)}" data-hi="${esc(TOOL_GROUP_HI[grp] || grp)}">${esc(grp)}</span>
-              <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;line-height:1.35;" data-en="${esc(t.en.title)}" data-hi="${esc(t.hi.title)}">${esc(t.en.title)}</h3>
+              <h2 style="font-size:0.9375rem;font-weight:700;color:#0f172a;line-height:1.35;" data-en="${esc(t.en.title)}" data-hi="${esc(t.hi.title)}">${esc(t.en.title)}</h2>
               <p style="font-size:0.8125rem;color:#475569;line-height:1.45;" data-en="${esc(t.en.desc)}" data-hi="${esc(t.hi.desc)}">${esc(t.en.desc)}</p>
             </div>
             <span class="fw-link" style="font-size:0.8125rem;" data-en="Open tool →" data-hi="टूल खोलें →">Open tool →</span>
@@ -994,6 +1026,15 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <div id="fw-filter-empty" class="hidden" style="text-align:center;padding:2rem 0;color:#475569;display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
         <p data-en="No tools match this filter. Clear filters to see all 30 tools." data-hi="इस फ़िल्टर से कोई टूल नहीं मिला। सभी 30 टूल्स देखने के लिए फ़िल्टर साफ करें।">No tools match this filter. Clear filters to see all 30 tools.</p>
         <button type="button" data-clear-filters class="fw-btn-secondary" data-en="Clear filters" data-hi="फ़िल्टर साफ करें">Clear filters</button>
+      </div>
+    </section>
+
+    <section class="fw-section" style="margin-top:1.5rem;">
+      <div class="fw-section-head">
+        <h2 class="fw-h2" data-en="Quick Exam & ID Resizers" data-hi="प्रमुख परीक्षा एवं आईडी साइज़">Quick Exam &amp; ID Resizers</h2>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+        ${PRESETS.map(p => `<a href="/tools/presets/${p.slug}/" class="fw-chip" style="text-decoration:none;" data-en="${esc(p.short_label || p.title_en)}" data-hi="${esc(p.title_hi || p.title_en)}">${esc(p.short_label || p.title_en)}</a>`).join('')}
       </div>
     </section>
   `;
@@ -1027,6 +1068,34 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <!-- Interactive tool immediately above the fold -->
       <section id="tool-workspace" class="fw-card" style="padding:1.25rem;margin-bottom:1.5rem;"></section>
 
+      <!-- Static SEO guide, privacy & FAQs (below the fold) -->
+      <section class="fw-card" style="padding:1.25rem;margin-bottom:1.5rem;display:grid;gap:1.25rem;">
+        <div>
+          <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="How to use ${esc(t.en.title)}" data-hi="${esc(t.hi.title)} का उपयोग कैसे करें">How to use ${esc(t.en.title)}</h2>
+          <p style="font-size:0.9rem;color:#475569;line-height:1.65;margin-bottom:0.65rem;" data-en="${esc(t.en.desc)} Everything runs directly inside your browser on phone or PC — no signup, no watermark, and zero server uploads." data-hi="${esc(t.hi.desc)} यह टूल सीधे आपके फोन या कंप्यूटर के ब्राउज़र में चलता है — कोई लॉगिन नहीं, कोई वॉटरमार्क नहीं, और कोई फ़ाइल अपलोड नहीं।">${esc(t.en.desc)} Everything runs directly inside your browser on phone or PC — no signup, no watermark, and zero server uploads.</p>
+          <ol style="margin:0;padding-left:1.25rem;font-size:0.875rem;color:#334155;line-height:1.7;">
+            <li><strong>Select or drop your file</strong> using the workspace above (works smoothly on Android, iPhone, and desktop).</li>
+            <li><strong>Adjust settings if needed</strong> — choose exact size, format, layout, or quality for your govt form or print requirement.</li>
+            <li><strong>Preview and download instantly</strong> — your finished file stays 100% on your device and is ready to upload or print.</li>
+          </ol>
+        </div>
+        <div style="display:grid;gap:0.5rem;">
+          <h2 class="fw-h2" style="margin-bottom:0.25rem;" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले प्रश्न">Frequently Asked Questions</h2>
+          <details class="fw-faq-item" style="border:1px solid #e2e8f0;border-radius:10px;padding:0.75rem 1rem;">
+            <summary style="font-weight:700;font-size:0.9rem;cursor:pointer;">Is ${esc(t.en.title)} free and safe to use?</summary>
+            <p style="font-size:0.85rem;color:#475569;margin-top:0.5rem;line-height:1.6;">Yes. ${esc(t.en.title)} on FormWaala is 100% free with no login and no watermark. All processing happens locally on your device so personal documents like Aadhaar, PAN, photos, and signatures never leave your phone or computer.</p>
+          </details>
+          <details class="fw-faq-item" style="border:1px solid #e2e8f0;border-radius:10px;padding:0.75rem 1rem;">
+            <summary style="font-weight:700;font-size:0.9rem;cursor:pointer;">Does ${esc(t.en.title)} work on mobile phones and slow internet?</summary>
+            <p style="font-size:0.85rem;color:#475569;margin-top:0.5rem;line-height:1.6;">Yes. Once the page loads, ${esc(t.en.title)} processes files directly inside your mobile browser (Chrome, Safari, Firefox) without uploading large files, making it fast even on 4G or cyber café connections.</p>
+          </details>
+          <details class="fw-faq-item" style="border:1px solid #e2e8f0;border-radius:10px;padding:0.75rem 1rem;">
+            <summary style="font-weight:700;font-size:0.9rem;cursor:pointer;">Are files accepted on official .gov.in exam portals?</summary>
+            <p style="font-size:0.85rem;color:#475569;margin-top:0.5rem;line-height:1.6;">Yes, as long as you match the exact KB limit, pixel dimensions, and file format specified in your official notification (SSC, UPSC, RRB, IBPS, NTA, or state PSC). Always double-check the output preview before uploading.</p>
+          </details>
+        </div>
+      </section>
+
       <!-- Related tools -->
       <section style="margin-top:1.5rem;">
         <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Related Tools" data-hi="संबंधित टूल्स">Related Tools</h2>
@@ -1058,6 +1127,26 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
               applicationCategory: 'UtilitiesApplication',
               operatingSystem: 'All',
               offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+            },
+            {
+              '@type': 'FAQPage',
+              mainEntity: [
+                {
+                  '@type': 'Question',
+                  name: `Is ${t.en.title} free and safe to use?`,
+                  acceptedAnswer: { '@type': 'Answer', text: `Yes. ${t.en.title} on FormWaala is 100% free with no login and no watermark. All processing happens locally on your device so personal documents like Aadhaar, PAN, photos, and signatures never leave your phone or computer.` },
+                },
+                {
+                  '@type': 'Question',
+                  name: `Does ${t.en.title} work on mobile phones and slow internet?`,
+                  acceptedAnswer: { '@type': 'Answer', text: `Yes. Once the page loads, ${t.en.title} processes files directly inside your mobile browser without uploading large files, making it fast even on 4G or cyber café connections.` },
+                },
+                {
+                  '@type': 'Question',
+                  name: 'Are files accepted on official .gov.in exam portals?',
+                  acceptedAnswer: { '@type': 'Answer', text: 'Yes, as long as you match the exact KB limit, pixel dimensions, and file format specified in your official notification (SSC, UPSC, RRB, IBPS, NTA, or state PSC). Always double-check the output preview before uploading.' },
+                },
+              ],
             },
           ],
         },

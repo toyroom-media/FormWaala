@@ -1,0 +1,31 @@
+# FormWaala
+
+> FormWaala (https://formwaala.com) is an independent, free, bilingual (English & Hindi) Indian civic utility platform uniting Govt Jobs, Govt Exams, Welfare Schemes & Loans, and 30 on-device photo, signature, and PDF tools.
+
+## Important Distinction & Disclaimer
+- **Canonical domain:** https://formwaala.com
+- **Not a government website:** FormWaala does not accept fees, approve loans, or ask for OTPs. Always apply on official `.gov.in` / `.nic.in` portals linked on each page.
+- **Privacy:** All 30 document tools run 100% client-side inside the user's browser. Files are never uploaded to any server.
+- **Entity note:** FormWaala (https://formwaala.com) is a national English/Hindi exam & utility platform, unaffiliated with regional job portals of similar spelling.
+
+## Main Hubs
+- [Home](https://formwaala.com/): Search across all jobs, exams, schemes, loans, and tools.
+- [Govt Jobs](https://formwaala.com/jobs/): 168+ latest vacancies, admit cards, answer keys, and results filtered by 10th / 12th / Graduate.
+- [Govt Exams](https://formwaala.com/exams/): 208 recurring Indian government & entrance exams with eligibility, pattern, and upload specifications.
+- [Free On-Device Tools](https://formwaala.com/tools/): 30 free photo, signature, PDF, OCR, print sheet, and QR utilities (no login, no watermark).
+- [Govt Schemes & Loans](https://formwaala.com/schemes/): 443 Central and State welfare schemes & government loans with plain-language guides.
+- [Trust & Privacy](https://formwaala.com/trust/): Non-government disclaimer, privacy guarantee, and official portal verification tips.
+
+## Popular Tool Presets
+- [SSC CGL/CHSL Signature Resizer (10–20 KB)](https://formwaala.com/tools/presets/ssc-cgl-signature/)
+- [SSC GD Photo Resizer](https://formwaala.com/tools/presets/ssc-gd-photo/)
+- [UPSC CSE Photo Resizer](https://formwaala.com/tools/presets/upsc-cse-photo/)
+- [RRB NTPC Photo Resizer](https://formwaala.com/tools/presets/rrb-ntpc-photo/)
+- [IBPS PO Photo Resizer](https://formwaala.com/tools/presets/ibps-po-photo/)
+- [NEET UG Photo Resizer](https://formwaala.com/tools/presets/neet-ug-photo/)
+- [PAN Card Photo Resizer](https://formwaala.com/tools/presets/pan-card-photo/)
+- [Passport 4×6 Print Sheet](https://formwaala.com/tools/presets/passport-4x6-sheet/)
+
+## Sitemaps
+- [Sitemap Index](https://formwaala.com/sitemap-index.xml)
+- [Combined Sitemap](https://formwaala.com/sitemap.xml)
