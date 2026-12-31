@@ -102,7 +102,7 @@ const SEARCH_INDEX = [
   })),
   ...EXAMS.map(e => ({
     t: e.title_en, th: e.title_hi, b: 'Exam', bh: 'परीक्षा', u: `/exams/${e.slug}/`,
-    s: `${e.title_en} ${e.title_hi} ${e.short_code} ${e.category} ${e.conducting_body}`.toLowerCase(),
+    s: `${e.title_en} ${e.title_hi} ${e.short_code} ${e.category} ${e.sub_category || ''} ${e.state || ''} ${e.conducting_body}`.toLowerCase(),
   })),
   ...FW_TOOLS.map(t => ({
     t: t.en.title, th: t.hi.title, b: 'Tool', bh: 'टूल', u: `/tools/${t.id}/`,
@@ -701,25 +701,36 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
    3. /exams/ & /exams/{slug}/
    ========================================================================= */
 {
+  const examSubs = Array.from(new Set(EXAMS.map(e => e.sub_category || e.category))).sort((a, b) => a.localeCompare(b));
   const body = `
     <section class="fw-section-tight" style="border-bottom:1px solid #e2e8f0;margin-bottom:1.25rem;">
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <strong data-en="Govt Exams" data-hi="सरकारी परीक्षाएं">Govt Exams</strong></nav>
       <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;">
         <div>
           <h1 class="fw-h1" data-en="Govt Exams Guide" data-hi="सरकारी परीक्षा मार्गदर्शिका">Govt Exams Guide</h1>
-          <p class="fw-sub" data-en="Official eligibility, upload KB/pixel specifications, and direct pre-configured resizers for major Indian exams." data-hi="प्रमुख भारतीय परीक्षाओं की पात्रता, फोटो/हस्ताक्षर KB नियम व सीधे टूल्स।">Official eligibility, upload KB/pixel specifications, and direct pre-configured resizers for major Indian exams.</p>
+          <p class="fw-sub" data-en="Official eligibility, upload KB/pixel specifications, exam pattern, and direct resizers for major Indian exams." data-hi="प्रमुख भारतीय परीक्षाओं की पात्रता, फोटो/हस्ताक्षर KB नियम, पैटर्न व सीधे टूल्स।">Official eligibility, upload KB/pixel specifications, exam pattern, and direct resizers for major Indian exams.</p>
         </div>
         <span id="fw-filter-count" class="fw-badge fw-badge-slate">${EXAMS.length} shown</span>
       </div>
-      <div class="fw-pill-strip" style="margin-top:1rem;" role="group" aria-label="Exam categories">
+      <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;margin-top:1rem;">
+        <select data-filter-select aria-label="Filter by exam type" class="fw-chip" style="border-radius:10px;padding:0.5rem 0.75rem;font-weight:600;">
+          <option value="all">All Types (${EXAMS.length})</option>
+          ${examSubs.map(sc => `<option value="${esc(sc)}">${esc(sc)}</option>`).join('')}
+        </select>
+        <input type="search" data-filter-search placeholder="Search exams (SSC, TET, Defence, PSC)..." data-ph-en="Search exams (SSC, TET, Defence, PSC)..." data-ph-hi="परीक्षा खोजें (SSC, TET, पुलिस, PSC)..." aria-label="Search exams" class="fw-search-input" style="max-width:340px;min-height:44px;padding:0.5rem 0.85rem;font-size:1rem;" />
+      </div>
+      <div class="fw-pill-strip" style="margin-top:0.875rem;" role="group" aria-label="Exam categories">
         ${['all', 'SSC', 'UPSC', 'Railways', 'Banking', 'NTA', 'State'].map((c, i) => `<button type="button" class="fw-chip" data-fgroup-btn="${c}" aria-pressed="${i === 0}" data-en="${c === 'all' ? 'All' : c}" data-hi="${esc(EXAM_CAT_HI[c] || c)}">${c === 'all' ? 'All' : c}</button>`).join('')}
       </div>
     </section>
     <div class="fw-grid-3">
       ${EXAMS.map(
-        e => `<a href="/exams/${e.slug}/" data-filter-item data-fgroup="${esc(e.category)}" data-fsearch="${esc(`${e.title_en} ${e.title_hi} ${e.short_code} ${e.category} ${e.conducting_body}`)}" class="fw-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.75rem;">
+        e => `<a href="/exams/${e.slug}/" data-filter-item data-fgroup="${esc(e.category)}" data-fselect="${esc(e.sub_category || e.category)}" data-fsearch="${esc(`${e.title_en} ${e.title_hi} ${e.short_code} ${e.category} ${e.sub_category || ''} ${e.state || ''} ${e.conducting_body}`)}" class="fw-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.75rem;">
           <div style="display:flex;flex-direction:column;gap:0.45rem;">
-            <span class="fw-badge fw-badge-blue" style="width:fit-content;">${esc(e.category)}</span>
+            <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+              <span class="fw-badge fw-badge-blue" style="width:fit-content;">${esc(e.sub_category || e.category)}</span>
+              ${e.state && e.state !== 'All India' && e.state !== 'State' ? `<span class="fw-badge fw-badge-slate">${esc(e.state)}</span>` : ''}
+            </div>
             <h2 style="font-size:1rem;font-weight:700;color:#0f172a;line-height:1.35;" data-en="${esc(e.title_en)}" data-hi="${esc(e.title_hi)}">${esc(e.title_en)}</h2>
             <p style="font-size:0.8125rem;color:#475569;" data-en="${esc(e.summary_en)}" data-hi="${esc(e.summary_hi)}">${esc(e.summary_en)}</p>
           </div>
