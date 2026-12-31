@@ -200,7 +200,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     const base = raw.endsWith(brand) ? raw.slice(0, -brand.length) : raw;
     const limit = 62 - brand.length - 1;
     // Keep distinguishing text after "—" when the base has a real identifier (e.g. "IDBI Jobs 2026 — 1100 JAM")
-    const stripped = base.replace(/\s+[—–]\s+(?:Dates|Pattern|Benefits|Free).*$/i, '').trim();
+    const stripped = base.replace(/\s+[—–]\s+(?:Dates|Pattern|Benefits|Specs|Free).*$/i, '').trim();
     const candidates = [
       stripped,
       stripped.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim(),
@@ -786,7 +786,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       pageShell({
         route: `/jobs/${j.slug}/`,
         nav: 'jobs',
-        title: `${j.title_en} — Dates, Eligibility, Selection & Apply | FormWaala`,
+        title: `${j.seo_title || j.title_en} — Dates & Apply | FormWaala`,
         description: j.summary_en,
         jsonLd: {
           '@context': 'https://schema.org',
@@ -1030,7 +1030,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       pageShell({
         route: `/exams/${e.slug}/`,
         nav: 'exams',
-        title: `${e.title_en} — Pattern, Eligibility & Upload Specs | FormWaala`,
+        title: `${e.seo_title || e.title_en} — Specs & Dates | FormWaala`,
         description: e.summary_en,
         jsonLd: {
           '@context': 'https://schema.org',
@@ -1475,7 +1475,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       pageShell({
         route: `/schemes/${sc.slug}/`,
         nav: 'schemes',
-        title: `${sc.title_en} — Benefits, Eligibility, Docs & Apply | FormWaala`,
+        title: `${sc.seo_title || sc.title_en} — Benefits & Apply | FormWaala`,
         description: sc.summary_en,
         jsonLd: {
           '@context': 'https://schema.org',
@@ -1652,7 +1652,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       pageShell({
         route: `/jobs/${h.slug}/`,
         nav: 'jobs',
-        title: `${h.title} — Official Portals & Links | FormWaala`,
+        title: `${h.title} | FormWaala`,
         description: `${h.desc} Updated official .gov.in & .nic.in links.`,
         jsonLd: {
           '@context': 'https://schema.org',
@@ -1710,7 +1710,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       pageShell({
         route: `/schemes/state/${stSlug}/`,
         nav: 'schemes',
-        title: `${label} — Eligibility & Official Links | FormWaala`,
+        title: `${label} | FormWaala`,
         description: `Browse ${items.length} official ${stName} welfare schemes, subsidies & government loans with documents and .gov.in links.`,
         jsonLd: {
           '@context': 'https://schema.org',
