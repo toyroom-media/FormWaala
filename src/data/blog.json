@@ -2939,5 +2939,2793 @@
         "url": "https://formwaala.com/trust/"
       }
     ]
+  },
+  {
+    "slug": "nbems-neet-pg-cutoff-percentile-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "NBEMS NEET PG Cut-Off Percentile & Score Guide",
+    "title_hi": "NBEMS NEET PG कट-ऑफ पर्सेंटाइल व स्कोर गाइड",
+    "seo_title": "NBEMS NEET PG Cut-Off Percentile Guide",
+    "short_label": "NEET PG Cut-Off",
+    "summary_en": "Understand how NBEMS calculates NEET PG qualifying percentiles, revised cut-off marks, MCC All-India counselling, and official scorecard downloads.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 10K+ Searches",
+      "NBEMS Official",
+      "Percentile vs Marks",
+      "MCC Counselling"
+    ],
+    "key_takeaway": "NBEMS (natboard.edu.in) declares NEET PG qualification based on category-wise percentile thresholds rather than fixed raw marks. Whenever seats remain vacant, MoHFW may notify revised lower percentiles prior to subsequent MCC counselling rounds.",
+    "table": {
+      "caption": "Standard NEET PG Qualifying Percentile Criteria",
+      "headers": [
+        "Category",
+        "Standard Percentile",
+        "Note"
+      ],
+      "rows": [
+        [
+          "General / EWS",
+          "50th percentile",
+          "Subject to revision by MoHFW"
+        ],
+        [
+          "General-PwBD",
+          "45th percentile",
+          "Valid disability board proof needed"
+        ],
+        [
+          "SC / ST / OBC (incl. PwBD)",
+          "40th percentile",
+          "Check state & AIQ reservation rules"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "How Percentile Differs From Raw Marks",
+        "body": "In a multi-shift or competitive medical entrance exam, raw scores alone do not show your standing. Percentile indicates the percentage of test-takers who scored equal to or below you in that session.",
+        "bullets": [
+          "Two shifts with different difficulty levels are normalized mathematically before NBEMS computes the final rank list.",
+          "Raw score equivalent of the 50th percentile shifts every cycle depending on total test-takers and paper difficulty.",
+          "Always download the official PDF notice from natboard.edu.in before relying on social media cut-off predictions."
+        ]
+      },
+      {
+        "heading": "Post-Result Steps for MCC & State Counselling",
+        "body": "Keep registration credentials and scanned MBBS records ready once rank letters are unlocked inside your candidate login.",
+        "bullets": [
+          "Track All-India Quota (50%), Deemed, and Central University counselling strictly on mcc.nic.in.",
+          "Monitor your respective state DME portal for the remaining 50% state quota seat matrix and mop-up schedules.",
+          "Compress internship completion certificate and provisional degree PDFs cleanly below portal limits before upload."
+        ]
+      }
+    ],
+    "steps": [
+      "Open natboard.edu.in and navigate to the NEET PG public notices section.",
+      "Log in with your User ID and Password to save the official scorecard and rank letter PDF.",
+      "Match your rank against MCC (mcc.nic.in) and state DME counselling schedules."
+    ],
+    "tips": [
+      "Download multiple backup copies of your scorecard before the portal archive window closes.",
+      "Check FMGE/SMC/NMC permanent registration validity dates ahead of physical document reporting."
+    ],
+    "mistakes": [
+      "Confusing expected cut-off predictions on news blogs with the official NBEMS gazette notice.",
+      "Missing state quota registration while waiting exclusively for All-India round results.",
+      "Uploading unreadable phone scans of MBBS degree or internship completion certificates."
+    ],
+    "cta_links": [
+      {
+        "label": "Browse Medical & Govt Exams →",
+        "href": "/exams/",
+        "primary": true
+      },
+      {
+        "label": "Compress PDF Under 200KB",
+        "href": "/tools/pdf-compressor/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "NBEMS Official Portal",
+        "url": "https://natboard.edu.in/"
+      },
+      {
+        "label": "MCC Medical Counselling",
+        "url": "https://mcc.nic.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where are official NEET PG cut-off notices published?",
+        "a": "Strictly on NBEMS (natboard.edu.in) and the Medical Counselling Committee (mcc.nic.in)."
+      },
+      {
+        "q": "Is the NEET PG qualifying percentile the same as percentage marks?",
+        "a": "No — percentile ranks your position relative to all candidates appearing in that cycle."
+      },
+      {
+        "q": "Can NBEMS revise the qualifying percentile downward?",
+        "a": "Yes, when directed by the Ministry of Health & Family Welfare to fill vacant postgraduate seats."
+      }
+    ]
+  },
+  {
+    "slug": "rrb-railway-exam-calendar-2027-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "RRB Railway Calendar 2027: Annual Exam Schedule",
+    "title_hi": "रेलवे परीक्षा कैलेंडर 2027: वार्षिक भर्ती योजना",
+    "seo_title": "RRB Railway Calendar 2027 Guide",
+    "short_label": "RRB Calendar 2027",
+    "summary_en": "Plan ahead for Indian Railways annual recruitment cycles — ALP, Technician, NTPC Graduate & UG, Group D (Level-1), JE, and RPF timelines.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 1K+ Active",
+      "Annual RRB Cycles",
+      "All Zones Included",
+      "Apply via rrbapply.gov.in"
+    ],
+    "key_takeaway": "Indian Railways now follows a structured annual recruitment calendar dividing ALP, Technician, NTPC, JE, Paramedical, and Level-1 (Group D) notifications across quarterly windows. Every application runs centrally through rrbapply.gov.in.",
+    "table": {
+      "caption": "Typical Quarterly Indian Railways Recruitment Cadres",
+      "headers": [
+        "Window",
+        "Major Cadres",
+        "Qualification"
+      ],
+      "rows": [
+        [
+          "Jan – Mar",
+          "ALP (Assistant Loco Pilot)",
+          "10th + ITI / Diploma / Engg"
+        ],
+        [
+          "Apr – Jun",
+          "Technician Grades",
+          "10th + ITI / 12th PCM"
+        ],
+        [
+          "Jul – Sep",
+          "NTPC (Grad & UG), JE, Paramedical",
+          "12th / Graduate / Diploma"
+        ],
+        [
+          "Oct – Dec",
+          "Level-1 (Group D) & Ministerial",
+          "10th / ITI / Specific"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "How to Prepare Across Multiple Railway Notifications",
+        "body": "Because Maths, Reasoning, General Science, and Current Affairs overlap heavily across RRB exams, one disciplined core routine prepares you for three to four recruitment drives simultaneously.",
+        "bullets": [
+          "Check exact medical standards early (A-1 vision for ALP vs B-1/C-1 for NTPC/Clerk posts) so you apply for eligible categories.",
+          "Create your unified account on rrbapply.gov.in once and keep mobile/email unchanged through the entire cycle.",
+          "Review zone-wise vacancy PDFs before locking your regional RRB preference — you can apply to only one zone per CEN."
+        ]
+      },
+      {
+        "heading": "Document & Upload Checklist for CEN Applications",
+        "body": "RRB portals use strict photo capture and running-hand signature validators that trip careless last-day submissions.",
+        "bullets": [
+          "Signature JPG: clean dark pen ink on white unlined paper cropped tightly within notified KB limits.",
+          "Photo Rules: recent plain-background photograph (or live capture if enabled on the active CEN).",
+          "Keep caste/EWS/PwBD certificates formatted in the exact annexure template attached to the CEN PDF."
+        ]
+      }
+    ],
+    "steps": [
+      "Bookmark your regional RRB portal and rrbapply.gov.in to track new CEN numbers.",
+      "Pick one railway zone matching your post eligibility and medical standard.",
+      "Save resized photo, signature, and category PDFs before the opening week."
+    ],
+    "tips": [
+      "Never submit two separate registrations for the same Railway CEN — duplicates are summarily rejected.",
+      "Watch regional RRB “Notice Board” pages for exact fee refund links after attending CBT-1."
+    ],
+    "mistakes": [
+      "Applying for Assistant Loco Pilot without checking A-1 unassisted 6/6 vision eligibility.",
+      "Submitting applications across multiple RRB zones for the same Centralized Employment Notice.",
+      "Ignoring the exact OBC-NCL central format annexure required during Document Verification."
+    ],
+    "cta_links": [
+      {
+        "label": "View All Railway Jobs →",
+        "href": "/jobs/",
+        "primary": true
+      },
+      {
+        "label": "RRB Photo Preset Tool",
+        "href": "/tools/presets/rrb-ntpc-photo/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "RRB Central Apply Portal",
+        "url": "https://www.rrbapply.gov.in/"
+      },
+      {
+        "label": "Indian Railways Portal",
+        "url": "https://indianrailways.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where are all Indian Railways online applications submitted?",
+        "a": "Centrally through rrbapply.gov.in, while results and admit cards are mirrored on regional RRB portals."
+      },
+      {
+        "q": "Can I apply to two different RRB zones in one notification?",
+        "a": "No — only one zone per Centralized Employment Notice (CEN) is permitted."
+      },
+      {
+        "q": "Do Railway exams refund part of the CBT-1 fee?",
+        "a": "Yes — candidates who actually attend CBT-1 receive partial refund to their linked bank account per CEN rules."
+      }
+    ]
+  },
+  {
+    "slug": "rrb-technician-grade-3-result-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "RRB Technician Grade 1 & 3 Result & DV Guide",
+    "title_hi": "RRB टेक्नीशियन ग्रेड 1 व 3 परिणाम व DV गाइड",
+    "seo_title": "RRB Technician Result & DV Guide",
+    "short_label": "RRB Tech Result",
+    "summary_en": "How to download RRB Technician Grade 1 Signal & Grade 3 CBT results, check zonal cut-offs, and prepare documents for Railway DV and medical exam.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 20K+ Cluster",
+      "Zonal Merit PDFs",
+      "DV Checklist",
+      "No Extra Exam for Tech"
+    ],
+    "key_takeaway": "RRB Technician selection runs via a single-stage CBT followed directly by Document Verification (DV) and Medical Examination (no CBT-2 for recent annual cycles). Check only the exact regional RRB website where you applied.",
+    "table": {
+      "caption": "Grade 1 Signal vs Grade 3 Key Focus",
+      "headers": [
+        "Post",
+        "Typical Eligibility",
+        "Core Merit Stage"
+      ],
+      "rows": [
+        [
+          "Technician Grade 1 Signal",
+          "B.Sc / Diploma / B.E. (notified streams)",
+          "CBT + DV + Medical"
+        ],
+        [
+          "Technician Grade 3",
+          "10th + ITI (SCVT/NCVT) or 12th PCM (S&T)",
+          "CBT + DV + Medical"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "How to Read Zonal Result PDFs & Scorecards",
+        "body": "Regional RRBs release a clean roll-number shortlist PDF alongside individual dashboards showing raw marks, objections dropped, and normalized scores.",
+        "bullets": [
+          "Use Ctrl+F on desktop or Find in Page on mobile to locate your exact 15-digit roll number.",
+          "Compare normalized score against your zone and community category cut-off (UR, OBC, EWS, SC, ST, ESM).",
+          "Keep checking weekly for supplementary DV rounds if initial shortlisted candidates opt out."
+        ]
+      },
+      {
+        "heading": "Original Document Verification (DV) Folder Checklist",
+        "body": "Missing even one attested certificate on DV day can delay empanelment or trigger cancellation under strict Railway scrutiny rules.",
+        "bullets": [
+          "Class 10 certificate (DOB proof), ITI NCVT/SCVT or 12th PCM marksheet, and provisional certificates.",
+          "Community certificate (SC/ST/OBC-NCL/EWS) strictly in the prescribed Railway annexure format.",
+          "Two sets of self-attested Xerox copies, original admit card counterfoil, and passport photos matching your form."
+        ]
+      }
+    ],
+    "steps": [
+      "Visit your applied regional RRB portal and click the Technician CBT Result link.",
+      "Search your roll number in the shortlist PDF and save the official cut-off sheet.",
+      "Prepare original certificates plus self-attested copies in chronological order for DV."
+    ],
+    "tips": [
+      "Double-check name/father-name spelling across 10th, ITI, and Aadhaar; arrange a gazetted affidavit early if mismatched.",
+      "Verify exact medical category (e.g., B-1 / B-2 / C-1) assigned to your shortlisted trade."
+    ],
+    "mistakes": [
+      "Checking the result PDF of a neighboring RRB zone rather than your own applied board.",
+      "Forgetting the original CBT e-Call Letter lower half signed by the exam invigilator.",
+      "Bringing a state-format OBC certificate instead of the central Government of India OBC-NCL annexure."
+    ],
+    "cta_links": [
+      {
+        "label": "Railway Jobs & Results Hub →",
+        "href": "/jobs/results/",
+        "primary": true
+      },
+      {
+        "label": "Merge DV PDFs Locally",
+        "href": "/tools/pdf-merge/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "RRB Official Apply Portal",
+        "url": "https://www.rrbapply.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is there a CBT-2 for RRB Technician recruitment?",
+        "a": "Recent annual Technician cycles use a single-stage CBT followed directly by DV and medical examination."
+      },
+      {
+        "q": "How are tie scores resolved in RRB Technician merit lists?",
+        "a": "Older candidates are placed higher; if DOB matches, alphabetical order of names is used."
+      },
+      {
+        "q": "Where do I download my Technician scorecard?",
+        "a": "Through the login link published on your applied regional RRB website."
+      }
+    ]
+  },
+  {
+    "slug": "ugc-net-exam-guide-eligibility-jrf",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "UGC NET Guide: Eligibility, JRF, PhD & Rules",
+    "title_hi": "UGC NET गाइड: पात्रता, JRF, असिस्टेंट प्रोफेसर व नियम",
+    "seo_title": "UGC NET Guide: JRF, Eligibility & Rules",
+    "short_label": "UGC NET Guide",
+    "summary_en": "Complete overview of NTA UGC NET — three qualification categories (JRF, Assistant Professor, PhD admission), Paper-I/II format, and official portal tips.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 20K+ Searches",
+      "3 Outcome Tiers",
+      "No Negative Marking",
+      "ugcnet.nta.ac.in"
+    ],
+    "key_takeaway": "NTA UGC NET qualifies postgraduate candidates (and eligible 4-year Bachelor’s students for PhD/JRF) under three tiers: JRF + Assistant Professor, Assistant Professor + PhD admission, or PhD admission only — with zero negative marking across 150 MCQs.",
+    "table": {
+      "caption": "UGC NET Paper-I & Paper-II Structure",
+      "headers": [
+        "Paper",
+        "Questions",
+        "Marks",
+        "Focus"
+      ],
+      "rows": [
+        [
+          "Paper-I (Common)",
+          "50 MCQs",
+          "100",
+          "Teaching, Research, DI, ICT, Higher Ed"
+        ],
+        [
+          "Paper-II (Subject)",
+          "100 MCQs",
+          "200",
+          "Selected Postgraduate Subject"
+        ],
+        [
+          "Total (Single Session)",
+          "150 MCQs",
+          "300",
+          "3 hours · Zero negative marking"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Three Eligibility Categories Explained",
+        "body": "Choosing your target outcome helps you interpret your final NTA scorecard and plan fellowship or university applications cleanly.",
+        "bullets": [
+          "Category 1: Eligible for JRF award, Assistant Professor recruitment, and PhD admission.",
+          "Category 2: Eligible for Assistant Professor jobs and PhD admission (without JRF stipend).",
+          "Category 3: Eligible for PhD admission only — marks carry 70% weightage alongside university interview (30%)."
+        ]
+      },
+      {
+        "heading": "Score Validity & E-Certificate Downloads",
+        "body": "Once results go live on ugcnet.nta.ac.in, qualified candidates download their digitally signed e-Certificate and JRF Award Letter separately from the scorecard.",
+        "bullets": [
+          "Assistant Professor qualification remains valid for a lifetime.",
+          "JRF Award Letter carries a limited activation window (typically 3 years) to enroll in PhD/MPhil research.",
+          "PhD-only qualification marks generally remain valid for 1 year for university admission cycles."
+        ]
+      }
+    ],
+    "steps": [
+      "Register on ugcnet.nta.ac.in and select your exact subject matching your Master’s degree.",
+      "Upload white-background JPG photo, clean signature, and current category/PwD certificate.",
+      "Download both the NTA Scorecard and the separate UGC e-Certificate post-result."
+    ],
+    "tips": [
+      "Since there is zero negative marking, never leave any of the 150 questions unanswered.",
+      "Track Paper-I Teaching/Research Aptitude and Data Interpretation daily — they deliver quick high-ROI marks."
+    ],
+    "mistakes": [
+      "Applying for JRF above the maximum General age limit without verifying category relaxation.",
+      "Picking a mismatched Paper-II subject code unrelated to your postgraduate degree.",
+      "Assuming the result scorecard alone replaces the formal UGC e-Certificate during university interviews."
+    ],
+    "cta_links": [
+      {
+        "label": "Explore Teaching & NET Exams →",
+        "href": "/exams/",
+        "primary": true
+      },
+      {
+        "label": "Resize NTA Photo & Sign",
+        "href": "/tools/presets/neet-ug-photo/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "NTA UGC NET Official Portal",
+        "url": "https://ugcnet.nta.ac.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is there negative marking in UGC NET?",
+        "a": "No — each correct answer awards 2 marks and zero marks are deducted for wrong attempts."
+      },
+      {
+        "q": "Can final-year Master’s students apply for UGC NET?",
+        "a": "Yes, candidates awaiting final results may apply provisionally subject to completing their degree within the notified deadline."
+      },
+      {
+        "q": "How many times a year is UGC NET conducted?",
+        "a": "Typically twice annually — June and December cycles."
+      }
+    ]
+  },
+  {
+    "slug": "reliance-foundation-scholarship-results-guide",
+    "category": "Schemes & Loans",
+    "category_hi": "योजनाएं व लोन",
+    "title_en": "Reliance Foundation Scholarship Results & Rules",
+    "title_hi": "रिलायंस फाउंडेशन स्कॉलरशिप परिणाम व नियम",
+    "seo_title": "Reliance Foundation Scholarship Guide",
+    "short_label": "Reliance Scholarship",
+    "summary_en": "Check Reliance Foundation Undergraduate & Postgraduate Scholarship result updates, official portal steps, renewal rules, and alternative govt scholarships.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 10K+ Searches",
+      "UG & PG Tracks",
+      "Aptitude Test Based",
+      "Official Portal Only"
+    ],
+    "key_takeaway": "Reliance Foundation awards merit-cum-means Undergraduate and Postgraduate scholarships strictly through its official portal (scholarships.reliancefoundation.org). Finalists receive status notifications via email and dashboard login — never via paid WhatsApp agents.",
+    "table": {
+      "caption": "UG vs PG Scholarship Overview",
+      "headers": [
+        "Track",
+        "Eligible Students",
+        "Selection Basis"
+      ],
+      "rows": [
+        [
+          "Undergraduate (UG)",
+          "First-year full-time UG across any stream",
+          "Aptitude test + merit + household income"
+        ],
+        [
+          "Postgraduate (PG)",
+          "First-year PG in select future-ready streams",
+          "Aptitude test + essays + interview"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "How to Check Your Selection Status Safely",
+        "body": "During result weeks, fake social media links circulate asking shortlisted students for “processing fees.” Verification takes under a minute inside your real applicant login.",
+        "bullets": [
+          "Sign in directly at scholarships.reliancefoundation.org using your registered email and password.",
+          "Check spam/promotions folders for official award, waitlist, or document clarification emails.",
+          "Note that selection is purely merit-based — zero fee is ever charged to apply, test, or claim the grant."
+        ]
+      },
+      {
+        "heading": "Backup Government Scholarships You Can Pair",
+        "body": "Whether shortlisted or waitlisted, review eligible national and state schemes so you never miss annual funding deadlines.",
+        "bullets": [
+          "Check NSP (scholarships.gov.in) for Central Sector, AICTE Pragati/Saksham, and Post-Matric schemes.",
+          "State students should also review UP Scholarship, MahaDBT, TS ePASS, SSP Karnataka, and WB SVMCM."
+        ]
+      }
+    ],
+    "steps": [
+      "Open scholarships.reliancefoundation.org manually in your browser.",
+      "Check application status inside your registered dashboard and email inbox.",
+      "Keep bonafide enrollment letter, bank details, and income proof ready if selected."
+    ],
+    "tips": [
+      "Keep your college email and mobile number active for annual renewal progress updates.",
+      "Download our NSP guide if you want to check parallel central/state student funding options."
+    ],
+    "mistakes": [
+      "Sharing bank OTPs or paying “acceptance charges” to fake callers claiming selection.",
+      "Missing the confirmation deadline inside the official award email.",
+      "Submitting blurred income certificates or incomplete semester marksheets during verification."
+    ],
+    "cta_links": [
+      {
+        "label": "Explore All Student Schemes →",
+        "href": "/schemes/students/",
+        "primary": true
+      },
+      {
+        "label": "NSP Scholarship Guide",
+        "href": "/blog/nsp-national-scholarship-portal-guide/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "Reliance Foundation Scholarships",
+        "url": "https://www.scholarships.reliancefoundation.org/"
+      },
+      {
+        "label": "National Scholarship Portal",
+        "url": "https://scholarships.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does Reliance Foundation charge any application or award fee?",
+        "a": "No — the scholarship is completely free from registration through disbursement."
+      },
+      {
+        "q": "Where are official scholarship results published?",
+        "a": "Exclusively on scholarships.reliancefoundation.org and via email to registered applicants."
+      },
+      {
+        "q": "Can students check government scholarship backups?",
+        "a": "Yes — explore FormWaala’s Students Schemes Hub for verified central and state portals."
+      }
+    ]
+  },
+  {
+    "slug": "sbi-po-final-result-joining-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "SBI PO Final Result, Cut-Off & Joining Guide",
+    "title_hi": "SBI PO अंतिम परिणाम, कट-ऑफ व जॉइनिंग गाइड",
+    "seo_title": "SBI PO Final Result & Joining Guide",
+    "short_label": "SBI PO Result",
+    "summary_en": "How SBI calculates final PO merit (Mains + Phase-III Interview/GE), checks roll-number PDFs on sbi.co.in, and prepares pre-joining medical & bond records.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 10K+ Searches",
+      "Mains 75% + Phase-III 25%",
+      "Circle Allocation",
+      "sbi.co.in/web/careers"
+    ],
+    "key_takeaway": "State Bank of India publishes final PO selection roll-number PDFs on sbi.co.in/web/careers combining normalized Phase-II Mains marks (250 scaled to 75) and Phase-III Interview/GE marks (50 scaled to 25). Prelims marks never count in final merit.",
+    "table": {
+      "caption": "SBI PO Final Merit Weightage",
+      "headers": [
+        "Phase",
+        "Raw Max Marks",
+        "Final Weightage"
+      ],
+      "rows": [
+        [
+          "Phase-I (Prelims)",
+          "100",
+          "Qualifying only (0%)"
+        ],
+        [
+          "Phase-II (Mains + Desc)",
+          "250",
+          "Normalized to 75 marks"
+        ],
+        [
+          "Phase-III (GE + Interview)",
+          "50",
+          "Normalized to 25 marks"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "What Happens Immediately After Final Selection",
+        "body": "Selected Probationary Officers receive email/SMS communication from SBI Central Recruitment & Promotion Department (CRPD) regarding circle allotment, document verification, and medical examination.",
+        "bullets": [
+          "Keep original graduation marksheets, DOB proof, PAN, Aadhaar, and caste/EWS certificates neatly organized.",
+          "Check your registered email inbox weekly for reporting venue, joining kit PDF, and service bond instructions.",
+          "Existing PSU/Govt employees must obtain a clean relieving letter and NOC prior to reporting."
+        ]
+      },
+      {
+        "heading": "Checking Waitlist & Individual Final Marks",
+        "body": "SBI posts individual candidate scorecards and category-wise final cut-offs shortly after the final roll-number PDF goes live.",
+        "bullets": [
+          "Save your scorecard immediately for future banking interview benchmarking.",
+          "Even if missed by 1–2 marks, stay focused on upcoming IBPS PO, RRB Scale-I, and RBI/NABARD Officer cycles."
+        ]
+      }
+    ],
+    "steps": [
+      "Open sbi.co.in/web/careers and select “Current Openings” → Probationary Officer.",
+      "Download the Final Selection PDF and search your exact roll number.",
+      "Monitor your registered email for medical test and joining circle letters."
+    ],
+    "tips": [
+      "Keep your CIBIL credit record clean — banks verify financial integrity prior to final appointment.",
+      "Print both the final selection PDF and your individual Mains/Interview scorecard for personal records."
+    ],
+    "mistakes": [
+      "Checking fake third-party banking result mirrors instead of sbi.co.in/web/careers.",
+      "Assuming Prelims scores add to the final selection total.",
+      "Delaying NOC/relieving paperwork if transitioning from another bank or government office."
+    ],
+    "cta_links": [
+      {
+        "label": "SBI Result & Bank Jobs →",
+        "href": "/jobs/sbi-po-clerk-result-portal/",
+        "primary": true
+      },
+      {
+        "label": "IBPS Photo Preset Tool",
+        "href": "/tools/presets/ibps-po-photo/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "SBI Careers Official Portal",
+        "url": "https://sbi.co.in/web/careers"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do SBI PO Prelims marks count toward final selection?",
+        "a": "No — Prelims is strictly qualifying; final merit uses Phase-II (75%) and Phase-III (25%)."
+      },
+      {
+        "q": "Where does SBI publish final PO cut-offs and scorecards?",
+        "a": "Exclusively on sbi.co.in/web/careers under the Probationary Officer recruitment archive."
+      },
+      {
+        "q": "Is there a joining service bond in SBI PO?",
+        "a": "Check the active recruitment advertisement PDF for exact bond amount and minimum service period."
+      }
+    ]
+  },
+  {
+    "slug": "nta-profile-registration-update-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "NTA Profile & Registration Update Guide",
+    "title_hi": "NTA प्रोफाइल व रजिस्ट्रेशन अपडेट गाइड",
+    "seo_title": "NTA Profile & Registration Guide",
+    "short_label": "NTA Profile Guide",
+    "summary_en": "How to create, verify, and fix details inside your NTA candidate profile across JEE Main, NEET UG, CUET, UGC NET, and CMAT — avoid login & Aadhaar mismatches.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 10K+ Searches",
+      "JEE · NEET · CUET · NET",
+      "Aadhaar Name Sync",
+      "Keep Mobile Active"
+    ],
+    "key_takeaway": "Every National Testing Agency exam uses separate exam-specific application portals (exams.nta.ac.in), but relies on strict identity verification against your Class 10 certificate and Aadhaar/DigiLocker. Keeping spellings identical prevents login locks and gate delays.",
+    "table": {
+      "caption": "Common NTA Identity Verification Options",
+      "headers": [
+        "Method",
+        "Best For",
+        "Tip"
+      ],
+      "rows": [
+        [
+          "Aadhaar OTP Login",
+          "Fastest e-KYC match",
+          "Ensure mobile is linked to Aadhaar"
+        ],
+        [
+          "DigiLocker ID",
+          "Students with updated records",
+          "Pull Class 10 certificate beforehand"
+        ],
+        [
+          "PAN / Passport",
+          "When Aadhaar has pending correction",
+          "Keep original hard copy for exam day"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Pre-Registration Identity Check (5 Minutes)",
+        "body": "Half of all NTA helpdesk tickets arise because a student’s Aadhaar displays a short name or year-only DOB while the Class 10 board marksheet displays the full legal spelling.",
+        "bullets": [
+          "Always enter your full name, father’s name, mother’s name, and DOB strictly matching your Class 10 certificate.",
+          "Update any Aadhaar spelling/mobile mismatches at a nearby Seva Kendra before application season opens.",
+          "Use a personal email ID and parent/student mobile number that will stay active through counselling."
+        ]
+      },
+      {
+        "heading": "Fixing Upload & Password Lockouts Fast",
+        "body": "NTA portals enforce crisp session timeouts and strict image ratio validation on every document box.",
+        "bullets": [
+          "Use Chrome incognito mode if old browser cache causes blank CAPTCHA or payment verification hangs.",
+          "Always export JPG photos and signatures under target KB limits before logging in.",
+          "Save your Application Number and Security Question answer in a password manager or notebook."
+        ]
+      }
+    ],
+    "steps": [
+      "Confirm your Class 10 certificate and Aadhaar match letter-for-letter.",
+      "Open the official exams.nta.ac.in sub-portal for your exact exam.",
+      "Complete OTP verification, save your Application Number, and download the confirmation PDF."
+    ],
+    "tips": [
+      "Never create duplicate NTA applications for the same exam session — it can trigger disqualification.",
+      "Download the final Confirmation Page immediately after fee payment status turns “Success”."
+    ],
+    "mistakes": [
+      "Using a cyber café owner’s email address or phone number instead of your own.",
+      "Uploading iPhone HEIC images or WhatsApp WebP files instead of crisp JPG.",
+      "Waiting until correction window hours to resolve a pending bank fee debit."
+    ],
+    "cta_links": [
+      {
+        "label": "NTA Photo & Sign Rules →",
+        "href": "/blog/neet-ug-jee-cuet-photo-signature-rules/",
+        "primary": true
+      },
+      {
+        "label": "Resize NTA Photo Tool",
+        "href": "/tools/presets/neet-ug-photo/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "NTA Official Exams Directory",
+        "url": "https://exams.nta.ac.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which ID works smoothest for NTA exam registration?",
+        "a": "An Aadhaar card with matching Class 10 spelling and an active linked mobile number for OTP."
+      },
+      {
+        "q": "What if money is deducted twice during NTA fee payment?",
+        "a": "Failed duplicate debits are auto-refunded by the payment gateway within 5–7 working days; keep the transaction UTR safe."
+      },
+      {
+        "q": "Can I change my email ID after submitting an NTA form?",
+        "a": "Usually contact details are locked after submission — always verify email/mobile carefully upfront."
+      }
+    ]
+  },
+  {
+    "slug": "bihar-board-12th-inter-exam-2027-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "Bihar Board 12th (Inter) Exam 2027 Guide",
+    "title_hi": "बिहार बोर्ड 12वीं (इंटर) परीक्षा 2027 गाइड",
+    "seo_title": "Bihar Board 12th Inter Exam 2027 Guide",
+    "short_label": "Bihar Board 12th",
+    "summary_en": "Essential BSEB Class 12 Intermediate exam tips — dummy/final admit card checks, practical schedules, OMR objective rules & official portal verification.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 10K+ Searches",
+      "BSEB Official",
+      "50% OMR Objective",
+      "Check School Stamp"
+    ],
+    "key_takeaway": "Bihar School Examination Board (BSEB) releases Class 12 Intermediate datesheets and notices officially on biharboardonline.bihar.gov.in and its verified social handles. Check dummy and final admit cards carefully for stream, subject codes, and principal signature.",
+    "table": {
+      "caption": "BSEB Class 12 Exam Checkpoints",
+      "headers": [
+        "Stage",
+        "What Students Should Do"
+      ],
+      "rows": [
+        [
+          "Dummy Admit Card",
+          "Report any name, photo, or subject error through school immediately"
+        ],
+        [
+          "Practical Exams",
+          "Confirm lab viva date & record notebook sign-off at your college"
+        ],
+        [
+          "Final Admit Card",
+          "Collect signed & stamped copy; keep 2 laminated backups"
+        ],
+        [
+          "Theory Papers",
+          "Manage 50% OMR MCQs + 50% descriptive writing cleanly"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Scoring High in BSEB’s Objective + Subjective Format",
+        "body": "Bihar Board awards strong marks to students who combine full accuracy in the opening OMR section with crisp, structured headings in short/long answers.",
+        "bullets": [
+          "Answer only the exact required count of objective MCQs — extra bubbles beyond the limit are evaluated strictly in sequence.",
+          "Practice previous 5 years of BSEB model papers to master recurring NCERT-aligned short questions.",
+          "Double-check your Roll Code, Roll Number, and Question Booklet Set Code on the OMR sheet before writing."
+        ]
+      },
+      {
+        "heading": "Gate Entry & Shoe/Apparel Rules",
+        "body": "BSEB enforces strict entry deadlines well ahead of the first bell to curb late arrivals and electronic devices.",
+        "bullets": [
+          "Arrive at your allotted center at least 45–60 minutes prior to paper start.",
+          "Leave smartwatches, phones, Bluetooth earbuds, and paper slips outside the center.",
+          "Carry your original signed admit card and valid photo ID every exam day."
+        ]
+      }
+    ],
+    "steps": [
+      "Verify official exam time tables solely from BSEB notices and your registered college.",
+      "Check Roll Code, stream (Science/Arts/Commerce), and subjects on your final admit card.",
+      "Pack black/blue ballpoint pens, ID, and admit card the night before every paper."
+    ],
+    "tips": [
+      "Keep your BSEB Roll Code + Roll Number saved in your phone notes for fast result checking later.",
+      "Use clean diagrams and underlined keywords in Science and Geography long answers."
+    ],
+    "mistakes": [
+      "Ignoring a wrong subject code printed on the Dummy Admit Card correction window.",
+      "Arriving right at the bell when gates close strictly ahead of exam start.",
+      "Using whitener or scratching circles on the optical OMR answer sheet."
+    ],
+    "cta_links": [
+      {
+        "label": "12th Pass Govt Jobs Guide →",
+        "href": "/blog/12th-pass-govt-jobs-india-list/",
+        "primary": true
+      },
+      {
+        "label": "NCERT Free PDFs Guide",
+        "href": "/blog/ncert-books-official-pdf-download-guide/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "BSEB Bihar Board Portal",
+        "url": "https://biharboardonline.bihar.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where do regular Bihar Board students get their final 12th admit card?",
+        "a": "Directly from their registered school/inter college signed and stamped by the principal."
+      },
+      {
+        "q": "What happens if the Question Set Code is left blank on the OMR sheet?",
+        "a": "It can delay or invalidate automated OMR evaluation — fill it carefully during reading time."
+      },
+      {
+        "q": "Does Bihar Board release official model papers free online?",
+        "a": "Yes — BSEB publishes free sample question papers ahead of every annual examination cycle."
+      }
+    ]
+  },
+  {
+    "slug": "rrb-ntpc-ug-exam-city-slip-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "RRB NTPC UG Exam City Slip & Travel Pass Guide",
+    "title_hi": "RRB NTPC UG एग्जाम सिटी स्लिप व ट्रैवल पास गाइड",
+    "seo_title": "RRB NTPC UG City Slip & Pass Guide",
+    "short_label": "NTPC UG City Slip",
+    "summary_en": "Check your RRB NTPC Undergraduate exam city intimation slip, download SC/ST free rail travel authority, and know exact steps before your e-Call Letter.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 20K+ Searches",
+      "10 Days Before CBT",
+      "Free SC/ST Rail Pass",
+      "12th-Level Posts"
+    ],
+    "key_takeaway": "RRB NTPC Undergraduate (12th-pass clerical/commercial posts) releases Exam City Intimation Slips roughly 10 days before each scheduled CBT shift so candidates can arrange travel early. Eligible SC/ST applicants can also download their free sleeper-class rail travel authority from the same login.",
+    "table": {
+      "caption": "City Slip vs e-Call Letter Timeline",
+      "headers": [
+        "Document",
+        "Release Window",
+        "Used For"
+      ],
+      "rows": [
+        [
+          "Exam City Intimation Slip",
+          "~10 days before CBT",
+          "City name, date, shift & travel booking"
+        ],
+        [
+          "Free Travel Pass (SC/ST)",
+          "With City Slip",
+          "Railway ticket concession authority"
+        ],
+        [
+          "Final e-Call Letter",
+          "~4 days before CBT",
+          "Center address & exam hall entry"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "How to Use the Free SC/ST Railway Travel Authority",
+        "body": "Eligible SC/ST candidates who opted for the free travel pass during online application must print the authority letter cleanly and present original caste proof while booking.",
+        "bullets": [
+          "The travel authority is valid solely for second/sleeper class travel between your home station and exam city.",
+          "Carry your original SC/ST certificate plus valid photo ID during the train journey for TTE verification."
+        ]
+      },
+      {
+        "heading": "Prepare Your NTPC UG Shift Strategy",
+        "body": "Undergraduate NTPC tests 100 objective questions in 90 minutes with 1/3rd negative marking across Mathematics, Reasoning, and General Awareness.",
+        "bullets": [
+          "Check whether you received Shift 1, 2, or 3 so you adjust sleep and meal timing ahead of exam day.",
+          "Book return trains with comfortable buffer time in case biometric exit checks run 30 minutes late."
+        ]
+      }
+    ],
+    "steps": [
+      "Visit your applied regional RRB portal and click the NTPC UG City Intimation link.",
+      "Log in using Registration Number and Date of Birth (DD-MM-YYYY).",
+      "Save the PDF and check back 4 days before your exam date for the final e-Call Letter."
+    ],
+    "tips": [
+      "If you forgot your Registration Number, use the official “Forgot Registration” recovery tool via registered mobile/email.",
+      "Double-check exact city spelling — some boards allot neighboring district centers during peak shifts."
+    ],
+    "mistakes": [
+      "Assuming the City Intimation Slip grants permission to enter the CBT examination lab.",
+      "Booking train tickets without allowing buffer time for strict gate reporting closures.",
+      "Using unofficial Android apps asking for RRB passwords to fetch city slips."
+    ],
+    "cta_links": [
+      {
+        "label": "RRB NTPC Admit Card Guide →",
+        "href": "/blog/rrb-ntpc-admit-card-hall-ticket-guide/",
+        "primary": true
+      },
+      {
+        "label": "12th Pass Govt Jobs",
+        "href": "/jobs/12th-pass/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "RRB Official Portal",
+        "url": "https://www.rrbapply.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I request a change of exam city in RRB NTPC UG?",
+        "a": "No — allotted exam cities and shift timings are final and cannot be changed individually."
+      },
+      {
+        "q": "When does the exact center street address appear?",
+        "a": "On the final e-Call Letter released roughly 4 days before your scheduled CBT date."
+      },
+      {
+        "q": "What negative marking applies in RRB NTPC UG?",
+        "a": "1/3rd mark is deducted for every incorrect answer."
+      }
+    ]
+  },
+  {
+    "slug": "ibps-clerk-mains-exam-pattern-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "IBPS Clerk Mains Exam Pattern & Day Checklist",
+    "title_hi": "IBPS क्लर्क मुख्य परीक्षा पैटर्न व टिप्स",
+    "seo_title": "IBPS Clerk Mains Pattern & Checklist",
+    "short_label": "IBPS Clerk Mains",
+    "summary_en": "Sectional timings, General/Financial Awareness strategy, LPT rules, and exam-day document checklist for IBPS CSA (Clerk) Mains.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 10K+ Searches",
+      "No Interview Stage",
+      "Sectional Timing",
+      "LPT Qualifying"
+    ],
+    "key_takeaway": "IBPS Clerk (CSA) final selection is based 100% on Phase-II Mains marks — there is no interview stage. Qualifying candidates must only clear the state’s Local Language Proficiency Test (LPT) before joining their allotted public sector bank.",
+    "table": {
+      "caption": "IBPS Clerk Mains Typical Sections",
+      "headers": [
+        "Section",
+        "Focus Area",
+        "Strategy Note"
+      ],
+      "rows": [
+        [
+          "General / Financial Awareness",
+          "Last 4–6 months banking & economy",
+          "Highest time-saving scoring block"
+        ],
+        [
+          "General English",
+          "RC, cloze, error spotting, parajumbles",
+          "Prioritize accuracy over blind guesses"
+        ],
+        [
+          "Reasoning & Computer",
+          "Puzzles, seating, coding, basics",
+          "Skip overly long puzzles first"
+        ],
+        [
+          "Quantitative Aptitude",
+          "DI charts, arithmetic, approximations",
+          "Target clean calculation sets"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Why General Awareness Decides Final Bank Allotment",
+        "body": "With strict sectional timers preventing extra time transfers between Maths and Reasoning, candidates who lock strong Financial Awareness marks consistently clear state cut-offs with margin.",
+        "bullets": [
+          "Revise RBI circulars, monetary policy updates, government banking schemes (PMMY, PMJDY, APY), and union budget highlights.",
+          "Practice mock tests strictly under locked sectional timers so you never panic when screens auto-switch."
+        ]
+      },
+      {
+        "heading": "Mandatory Items to Carry for IBPS Mains",
+        "body": "IBPS requires carrying both your Prelims and Mains call letters stamped cleanly from the earlier round.",
+        "bullets": [
+          "Authenticated Prelims Call Letter + Original Mains Call Letter (do not staple over barcodes).",
+          "Original valid photo ID plus one crisp photocopy attached cleanly.",
+          "Additional passport photo matching the uploaded form image (bring glue/ink pad if requested)."
+        ]
+      }
+    ],
+    "steps": [
+      "Download your Mains call letter strictly from ibps.in using Roll/Reg No & DOB.",
+      "Locate your authenticated Prelims call letter and matching original photo ID.",
+      "Revise last 6 months banking/financial current affairs in the final 7 days."
+    ],
+    "tips": [
+      "Because Clerk recruitment has zero interview, every extra 0.5 mark in Mains directly boosts final bank allocation.",
+      "Always verify state-specific LPT rules before assuming exemption from regional language testing."
+    ],
+    "mistakes": [
+      "Losing or leaving behind the authenticated Prelims call letter required at Mains gate check.",
+      "Attempting wild guesses despite 0.25 negative marking per wrong objective answer.",
+      "Forgetting to carry the exact photocopy of the original ID shown at verification."
+    ],
+    "cta_links": [
+      {
+        "label": "IBPS Photo & Sign Preset →",
+        "href": "/tools/presets/ibps-po-photo/",
+        "primary": true
+      },
+      {
+        "label": "Explore Banking Exams",
+        "href": "/exams/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "IBPS Official Website (ibps.in)",
+        "url": "https://www.ibps.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is there an interview for IBPS Clerk (CSA)?",
+        "a": "No — final allotment is decided solely by Mains score plus qualifying the Local Language Proficiency Test."
+      },
+      {
+        "q": "Why do I need my Prelims call letter during the Mains exam?",
+        "a": "IBPS uses the invigilator-authenticated Prelims call letter to verify candidate continuity."
+      },
+      {
+        "q": "Do Prelims marks add to final IBPS Clerk merit?",
+        "a": "No — Prelims is strictly qualifying."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-become-sdm-in-india-pcs-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "How to Become an SDM in India (State PCS Guide)",
+    "title_hi": "SDM कैसे बनें? योग्यता, परीक्षा व चयन प्रक्रिया",
+    "seo_title": "How to Become an SDM (State PCS Guide)",
+    "short_label": "Become SDM Guide",
+    "summary_en": "Complete path to becoming a Sub-Divisional Magistrate (SDM / Deputy Collector) via State PSC exams like UPPSC PCS, BPSC CCE, MPPSC, RPSC RAS & more.",
+    "read_time": "5 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 10K+ Searches",
+      "Any Graduate Stream",
+      "3-Stage State PCS",
+      "Pay Level 9–10"
+    ],
+    "key_takeaway": "To become an SDM (Sub-Divisional Magistrate / Deputy Collector) in India, graduates clear their state’s combined civil services exam (such as UPPSC PCS, BPSC CCE, MPPSC SSE, RPSC RAS, or MPSC Rajyaseva) across three stages: Prelims, Written Mains, and Interview.",
+    "table": {
+      "caption": "Major State PCS Exams Recruiting SDM / Deputy Collector",
+      "headers": [
+        "State",
+        "Exam Name",
+        "Official Portal"
+      ],
+      "rows": [
+        [
+          "Uttar Pradesh",
+          "UPPSC PCS",
+          "uppsc.up.nic.in"
+        ],
+        [
+          "Bihar",
+          "BPSC CCE",
+          "bpsc.bih.nic.in"
+        ],
+        [
+          "Madhya Pradesh",
+          "MPPSC SSE",
+          "mppsc.mp.gov.in"
+        ],
+        [
+          "Rajasthan",
+          "RPSC RAS",
+          "rpsc.rajasthan.gov.in"
+        ],
+        [
+          "Maharashtra",
+          "MPSC Rajyaseva",
+          "mpsc.gov.in"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Minimum Eligibility & Age Criteria",
+        "body": "State civil services welcome graduates from Arts, Commerce, Science, Engineering, Law, or Medical backgrounds — no specific percentage cap is typically imposed for general eligibility.",
+        "bullets": [
+          "Education: Bachelor’s degree in any discipline from a recognized university (final-year rules vary by state).",
+          "Age Limit: commonly 21–35/40 years for General category depending on state, with statutory relaxation for reserved categories and women.",
+          "Language Advantage: comfort in the state’s official language (Hindi, Marathi, Tamil, Telugu, Bengali, etc.) is crucial in Mains and administration."
+        ]
+      },
+      {
+        "heading": "IAS (UPSC) vs State PCS Route to SDM",
+        "body": "Both UPSC IAS probationers and State Civil Service (SCS) Deputy Collectors serve in SDM roles early in their careers, though long-term promotion pathways differ.",
+        "bullets": [
+          "Direct State PCS route lets you stay within your chosen state cadre from Day 1.",
+          "State PCS officers with strong service records become eligible for promotion into the IAS cadre over time.",
+          "Build your foundation with NCERTs (Classes 6–12), standard Polity/History/Economy texts, and state-specific GK."
+        ]
+      }
+    ],
+    "steps": [
+      "Complete One-Time Registration (OTR) on your target state PSC official portal.",
+      "Master NCERT fundamentals alongside state-specific history, geography, and current affairs.",
+      "Practice descriptive Mains answer writing and mock interviews early once Prelims basics stabilize."
+    ],
+    "tips": [
+      "Study two neighboring Hindi-belt PCS syllabi together only if state-specific GS overlap is manageable.",
+      "Verify exact official age cut-off date inside every fresh state PSC advertisement PDF."
+    ],
+    "mistakes": [
+      "Ignoring state-specific GS papers (like UP GS-V/VI or Bihar/MP Special) while preparing solely for UPSC.",
+      "Skipping timed Mains answer-writing practice until after Prelims results.",
+      "Buying unverified paid OTR help — registration on state PSC portals is straightforward and self-service."
+    ],
+    "cta_links": [
+      {
+        "label": "Explore All State PSC Exams →",
+        "href": "/exams/",
+        "primary": true
+      },
+      {
+        "label": "NCERT Free PDFs Guide",
+        "href": "/blog/ncert-books-official-pdf-download-guide/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "UPPSC Official Portal",
+        "url": "https://uppsc.up.nic.in/"
+      },
+      {
+        "label": "UPSC Official Portal",
+        "url": "https://www.upsc.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can an Arts or Commerce graduate become an SDM?",
+        "a": "Yes — any recognized Bachelor’s degree qualifies for State PCS and UPSC civil services."
+      },
+      {
+        "q": "Is there any physical height requirement for SDM?",
+        "a": "No — physical standards apply to Police (DSP) posts, not administrative SDM/Deputy Collector posts."
+      },
+      {
+        "q": "Which route is faster to become SDM — UPSC or State PCS?",
+        "a": "Both lead to SDM postings; State PCS directly recruits into your chosen state’s civil service cadre."
+      }
+    ]
+  },
+  {
+    "slug": "iit-madras-bs-degree-free-courses-guide",
+    "category": "Schemes & Loans",
+    "category_hi": "योजनाएं व लोन",
+    "title_en": "IIT Madras BS Degree & Free SWAYAM / NPTEL Guide",
+    "title_hi": "IIT मद्रास BS डिग्री व फ्री NPTEL / SWAYAM कोर्स",
+    "seo_title": "IIT Madras BS Degree & NPTEL Guide",
+    "short_label": "IIT Madras BS/NPTEL",
+    "summary_en": "Explore IIT Madras online BS in Data Science & Electronic Systems (no JEE needed) plus 100% free NPTEL/SWAYAM video courses open to every Indian student.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 50K+ Searches",
+      "No JEE Required (BS)",
+      "Free NPTEL Lectures",
+      "study.iitm.ac.in"
+    ],
+    "key_takeaway": "IIT Madras lets anyone who passed Class 12 pursue a recognized BS Degree in Data Science or Electronic Systems online (study.iitm.ac.in) via a qualifier exam without JEE — while SWAYAM-NPTEL offers thousands of free IIT lecture courses for students nationwide.",
+    "table": {
+      "caption": "IIT Madras Open Learning Pathways",
+      "headers": [
+        "Program",
+        "Entry Requirement",
+        "Official Portal"
+      ],
+      "rows": [
+        [
+          "BS in Data Science / ES",
+          "Class 12 pass + Qualifier exam (no JEE)",
+          "study.iitm.ac.in"
+        ],
+        [
+          "NPTEL / SWAYAM Courses",
+          "Open to all (free video learning)",
+          "swayam.gov.in / nptel.ac.in"
+        ],
+        [
+          "Certificate Exam (Optional)",
+          "Nominal proctored exam fee for credit",
+          "onlinecourses.nptel.ac.in"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "How the IIT Madras BS Qualifier Works",
+        "body": "Unlike JEE Advanced, the qualifier route evaluates whether you can learn four weeks of foundational coursework directly taught by IIT Madras faculty before advancing to the degree.",
+        "bullets": [
+          "Open to current college students (as a dual degree), working professionals, and fresh Class 12 pass-outs.",
+          "Flexible exit options let learners earn a Foundation Certificate, Diploma in Programming/Data Science, BSc, or full 4-year BS.",
+          "Fee waivers apply for eligible economically weaker, SC/ST, and PwD learners with valid income/category certificates."
+        ]
+      },
+      {
+        "heading": "Using Free NPTEL Courses for Placements & GATE",
+        "body": "Even if you do not enroll in a full degree, NPTEL courses hosted jointly by IITs and IISc rank among the highest-quality free engineering, CS, math, and management resources online.",
+        "bullets": [
+          "Audit every lecture, assignment, and transcript free at ₹0 on nptel.ac.in.",
+          "Pay only the optional proctored exam fee if you need a transferable university credit certificate."
+        ]
+      }
+    ],
+    "steps": [
+      "Visit study.iitm.ac.in for the online BS degree or swayam.gov.in for free courses.",
+      "Check current qualifier deadlines, syllabus demos, and income-based fee waiver forms.",
+      "Keep scanned Class 12 marksheet and income/category PDFs ready before applying."
+    ],
+    "tips": [
+      "Pair an offline local degree with IIT Madras BS Foundation/Diploma only if you can commit 10–15 hrs/week consistently.",
+      "Download official income certificate formats early if claiming SC/ST/EWS tuition waivers."
+    ],
+    "mistakes": [
+      "Assuming IIT Madras online BS is only for full-time JEE rank holders.",
+      "Paying third-party websites for NPTEL lecture videos that are officially free on YouTube and swayam.gov.in.",
+      "Enrolling in 4 courses simultaneously during semester exams without checking workload."
+    ],
+    "cta_links": [
+      {
+        "label": "Student Scholarships Hub →",
+        "href": "/schemes/students/",
+        "primary": true
+      },
+      {
+        "label": "Compress Certificate PDFs",
+        "href": "/tools/pdf-compressor/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "IIT Madras Online BS Portal",
+        "url": "https://study.iitm.ac.in/"
+      },
+      {
+        "label": "SWAYAM Official Portal",
+        "url": "https://swayam.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is JEE required for the IIT Madras BS in Data Science?",
+        "a": "No — admission runs through a dedicated qualifier course and exam open to eligible Class 12 pass-outs."
+      },
+      {
+        "q": "Are NPTEL video lectures completely free?",
+        "a": "Yes — all lectures are free to watch; a fee applies only if you sit the optional proctored certificate exam."
+      },
+      {
+        "q": "Can I pursue the BS degree alongside a regular college degree?",
+        "a": "Yes — thousands of students take it concurrently as a dual qualification."
+      }
+    ]
+  },
+  {
+    "slug": "board-exam-2027-prep-rules-india",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "Board Exam 2027 Preparation & Hall Rules (India)",
+    "title_hi": "बोर्ड परीक्षा 2027 तैयारी व परीक्षा हॉल नियम",
+    "seo_title": "Board Exam 2027 Rules & Prep Checklist",
+    "short_label": "Board Exam 2027",
+    "summary_en": "Practical checklist for CBSE, ICSE, UP, Bihar, MH, MP & RBSE Class 10/12 board students — admit card checks, answer presentation & DigiLocker marksheet prep.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 2K+ Active",
+      "CBSE · ICSE · State Boards",
+      "Exam-Day Rules",
+      "Zero Paper-Leak Scams"
+    ],
+    "key_takeaway": "Across CBSE, CISCE, and Indian state boards, top exam-day reliability comes from three checks: verifying spelling/subjects on the stamped admit card early, reaching centers 45 minutes ahead with transparent stationery, and revising official board sample papers over viral guesswork.",
+    "table": {
+      "caption": "Core Official Indian Board Websites",
+      "headers": [
+        "Board",
+        "Official Domain",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "CBSE",
+          "cbse.gov.in",
+          "Datesheets, sample papers & circulars"
+        ],
+        [
+          "CISCE (ICSE/ISC)",
+          "cisce.org",
+          "Time tables & official regulations"
+        ],
+        [
+          "UPMSP (UP Board)",
+          "upmsp.edu.in",
+          "High School & Intermediate notices"
+        ],
+        [
+          "MSBSHSE (MH)",
+          "mahahsscboard.in",
+          "SSC & HSC exam schedules"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Smart Final-60-Day Revision Routine",
+        "body": "Board papers reward clarity, NCERT conceptual accuracy, and tidy presentation far more than rote cramming from ten different guidebooks.",
+        "bullets": [
+          "Solve at least 5 full-length official sample papers under exact 3-hour exam timers.",
+          "Build one-page formula sheets (Physics, Chemistry, Math) and timeline sheets (History, Civics).",
+          "Sleep 7+ hours the week of exams — fatigue causes careless arithmetic and bubbling errors."
+        ]
+      },
+      {
+        "heading": "Avoid Viral Paper-Leak & Fake Result Hoaxes",
+        "body": "Every board season triggers Telegram channels selling fake “leaked question papers” and spoofed datesheet PDFs.",
+        "bullets": [
+          "Trust only circulars carrying an official board signature and file number on the real .gov.in / .org domain.",
+          "Never pay for “predicted papers” or “mark-increase” calls — both are cyber scams."
+        ]
+      }
+    ],
+    "steps": [
+      "Download the official datesheet and latest marking scheme directly from your board site.",
+      "Check name, parents’ names, DOB, photo, and subject codes on your stamped admit card.",
+      "Pack transparent pouch, pens, scale, ID, and admit card before sleeping each exam eve."
+    ],
+    "tips": [
+      "Link your Aadhaar & board roll info in DigiLocker after exams so digital marksheets download effortlessly.",
+      "Spend the first 15 minutes reading the paper calmly and outlining high-mark answers first."
+    ],
+    "mistakes": [
+      "Carrying opaque pencil boxes, smartwatches, or scribbled formula slips inside exam gates.",
+      "Skipping clean margins, step-wise Math calculations, and labeled diagrams.",
+      "Trusting unofficial YouTube thumbnails announcing sudden datesheet postponements."
+    ],
+    "cta_links": [
+      {
+        "label": "NCERT Free PDFs Guide →",
+        "href": "/blog/ncert-books-official-pdf-download-guide/",
+        "primary": true
+      },
+      {
+        "label": "UP Board 10th Tips",
+        "href": "/blog/up-board-10th-exam-datesheet-admit-card-2027/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "CBSE Official Website",
+        "url": "https://www.cbse.gov.in/"
+      },
+      {
+        "label": "CISCE Official Website",
+        "url": "https://cisce.org/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are electronic watches allowed in CBSE/State board exams?",
+        "a": "No — smartwatches, calculators, and mobile phones are strictly prohibited; stick to plain analog watches only if allowed by your board."
+      },
+      {
+        "q": "How do I fix a spelling error on my board admit card?",
+        "a": "Report immediately to your school principal so correction requests reach the regional board office before exams."
+      },
+      {
+        "q": "Where can I get official sample question papers free?",
+        "a": "Directly on cbseacademic.nic.in or your respective state board’s official website."
+      }
+    ]
+  },
+  {
+    "slug": "employment-news-rojgar-samachar-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "Employment News (Rojgar Samachar) Weekly Guide",
+    "title_hi": "रोज़गार समाचार (Employment News) साप्ताहिक गाइड",
+    "seo_title": "Employment News / Rojgar Samachar Guide",
+    "short_label": "Rojgar Samachar",
+    "summary_en": "How to read official weekly central govt, PSU, Defence, Railway & University vacancies published inside Employment News (Rojgar Samachar).",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: Active",
+      "Ministry of I&B",
+      "Weekly Official Edition",
+      "employmentnews.gov.in"
+    ],
+    "key_takeaway": "Employment News (English) and Rojgar Samachar (Hindi/Urdu), published weekly by the Ministry of Information & Broadcasting on employmentnews.gov.in, serve as India’s official newspaper record of central government, PSU, Armed Forces, and autonomous body vacancies.",
+    "table": {
+      "caption": "What Appears Inside Every Weekly Issue",
+      "headers": [
+        "Section",
+        "Examples Covered"
+      ],
+      "rows": [
+        [
+          "Central Ministries",
+          "Group A/B/C deputation, direct & contractual notices"
+        ],
+        [
+          "Defence & Paramilitary",
+          "BRO, Indian Army, Navy, Air Force, Coast Guard"
+        ],
+        [
+          "PSUs & Banks",
+          "DRDO, ISRO, BEL, NTPC, BHEL, public banks"
+        ],
+        [
+          "Universities & Research",
+          "Faculty, scientist, JRF & lab staff posts"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Why Check Employment News Alongside Job Portals",
+        "body": "Many specialized central ministries, autonomous research labs, and offline postal-application jobs appear first inside Employment News — often with far lower competition than viral SSC or Railway notifications.",
+        "bullets": [
+          "Verify Advertisement Number and “Closing Date = X days from publication in Employment News” carefully.",
+          "Offline jobs published here frequently require speed-post envelopes superscribed with the exact post name and category."
+        ]
+      },
+      {
+        "heading": "Spot Fake Clippings Fast",
+        "body": "Scammers occasionally paste edited newspaper layouts onto WhatsApp groups. Cross-verify every notice directly against the recruiting ministry’s official homepage.",
+        "bullets": [
+          "Use employmentnews.gov.in e-paper or verified library/CSC editions rather than forwarded cropped screenshots.",
+          "Always pay application fees only through the official Bharatkosh, DD, or board portal link named in the PDF."
+        ]
+      }
+    ],
+    "steps": [
+      "Open employmentnews.gov.in weekly every Saturday for the fresh edition.",
+      "Check closing dates calculated from the exact issue publication Saturday.",
+      "Cross-open the hiring organization’s own .gov.in / .ac.in careers page for the full form PDF."
+    ],
+    "tips": [
+      "Remember many offline recruitment deadlines count 21 or 30 days strictly from the Saturday Employment News release date.",
+      "Keep a small stash of self-addressed envelopes and passport photos ready if applying to Defence/Ministry offline roles."
+    ],
+    "mistakes": [
+      "Applying solely from a cropped social media image missing page-2 eligibility footnotes.",
+      "Misreading “Last date from publication” as the date you saw the screenshot online.",
+      "Skipping registered/speed-post tracking receipts for offline submissions."
+    ],
+    "cta_links": [
+      {
+        "label": "Browse Verified Govt Jobs →",
+        "href": "/jobs/",
+        "primary": true
+      },
+      {
+        "label": "Spot Fake Job Websites",
+        "href": "/blog/how-to-spot-fake-govt-job-websites/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "Employment News Official Portal",
+        "url": "https://www.employmentnews.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which government ministry publishes Employment News?",
+        "a": "Publications Division under the Ministry of Information & Broadcasting, Government of India."
+      },
+      {
+        "q": "What languages is Rojgar Samachar published in?",
+        "a": "English (Employment News), Hindi (Rojgar Samachar), and Urdu editions."
+      },
+      {
+        "q": "Do offline Employment News jobs accept online payments?",
+        "a": "Only if explicitly stated in the full official notification; many use DD, IPO, or Bharatkosh receipts."
+      }
+    ]
+  },
+  {
+    "slug": "teacher-govt-jobs-tet-guide-india",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "Govt Teacher Jobs & TET Exams Guide (India)",
+    "title_hi": "सरकारी शिक्षक भर्ती व TET परीक्षा गाइड (भारत)",
+    "seo_title": "Govt Teacher Jobs & TET Exams Guide",
+    "short_label": "Teacher Jobs & TET",
+    "summary_en": "Roadmap to becoming a government school teacher (PRT, TGT, PGT) across KVS, NVS, EMRS, DSSSB, CTET & State TETs like WB TET, UPTET, REET & BPSC TRE.",
+    "read_time": "5 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 5K+ Searches",
+      "PRT · TGT · PGT",
+      "Lifetime TET Validity",
+      "Central & State Boards"
+    ],
+    "key_takeaway": "Most permanent government school teaching posts in India require two steps: clearing a Teacher Eligibility Test (CTET for central schools like KVS/NVS/DSSSB or respective State TET like WB TET, UPTET, REET, HTET, KTET), followed by the board’s main recruitment exam.",
+    "table": {
+      "caption": "Teaching Levels & Required Qualifications",
+      "headers": [
+        "Level",
+        "Classes",
+        "Core Qualification"
+      ],
+      "rows": [
+        [
+          "PRT (Primary)",
+          "1 – 5",
+          "D.El.Ed / BTC + Paper-I TET"
+        ],
+        [
+          "TGT (Trained Graduate)",
+          "6 – 8 / 10",
+          "Graduate + B.Ed + Paper-II TET"
+        ],
+        [
+          "PGT (Post Graduate)",
+          "11 – 12",
+          "Master’s in Subject + B.Ed (TET varies)"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Central vs State School Recruitment Boards",
+        "body": "Keeping CTET qualified opens doors nationwide while your home state TET unlocks high-volume state teacher drives.",
+        "bullets": [
+          "Central Schools: KVS (Kendriya Vidyalaya), NVS (Navodaya Vidyalaya), EMRS, AWES (Army Public Schools), DSSSB Delhi.",
+          "Major State Boards: BPSC TRE (Bihar), UPESSC (UP), WBBPE/WBSSC (West Bengal), RPSC/RSMSSB (Rajasthan), MP ESB, TN TRB."
+        ]
+      },
+      {
+        "heading": "Document Readiness for Teacher Counselling",
+        "body": "Teacher recruitments scrutinize NCTE recognition of your D.El.Ed / B.Ed college carefully during verification.",
+        "bullets": [
+          "Keep semester marksheets, NCTE institute approval copy (if requested), and lifetime TET certificate together.",
+          "Verify exact subject-combination norms (especially for TGT Science, Math, and Social Studies posts)."
+        ]
+      }
+    ],
+    "steps": [
+      "Choose your target level (PRT, TGT, or PGT) matching your completed D.El.Ed / B.Ed / PG degree.",
+      "Clear CTET Paper-I / Paper-II alongside your home state TET exam.",
+      "Track KVS, NVS, DSSSB, EMRS, and state board recruitment notifications cleanly."
+    ],
+    "tips": [
+      "Bilingual proficiency (English + Hindi or state regional language) helps clear demo classes and interviews in KVS/NVS.",
+      "Focus heavily on Child Development & Pedagogy (CDP) — it overlaps across nearly every TET exam."
+    ],
+    "mistakes": [
+      "Applying for PRT posts solely with a B.Ed degree without checking current NCTE/Supreme Court eligibility norms.",
+      "Forgetting required graduation subject combinations for TGT Science or Social Science posts.",
+      "Relying on unverified private coaching sites for official TET certificate downloads."
+    ],
+    "cta_links": [
+      {
+        "label": "Explore All TET & Teaching Exams →",
+        "href": "/exams/",
+        "primary": true
+      },
+      {
+        "label": "CTET Paper 1 & 2 Guide",
+        "href": "/blog/ctet-exam-eligibility-paper-1-2-guide/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "CTET Official Portal (ctet.nic.in)",
+        "url": "https://ctet.nic.in/"
+      },
+      {
+        "label": "KVS Official Website",
+        "url": "https://kvsangathan.nic.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is CTET certificate valid for life?",
+        "a": "Yes — per NCTE/CBSE rules, CTET qualifying certificates carry lifetime validity."
+      },
+      {
+        "q": "Does CTET replace West Bengal or UP State TET?",
+        "a": "CTET works for central schools (KVS/NVS/DSSSB/EMRS) and states that accept it; check each state board’s notification."
+      },
+      {
+        "q": "Is B.Ed mandatory for PGT posts?",
+        "a": "Most central and state PGT notifications require a Master’s degree plus B.Ed (verify specific subject exemptions in the notice)."
+      }
+    ]
+  },
+  {
+    "slug": "karnataka-school-sslc-puc-schemes-guide",
+    "category": "Schemes & Loans",
+    "category_hi": "योजनाएं व लोन",
+    "title_en": "Karnataka Schools, SSLC/PUC & Student Portals",
+    "title_hi": "कर्नाटक स्कूल, SSLC/PUC व छात्र पोर्टल गाइड",
+    "seo_title": "Karnataka SSLC, PUC & Schemes Guide",
+    "short_label": "Karnataka Education",
+    "summary_en": "Key official Karnataka education & citizen links — KSEAB SSLC/PUC updates, school holiday notices, SSP Karnataka scholarships & Seva Sindhu.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 5K+ Searches",
+      "KSEAB SSLC / PUC",
+      "SSP Scholarships",
+      "Seva Sindhu"
+    ],
+    "key_takeaway": "Students and parents in Karnataka can access official SSLC/2nd PUC exam timetables on kseab.karnataka.gov.in, student scholarships via SSP (ssp.postmatric.karnataka.gov.in), and verified welfare schemes/guarantee applications through Seva Sindhu.",
+    "table": {
+      "caption": "Essential Karnataka Official Portals",
+      "headers": [
+        "Service",
+        "Official Website"
+      ],
+      "rows": [
+        [
+          "SSLC / 2nd PUC Board",
+          "kseab.karnataka.gov.in"
+        ],
+        [
+          "SSP Scholarships",
+          "ssp.postmatric.karnataka.gov.in"
+        ],
+        [
+          "Seva Sindhu Guarantees",
+          "sevasindhugs.karnataka.gov.in"
+        ],
+        [
+          "KPSC / KEA Recruitment",
+          "kpsc.kar.nic.in / cetonline.karnataka.gov.in"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "School Holidays & Board Exam Announcements",
+        "body": "State-wide holiday calendars are published by the Karnataka Department of School Education, while rain/weather closures are declared district-wise by respective Deputy Commissioners (DC).",
+        "bullets": [
+          "Verify sudden school closure news via official district DC notices or recognized state education circulars.",
+          "Check SSLC and 2nd PUC model papers and three-exam cycle schedules strictly on kseab.karnataka.gov.in."
+        ]
+      },
+      {
+        "heading": "Keep SATS & RD Numbers Ready for SSP",
+        "body": "Karnataka scholarship and guarantee portals rely directly on standardized digital IDs that prevent manual paperwork delays.",
+        "bullets": [
+          "Keep your 9-digit SATS student ID, RD caste/income certificate number, and Aadhaar e-KYC active.",
+          "Ensure bank accounts are NPCI Aadhaar-seeded before applying on SSP."
+        ]
+      }
+    ],
+    "steps": [
+      "Confirm SSLC/PUC circulars exclusively on kseab.karnataka.gov.in.",
+      "Renew RD-number caste/income certificates at Nadakacheri/KarnatakaOne ahead of SSP deadlines.",
+      "Track guarantee and scholarship statuses directly inside Seva Sindhu or SSP dashboards."
+    ],
+    "tips": [
+      "Note down your SATS ID inside your permanent school folder — SSP requires it across academic years.",
+      "Explore FormWaala’s Karnataka Schemes Hub for Gruha Lakshmi, Yuva Nidhi, Shakti, and Gruha Jyothi guides."
+    ],
+    "mistakes": [
+      "Sharing OTPs with unofficial agents promising instant SSP or Seva Sindhu approval.",
+      "Uploading expired RD certificates when applying for fresh post-matric scholarships.",
+      "Relying on viral forwarded clips for district school holiday confirmations."
+    ],
+    "cta_links": [
+      {
+        "label": "Karnataka State Schemes Hub →",
+        "href": "/schemes/state/karnataka/",
+        "primary": true
+      },
+      {
+        "label": "Browse All Free Tools",
+        "href": "/tools/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "KSEAB Karnataka Board",
+        "url": "https://kseab.karnataka.gov.in/"
+      },
+      {
+        "label": "Karnataka State Portal",
+        "url": "https://www.karnataka.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where are official SSLC & 2nd PUC results checked in Karnataka?",
+        "a": "On karresults.nic.in and kseab.karnataka.gov.in."
+      },
+      {
+        "q": "What is SATS ID used for on SSP Karnataka?",
+        "a": "It links your verified school/college enrollment history automatically during scholarship applications."
+      },
+      {
+        "q": "Who announces local rain holidays for schools in Karnataka?",
+        "a": "The respective district Deputy Commissioner (DC) issues local weather-closure orders."
+      }
+    ]
+  },
+  {
+    "slug": "nirf-india-college-ranking-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "NIRF India College & University Ranking Guide",
+    "title_hi": "NIRF भारत कॉलेज व यूनिवर्सिटी रैंकिंग गाइड",
+    "seo_title": "NIRF India College Ranking Guide",
+    "short_label": "NIRF Rankings",
+    "summary_en": "How the Ministry of Education’s NIRF rankings evaluate Indian IITs, NITs, AIIMS, IIMs, Law & Degree colleges — and how students should use them during counselling.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: 1K+ Searches",
+      "Ministry of Education",
+      "5 Core Parameters",
+      "nirfindia.org"
+    ],
+    "key_takeaway": "NIRF (nirfindia.org) is the Government of India’s official ranking framework comparing universities, engineering, management, medical, pharmacy, law, and degree colleges across five data-backed parameters — free to inspect before JoSAA, NEET, CLAT, or CUET counselling.",
+    "table": {
+      "caption": "Five Core NIRF Evaluation Parameters",
+      "headers": [
+        "Parameter",
+        "What It Measures"
+      ],
+      "rows": [
+        [
+          "TLR (Teaching, Learning & Resources)",
+          "Faculty ratio, labs, funding & PhD strength"
+        ],
+        [
+          "RP (Research & Professional Practice)",
+          "Publications, patents & sponsored projects"
+        ],
+        [
+          "GO (Graduation Outcomes)",
+          "Placement salaries, higher studies & exam passes"
+        ],
+        [
+          "OI (Outreach & Inclusivity)",
+          "Regional diversity, women & economically weaker access"
+        ],
+        [
+          "PR (Perception)",
+          "Peer academic & employer reputation"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "How to Compare Colleges Beyond Rank Numbers",
+        "body": "Two colleges separated by 15 spots on an overall list can differ drastically in hostel cost, branch placement, or campus culture. Always open the institute’s downloadable NIRF PDF.",
+        "bullets": [
+          "Check median salary (not just highest package) inside the Graduation Outcomes table.",
+          "Review actual enrolled student intake vs graduating count and PhD student share.",
+          "Check whether a college sits inside the Overall, University, or dedicated Engineering/Management category."
+        ]
+      },
+      {
+        "heading": "Using NIRF With PM-Vidyalaxmi & Education Loans",
+        "body": "Many Indian public banks and PM-Vidyalaxmi education loan tiers tie preferential collateral-free limits and faster approvals directly to top-ranked NIRF institutions.",
+        "bullets": [
+          "Check whether your admitted campus features on the latest PM-Vidyalaxmi QHEI eligible institute list.",
+          "Always verify NAAC accreditation and UGC/AICTE approval alongside NIRF rank."
+        ]
+      }
+    ],
+    "steps": [
+      "Open nirfindia.org and choose your exact category (Engineering, Medical, Overall, College, Law, etc.).",
+      "Click the PDF icon beside any shortlisted college to inspect actual placement and intake data.",
+      "Compare fee ROI, location, and PM-Vidyalaxmi loan eligibility before locking counselling choices."
+    ],
+    "tips": [
+      "Look at 3-year ranking trends rather than one sudden jump before finalizing admissions.",
+      "Remember specialized institutes (like pure law or pharmacy schools) appear only in their subject list."
+    ],
+    "mistakes": [
+      "Picking a college solely by paid private magazine banners instead of official nirfindia.org data.",
+      "Trusting “highest international package” marketing posters instead of NIRF median salary stats.",
+      "Forgetting to verify active UGC/AICTE/NMC affiliation on the official regulator website."
+    ],
+    "cta_links": [
+      {
+        "label": "Education Loan & Student Schemes →",
+        "href": "/schemes/students/",
+        "primary": true
+      },
+      {
+        "label": "CUET & Entrance Exams",
+        "href": "/exams/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "NIRF Official Portal (nirfindia.org)",
+        "url": "https://www.nirfindia.org/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Who publishes official NIRF rankings in India?",
+        "a": "The Ministry of Education, Government of India, on nirfindia.org."
+      },
+      {
+        "q": "Do NIRF rankings help with government education loans?",
+        "a": "Yes — top-ranked institutions qualify for streamlined collateral-free terms under PM-Vidyalaxmi and bank scholar loans."
+      },
+      {
+        "q": "Where can I check a college’s real median salary?",
+        "a": "Inside its official downloadable Data PDF next to its name on nirfindia.org."
+      }
+    ]
+  },
+  {
+    "slug": "tamil-nadu-municipal-tnpsc-jobs-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "Tamil Nadu Municipal & TNPSC Jobs Guide",
+    "title_hi": "तमिलनाडु नगर पालिका व TNPSC भर्ती गाइड",
+    "seo_title": "TN Municipal & TNPSC Jobs Guide",
+    "short_label": "TN Municipal & TNPSC",
+    "summary_en": "Key official portals for Tamil Nadu recruitment — TNPSC Group 1/2/4, Municipal Administration & Water Supply (MAWS), TRB, TNUSRB & state welfare links.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "Trend: Active",
+      "TNMAWS & TNPSC",
+      "Tamil Eligibility Test",
+      "tn.gov.in Portals"
+    ],
+    "key_takeaway": "Tamil Nadu municipal engineering, town planning, clerical, and state civil vacancies publish officially through TNMAWS (tnmaws.tn.gov.in) and TNPSC (tnpsc.gov.in). Most state recruitment exams also require clearing a mandatory Tamil Language Eligibility paper.",
+    "table": {
+      "caption": "Core Tamil Nadu Official Recruitment Portals",
+      "headers": [
+        "Board / Department",
+        "Roles",
+        "Official Portal"
+      ],
+      "rows": [
+        [
+          "TNPSC",
+          "Group 1, 2, 2A, 4, VAO, EO",
+          "tnpsc.gov.in"
+        ],
+        [
+          "TNMAWS",
+          "Municipal AE, Town Planning, Sanitary",
+          "tnmaws.tn.gov.in"
+        ],
+        [
+          "TNUSRB",
+          "Police Constable, SI & Fire",
+          "tnusrb.tn.gov.in"
+        ],
+        [
+          "TN TRB",
+          "PG/UG/BT Assistant Teachers",
+          "trb.tn.gov.in"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Mandatory OTR & Tamil Paper Requirements",
+        "body": "Keeping your One-Time Registration linked with Aadhaar ensures smooth hall ticket generation across TNPSC and allied state boards.",
+        "bullets": [
+          "Keep PSTM (Persons Studied in Tamil Medium) certificates ready if claiming medium-based reservation.",
+          "Practice Tamil eligibility comprehension and grammar alongside General Studies and Aptitude."
+        ]
+      },
+      {
+        "heading": "Top Tamil Nadu Citizen Schemes to Know",
+        "body": "Alongside jobs, Tamil Nadu residents can explore verified education and family welfare schemes on FormWaala’s state hub.",
+        "bullets": [
+          "Pudhumai Penn, Tamizh Pudhalvan, Naan Mudhalvan, Kalaignar Magalir Urimai & CMCHIS Health Insurance."
+        ]
+      }
+    ],
+    "steps": [
+      "Complete OTR on tnpscexams.in or check active notifications on tnmaws.tn.gov.in.",
+      "Upload JPG photo with white background and clean signature per active brochure.",
+      "Keep community, nativity, and PSTM certificates scanned cleanly below PDF size limits."
+    ],
+    "tips": [
+      "Verify PSTM certificates cover every single class up to the prescribed degree level before claiming quota.",
+      "Check TNPSC annual planner PDF every December/January to schedule Group 2 & Group 4 preparation."
+    ],
+    "mistakes": [
+      "Skipping Aadhaar linking inside TNPSC OTR (mandatory before hall ticket download).",
+      "Applying via lookalike private job blogs rather than .tn.gov.in portals.",
+      "Overlooking Tamil language qualifying minimums while focusing exclusively on General Studies."
+    ],
+    "cta_links": [
+      {
+        "label": "Tamil Nadu Schemes Hub →",
+        "href": "/schemes/state/tamil-nadu/",
+        "primary": true
+      },
+      {
+        "label": "Explore TNPSC Exam Specs",
+        "href": "/exams/tnpsc-group-4/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "TNPSC Official Portal",
+        "url": "https://www.tnpsc.gov.in/"
+      },
+      {
+        "label": "Tamil Nadu State Portal",
+        "url": "https://www.tn.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where are Tamil Nadu municipal corporation vacancies advertised?",
+        "a": "On the Municipal Administration & Water Supply portal (tnmaws.tn.gov.in) and through TNPSC."
+      },
+      {
+        "q": "Is Tamil Language Eligibility mandatory in TNPSC exams?",
+        "a": "Yes — qualifying scores in the Tamil Eligibility paper are required across most state recruitments."
+      },
+      {
+        "q": "What is PSTM certificate used for in Tamil Nadu jobs?",
+        "a": "It supports reservation eligibility for candidates who completed prescribed schooling/degrees in Tamil medium."
+      }
+    ]
+  },
+  {
+    "slug": "ssc-otr-one-time-registration-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "SSC OTR (One-Time Registration) Guide on ssc.gov.in",
+    "title_hi": "SSC OTR (वन-टाइम रजिस्ट्रेशन) गाइड — ssc.gov.in",
+    "seo_title": "SSC OTR Registration Guide (ssc.gov.in)",
+    "short_label": "SSC OTR Guide",
+    "summary_en": "Step-by-step guide to completing your permanent SSC OTR on the new ssc.gov.in portal — avoid password locks, old portal confusion & live photo errors.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "New ssc.gov.in Portal",
+      "1-Time Permanent ID",
+      "Free Registration",
+      "CGL · CHSL · GD · MTS"
+    ],
+    "key_takeaway": "Old registrations from ssc.nic.in do NOT carry over to the new ssc.gov.in portal. Every candidate must complete one fresh free One-Time Registration (OTR) on ssc.gov.in (or the mySSC app) using Class 10 details, Aadhaar, and an active mobile/email.",
+    "table": {
+      "caption": "4-Step SSC OTR Flow",
+      "headers": [
+        "Step",
+        "Details Required"
+      ],
+      "rows": [
+        [
+          "1. Personal Details",
+          "Aadhaar/ID, Name, Parents’ Names, DOB (per Class 10)"
+        ],
+        [
+          "2. Contact OTP",
+          "Active Mobile Number & Email verification"
+        ],
+        [
+          "3. Password Setup",
+          "Custom password + 2 security questions"
+        ],
+        [
+          "4. Additional Info",
+          "Category, nationality, identification mark & address"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Common SSC OTR Errors & How to Avoid Them",
+        "body": "Because SSC locks core OTR fields after final submission to preserve integrity across CGL, CHSL, GD, MTS, CPO, and JE, even tiny typos cost hours of helpdesk tickets.",
+        "bullets": [
+          "Type your Name and DOB letter-for-letter from your Class 10 Matriculation Certificate (do not add Mr./Ms.).",
+          "Do not submit a second duplicate OTR if you forget your password — use Forgot Password OTP instead.",
+          "Check your identification mark carefully (e.g., “a mole on right cheek”) — it is matched during biometric DV."
+        ]
+      },
+      {
+        "heading": "Prepare Signature & Live Webcam Before Applying",
+        "body": "Completing OTR unlocks one-click applications whenever new notifications open, leaving only live photo capture and signature upload.",
+        "bullets": [
+          "Use FormWaala’s SSC Signature Resizer (10–20 KB) to prep crisp horizontal running-hand ink scans.",
+          "Install the official mySSC Android app ahead of closing week for reliable live webcam photo capture."
+        ]
+      }
+    ],
+    "steps": [
+      "Open ssc.gov.in → Login or Register → Register Now.",
+      "Enter Class 10 details, verify mobile & email OTPs, and set a strong password.",
+      "Save your generated Registration Number permanently before applying to any SSC exam."
+    ],
+    "tips": [
+      "Complete OTR on a calm weekday morning instead of the final week of CGL or GD closures.",
+      "Keep a screenshot of your OTR summary PDF backed up safely in email/Drive."
+    ],
+    "mistakes": [
+      "Trying to log in on ssc.gov.in using an old registration ID created on legacy ssc.nic.in.",
+      "Creating two OTR accounts with separate emails when an OTP fails temporarily.",
+      "Entering nickname initials instead of the full Class 10 certificate spelling."
+    ],
+    "cta_links": [
+      {
+        "label": "SSC Signature Resizer (10–20 KB) →",
+        "href": "/tools/presets/ssc-cgl-signature/",
+        "primary": true
+      },
+      {
+        "label": "SSC Photo & Sign Rules",
+        "href": "/blog/ssc-photo-signature-size-rules/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "SSC Official Portal (ssc.gov.in)",
+        "url": "https://ssc.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do old ssc.nic.in registrations work on ssc.gov.in?",
+        "a": "No — every applicant must complete one fresh free OTR on ssc.gov.in."
+      },
+      {
+        "q": "Is there any fee for SSC OTR?",
+        "a": "No — One-Time Registration is completely free; exam fees apply only per individual application."
+      },
+      {
+        "q": "Can I edit my OTR details later?",
+        "a": "Only limited fields can be updated inside your profile; verify Class 10 name and DOB carefully before locking OTR."
+      }
+    ]
+  },
+  {
+    "slug": "upsc-otr-registration-photo-edit-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "UPSC OTR Guide: Register, Edit & Photo Rules",
+    "title_hi": "UPSC OTR गाइड: रजिस्ट्रेशन, सुधार व फोटो नियम",
+    "seo_title": "UPSC OTR & Photo Rules Guide",
+    "short_label": "UPSC OTR Guide",
+    "summary_en": "One-Time Registration rules on upsconline.nic.in for IAS/CSE, NDA, CDS, CAPF, IES & EPFO — including photo/signature rules & lifetime edit limits.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "upsconline.nic.in",
+      "Lifetime OTR ID",
+      "CSE · NDA · CDS · CAPF",
+      "One-Time Major Edit"
+    ],
+    "key_takeaway": "UPSC requires mandatory One-Time Registration (OTR) on upsconline.nic.in for CSE, NDA, CDS, CAPF, ESE, and EPFO applications. Roughly 70% of your profile auto-fills across future exams, and major OTR corrections are permitted only once in a lifetime.",
+    "table": {
+      "caption": "Key UPSC OTR Rules to Remember",
+      "headers": [
+        "Rule",
+        "What Applies"
+      ],
+      "rows": [
+        [
+          "Official Portal",
+          "upsconline.nic.in"
+        ],
+        [
+          "Registration Fee",
+          "₹0 (free for all categories)"
+        ],
+        [
+          "Name / DOB / Gender Edit",
+          "Restricted — check notice window carefully"
+        ],
+        [
+          "Photo Spec",
+          "White background JPG (recent, clear face)"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Why Accuracy Inside UPSC OTR Matters",
+        "body": "Because UPSC ties a single permanent OTR ID across Civil Services, Defence, and Engineering notifications, careless entries made during your first NDA or CDS attempt can echo into future CSE forms.",
+        "bullets": [
+          "Match Class 10 board roll number, name, parents’ names, and DOB character-for-character.",
+          "Register using an email and mobile number you control personally for the next 5+ years.",
+          "Read active notification rules carefully for photo-with-name-and-date requirements if notified."
+        ]
+      },
+      {
+        "heading": "Smooth Document Prep Before Part-I & Part-II",
+        "body": "Have clean JPG files and merged PDFs ready before opening the application window so sessions never expire.",
+        "bullets": [
+          "Photo & Signature JPGs: clean white background, crisp edges, zero shadows.",
+          "Photo ID PDF: match exact ID card number (Aadhaar/PAN/Passport/Voter ID) you will carry to the exam hall."
+        ]
+      }
+    ],
+    "steps": [
+      "Open upsconline.nic.in and complete New Registration with Class 10 particulars.",
+      "Verify both Mobile OTP and Email OTP to unlock your permanent OTR ID.",
+      "Log in with OTR ID to fill Part-I/Part-II for CSE, NDA, CDS, or CAPF."
+    ],
+    "tips": [
+      "Download the UPSC OTR profile slip as PDF right after locking your details.",
+      "Remember UPSC does not allow unlimited name/DOB changes — check twice before tapping Final Submit."
+    ],
+    "mistakes": [
+      "Using an older photograph or skipping recent name/date overlays when specifically requested by the active UPSC notice.",
+      "Choosing a photo ID PDF number that you later leave at home on exam morning.",
+      "Waiting until the final 24 hours when server queues surge nationwide."
+    ],
+    "cta_links": [
+      {
+        "label": "UPSC Photo Preset Tool →",
+        "href": "/tools/presets/upsc-cse-photo/",
+        "primary": true
+      },
+      {
+        "label": "Browse All UPSC Exams",
+        "href": "/exams/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "UPSC Online Portal",
+        "url": "https://upsconline.nic.in/"
+      },
+      {
+        "label": "UPSC Main Website",
+        "url": "https://www.upsc.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I apply for UPSC CSE without OTR?",
+        "a": "No — OTR on upsconline.nic.in is compulsory for all UPSC exams."
+      },
+      {
+        "q": "How many times can I modify my UPSC OTR profile?",
+        "a": "UPSC restricts permanent profile edits tightly (typically once in a lifetime); verify details carefully beforehand."
+      },
+      {
+        "q": "Is there any charge for creating a UPSC OTR?",
+        "a": "No — OTR creation is completely free."
+      }
+    ]
+  },
+  {
+    "slug": "digilocker-marksheet-abc-id-guide",
+    "category": "Schemes & Loans",
+    "category_hi": "योजनाएं व लोन",
+    "title_en": "DigiLocker Marksheet & ABC ID (APAAR) Guide",
+    "title_hi": "DigiLocker मार्कशीट व ABC ID (APAAR) गाइड",
+    "seo_title": "DigiLocker Marksheet & ABC ID Guide",
+    "short_label": "DigiLocker & ABC ID",
+    "summary_en": "Download verified CBSE, State Board, Aadhaar, PAN & DL copies free from DigiLocker and create your Academic Bank of Credits (ABC / APAAR) ID for college & CUET.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "digilocker.gov.in",
+      "Legally Valid Digital Docs",
+      "ABC / APAAR ID",
+      "100% Free Govt App"
+    ],
+    "key_takeaway": "DigiLocker (digilocker.gov.in) issues legally valid, digitally signed copies of Aadhaar, PAN, Driving Licence, CBSE/State board marksheets, and your 12-digit Academic Bank of Credits (ABC / APAAR) ID required by Indian universities and exam portals.",
+    "table": {
+      "caption": "Most Useful Documents Inside DigiLocker",
+      "headers": [
+        "Document",
+        "Issuer",
+        "Where Accepted"
+      ],
+      "rows": [
+        [
+          "Class 10 / 12 Marksheet",
+          "CBSE / State Boards",
+          "College admissions, KYC & backups"
+        ],
+        [
+          "ABC / APAAR ID",
+          "NAD / MoE",
+          "CUET, university credits & exams"
+        ],
+        [
+          "Driving Licence & RC",
+          "MoRTH / Parivahan",
+          "Valid digital traffic verification"
+        ],
+        [
+          "PAN & Vaccination Card",
+          "Income Tax / MoHFW",
+          "Quick paperless proof"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "How to Pull Your ABC / APAAR ID in 2 Minutes",
+        "body": "Higher education institutions across India link semester credits to your permanent 12-digit ABC ID under NEP 2020.",
+        "bullets": [
+          "Sign in to DigiLocker using your Aadhaar-linked mobile OTP and 6-digit security PIN.",
+          "Search “Academic Bank of Credits (ABC ID Card)” under Ministry of Education.",
+          "Pick your Admission Year, Identity Type (Roll/Enrollment/New), and University/College name, then tap Get Document."
+        ]
+      },
+      {
+        "heading": "Digital Docs vs Original Exam-Day ID Rules",
+        "body": "While DigiLocker records hold legal equivalence under IT rules, individual exam hall gates still enforce their own physical ID instructions.",
+        "bullets": [
+          "Always carry an original printed government photo ID to CBT exam centers (many centers ban phones at the gate).",
+          "DigiLocker marksheet PDFs work wonderfully as crisp source copies for online application uploads."
+        ]
+      }
+    ],
+    "steps": [
+      "Open digilocker.gov.in or the official DigiLocker app from Google Play / App Store.",
+      "Sign up with Aadhaar OTP and create a memorable 6-digit security PIN.",
+      "Search your board or “ABC ID Card” to fetch digitally signed PDFs instantly."
+    ],
+    "tips": [
+      "Match your DigiLocker profile spelling strictly to Aadhaar to avoid “Issuer data mismatch” fetch errors.",
+      "Download a clean PDF backup of your ABC ID card and store it in your college documents folder."
+    ],
+    "mistakes": [
+      "Installing fake lookalike “Locker” apps from unofficial APK websites.",
+      "Turning up at an offline exam gate with only a phone-screen Aadhaar when physical ID is mandatory.",
+      "Ignoring mobile-number updates on Aadhaar, which blocks DigiLocker OTP logins."
+    ],
+    "cta_links": [
+      {
+        "label": "Compress Certificate PDFs →",
+        "href": "/tools/pdf-compressor/",
+        "primary": true
+      },
+      {
+        "label": "Explore Student Schemes",
+        "href": "/schemes/students/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "DigiLocker Official Portal",
+        "url": "https://www.digilocker.gov.in/"
+      },
+      {
+        "label": "Academic Bank of Credits",
+        "url": "https://www.abc.gov.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is DigiLocker completely free to use?",
+        "a": "Yes — created under Digital India, DigiLocker is free with zero subscription fees."
+      },
+      {
+        "q": "Why do universities ask for my ABC ID?",
+        "a": "ABC/APAAR tracks your academic credits digitally across colleges and degree transfers."
+      },
+      {
+        "q": "What if my CBSE/State marksheet fails to fetch in DigiLocker?",
+        "a": "Confirm exact Roll Number, Passing Year, and matching Aadhaar spelling; contact your board if records are pending sync."
+      }
+    ]
+  },
+  {
+    "slug": "cuet-ug-pg-application-checklist",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "CUET UG & PG Application & Subject Guide",
+    "title_hi": "CUET UG व PG आवेदन व विषय चयन गाइड",
+    "seo_title": "CUET UG & PG Application Checklist",
+    "short_label": "CUET UG/PG Guide",
+    "summary_en": "Avoid costly university eligibility mistakes in CUET UG & PG — subject mapping, domain choices, photo/sign uploads & central university counselling.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "CUET UG & PG (NTA)",
+      "DU · BHU · JNU · AU",
+      "Subject Mapping Rule",
+      "cuetug.ntaonline.in"
+    ],
+    "key_takeaway": "Clearing CUET UG or PG only unlocks admission if you pick the EXACT required language, domain subjects, and General Test demanded by each target university (DU, BHU, JNU, Allahabad University, etc.). Map subjects BEFORE paying your NTA form fee.",
+    "table": {
+      "caption": "CUET UG Test Mapping Checklist",
+      "headers": [
+        "Component",
+        "Why It Matters"
+      ],
+      "rows": [
+        [
+          "Language Paper",
+          "English / Hindi / Regional (mandatory for many DU/BHU courses)"
+        ],
+        [
+          "Domain Subjects",
+          "Must match Class 12 studied subjects at universities like DU"
+        ],
+        [
+          "General Test (GT)",
+          "Required for BBA/BMS, integrated law & select BHU/AU programs"
+        ],
+        [
+          "Separate Counselling",
+          "Apply separately on DU CSAS, BHU Samarth, etc. after results"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Map Universities First, Then Lock CUET Subjects",
+        "body": "Every participating university sets its own subject eligibility matrix — picking random easy domains can accidentally disqualify you from your dream course.",
+        "bullets": [
+          "Check the official “Universities” tab on the active CUET bulletin before selecting domain codes.",
+          "At Delhi University (DU), domain papers usually must be subjects you actually studied and passed in Class 12.",
+          "Select as many participating universities as relevant inside your single form (free selection checklist)."
+        ]
+      },
+      {
+        "heading": "Documents Needed Ready for Counselling",
+        "body": "Separate university admission portals open immediately after NTA publishes normalized scorecards.",
+        "bullets": [
+          "Class 10 & 12 marksheets, updated OBC-NCL/EWS/SC/ST certificates (central format), and crisp photo/signature JPGs.",
+          "Use FormWaala’s PDF Compressor locally to keep scanned certificates crisp under university upload caps."
+        ]
+      }
+    ],
+    "steps": [
+      "List your top 5 target universities and verify their exact CUET domain/language mapping.",
+      "Register on the active official NTA CUET portal and upload sharp photo, signature, and category PDFs.",
+      "Apply separately on each university’s counselling portal (e.g., DU CSAS) after scores release."
+    ],
+    "tips": [
+      "Prepare strictly from Class 12 NCERT textbooks for domain subjects — direct line-based questions dominate.",
+      "Do not miss the 2-day correction window if you need to add a forgotten university or domain paper."
+    ],
+    "mistakes": [
+      "Assuming CUET scorecard automatically enrolls you in DU/BHU without separate counselling registration.",
+      "Picking domain subjects you never studied in Class 12 when targeting DU honours degrees.",
+      "Submitting an old state OBC certificate instead of the central Government of India format."
+    ],
+    "cta_links": [
+      {
+        "label": "NTA Photo & Sign Rules →",
+        "href": "/blog/neet-ug-jee-cuet-photo-signature-rules/",
+        "primary": true
+      },
+      {
+        "label": "NCERT Free PDFs Guide",
+        "href": "/blog/ncert-books-official-pdf-download-guide/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "NTA Exams Official Portal",
+        "url": "https://exams.nta.ac.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does CUET cover DU, BHU, and JNU admissions?",
+        "a": "Yes — central universities plus numerous state and private institutions use CUET scores."
+      },
+      {
+        "q": "Do I have to apply separately on DU CSAS after CUET results?",
+        "a": "Yes — NTA only conducts the test; each university runs its own admission counselling portal."
+      },
+      {
+        "q": "Which books are best for CUET domain preparation?",
+        "a": "Current Class 12 NCERT textbooks and official chapter exercises."
+      }
+    ]
+  },
+  {
+    "slug": "gate-exam-psu-jobs-scorecard-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "GATE Exam & PSU Recruitment Scorecard Guide",
+    "title_hi": "GATE परीक्षा व PSU भर्ती स्कोरकार्ड गाइड",
+    "seo_title": "GATE Exam & PSU Jobs Guide",
+    "short_label": "GATE & PSU Jobs",
+    "summary_en": "How a valid GATE score unlocks both IIT/NIT M.Tech admissions (with stipend) and Maharatna PSU jobs (ONGC, NTPC, IOCL, BHEL, POWERGRID, GAIL).",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "3-Year Score Validity",
+      "Maharatna PSU Jobs",
+      "M.Tech + Monthly Stipend",
+      "MCQ · MSQ · NAT"
+    ],
+    "key_takeaway": "A GATE scorecard stays valid for 3 years for IIT/NIT/IISc M.Tech/MS/PhD admissions (with AICTE/MoE stipend for eligible seats), while major Maharatna PSUs such as ONGC, NTPC, IOCL, GAIL, BHEL, and POWERGRID typically require the CURRENT year’s GATE score for Executive Trainee recruitment.",
+    "table": {
+      "caption": "GATE Question Formats & Marking",
+      "headers": [
+        "Type",
+        "Full Form",
+        "Negative Marking"
+      ],
+      "rows": [
+        [
+          "MCQ",
+          "Multiple Choice (1 correct)",
+          "1/3rd (1m) · 2/3rd (2m)"
+        ],
+        [
+          "MSQ",
+          "Multiple Select (1+ correct)",
+          "No negative marking"
+        ],
+        [
+          "NAT",
+          "Numerical Answer Type",
+          "No negative marking"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "COAP vs CCMT & Separate PSU Applications",
+        "body": "Many engineering graduates miss dream seats or PSU shortlists because they assume qualifying GATE triggers automatic offers.",
+        "bullets": [
+          "IIT M.Tech offers run through COAP (coap.iitk.ac.in / host IIT portal) plus individual IIT admission forms.",
+          "NIT / IIIT / GFTI M.Tech seats are allotted centrally via CCMT (ccmt.admissions.nic.in).",
+          "PSUs open separate online forms on their own careers sites — track closing dates right after GATE exam day."
+        ]
+      },
+      {
+        "heading": "High-ROI Prep Priorities Across Engineering Branches",
+        "body": "General Aptitude (15 marks) and Engineering Mathematics (~13 marks) together make up nearly 30% of every engineering paper with repeatable question styles.",
+        "bullets": [
+          "Master the built-in virtual scientific calculator early — physical calculators are banned at centers.",
+          "Solve previous 15 years of GATE questions to internalize tricky MSQ and NAT rounding rules."
+        ]
+      }
+    ],
+    "steps": [
+      "Register on the active host IIT GOAPS portal during the annual August–September window.",
+      "Target General Aptitude + Engineering Math alongside core high-weightage technical subjects.",
+      "Apply separately to COAP/CCMT for M.Tech and individual PSU portals for jobs."
+    ],
+    "tips": [
+      "Keep your 2-paper combination option in mind if eligible (e.g., CS + DA or ME + XE) to widen opportunities.",
+      "Back up your official GATE scorecard PDF — employers request it years after qualification."
+    ],
+    "mistakes": [
+      "Assuming a 2-year-old GATE score qualifies for current-year PSU executive trainee recruitments.",
+      "Skipping individual PSU online applications while waiting for GATE results to declare.",
+      "Practicing with a physical Casio calculator instead of the on-screen virtual calculator."
+    ],
+    "cta_links": [
+      {
+        "label": "Explore Engineering & PSU Jobs →",
+        "href": "/jobs/",
+        "primary": true
+      },
+      {
+        "label": "Explore GATE Exam Specs",
+        "href": "/exams/gate/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "CCMT M.Tech Counselling",
+        "url": "https://ccmt.admissions.nic.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How long is a GATE scorecard valid?",
+        "a": "3 years from result declaration for higher studies; most PSUs demand the current year’s score."
+      },
+      {
+        "q": "Is there negative marking on NAT and MSQ questions?",
+        "a": "No — negative marking applies strictly to single-choice MCQ questions."
+      },
+      {
+        "q": "Can 3rd-year B.Tech students appear for GATE?",
+        "a": "Yes — 3rd-year and final-year students of eligible degree programs may appear."
+      }
+    ]
+  },
+  {
+    "slug": "signature-resizer-10kb-20kb-guide",
+    "category": "Photo & PDF",
+    "category_hi": "फोटो व PDF",
+    "title_en": "How to Resize Signature to 10KB–20KB Clearly",
+    "title_hi": "हस्ताक्षर (Signature) को 10KB–20KB में साफ कैसे बनाएं",
+    "seo_title": "Resize Signature to 10KB–20KB Clearly",
+    "short_label": "Signature 10–20KB",
+    "summary_en": "Fix blurry, gray, or rejected exam signatures — scan white paper cleanly, crop tight margins & export crisp 10–20 KB JPGs for SSC, IBPS, RRB, UPSC & PAN.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "10–20 KB Target",
+      "Zero Upload / Local",
+      "Black or Dark Blue Ink",
+      "No Block Letters"
+    ],
+    "key_takeaway": "To create a crisp 10–20 KB JPG signature that passes SSC, IBPS, RRB, and UPSC validators, sign horizontally with black ballpoint pen on clean unlined white paper, photograph straight-on in bright daylight, crop out all outer borders, and resize locally inside your browser.",
+    "table": {
+      "caption": "Common Exam Signature Limits",
+      "headers": [
+        "Portal / Exam",
+        "File Size",
+        "Typical Ratio"
+      ],
+      "rows": [
+        [
+          "SSC (CGL / CHSL / GD / MTS)",
+          "10–20 KB (JPG)",
+          "Horizontal (~4 × 2 cm / ~6 × 2 cm)"
+        ],
+        [
+          "IBPS / SBI (PO / Clerk)",
+          "10–20 KB (JPG)",
+          "140 × 60 px (approx)"
+        ],
+        [
+          "RRB (NTPC / Group D / ALP)",
+          "30–70 KB / per CEN",
+          "Verify active CEN notice"
+        ],
+        [
+          "NTA (NEET / JEE / CUET)",
+          "4–30 KB / 4–50 KB",
+          "White background JPG"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Why Signatures Turn Muddy or Get Rejected",
+        "body": "Two mistakes ruin signatures even when the KB target matches: dim yellow tube-light shadows and writing on ruled notebook pages.",
+        "bullets": [
+          "Paper: plain unlined white A4 sheet (never blue/red ruled register pages).",
+          "Pen: bold black gel or smooth ballpoint pen (thick strokes survive JPEG compression cleanly).",
+          "Lighting: stand beside a bright daytime window and avoid casting your phone’s shadow over the ink."
+        ]
+      },
+      {
+        "heading": "On-Device Privacy for Your Personal Signature",
+        "body": "Your signature is sensitive identity data used on bank cheques and legal forms. FormWaala crops and resizes signatures entirely inside your browser memory so files never touch remote servers.",
+        "bullets": [
+          "Aim safely near the middle of the KB range (e.g., 14–17 KB for a 10–20 KB box).",
+          "Save one clean master signature JPG in your documents folder for reuse across exams."
+        ]
+      }
+    ],
+    "steps": [
+      "Sign naturally in running hand on clean white unlined paper with black ink.",
+      "Crop snugly around the signature leaving ~5% clean white border on all four sides.",
+      "Open FormWaala Signature Resizer, select target KB, verify preview sharpness, and download JPG."
+    ],
+    "tips": [
+      "Increase brightness slightly if the paper looks dull gray — pure white paper drops file size naturally.",
+      "Never use cursive font generators or stylus-drawn scribbles if your real ink signature differs on DV day."
+    ],
+    "mistakes": [
+      "Signing in ALL CAPITAL BLOCK LETTERS (expressly rejected by SSC, IBPS, and UPSC).",
+      "Shooting the signature at an angle, making letters thin and slanted.",
+      "Uploading a PNG screenshot with dark gray cropping bars still visible around the edges."
+    ],
+    "cta_links": [
+      {
+        "label": "Open Signature Resizer →",
+        "href": "/tools/signature-resizer/",
+        "primary": true
+      },
+      {
+        "label": "SSC 10–20 KB Preset",
+        "href": "/tools/presets/ssc-cgl-signature/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "FormWaala Signature Resizer Tool",
+        "url": "https://formwaala.com/tools/signature-resizer/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I upload a signature written in blue ink?",
+        "a": "Many portals accept dark blue, though black ink scans with sharper contrast and smaller clean JPG weight."
+      },
+      {
+        "q": "Are capital-letter signatures allowed in SSC or IBPS?",
+        "a": "No — both boards strictly forbid signatures written in all capital block letters."
+      },
+      {
+        "q": "Is my signature uploaded to FormWaala servers?",
+        "a": "Never — resizing runs 100% locally inside your browser."
+      }
+    ]
+  },
+  {
+    "slug": "ctet-exam-eligibility-paper-1-2-guide",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "CTET Exam Guide: Paper-1 & Paper-2 Eligibility",
+    "title_hi": "CTET परीक्षा गाइड: पेपर-1 व पेपर-2 पात्रता व नियम",
+    "seo_title": "CTET Paper-1 & Paper-2 Eligibility Guide",
+    "short_label": "CTET Exam Guide",
+    "summary_en": "Everything about CBSE CTET — Paper-1 (Classes 1–5) vs Paper-2 (Classes 6–8), qualifying marks, lifetime validity, no negative marking & DigiLocker certificate.",
+    "read_time": "4 min",
+    "published": "2027-01-01",
+    "quick_facts": [
+      "ctet.nic.in (CBSE)",
+      "150 MCQs · No Neg Marks",
+      "Lifetime Validity",
+      "DigiLocker Certificate"
+    ],
+    "key_takeaway": "CBSE CTET qualifies teachers for Classes 1–5 (Paper-I) and Classes 6–8 (Paper-II) across central government schools (KVS, NVS, DSSSB, EMRS) with zero negative marking, 60% General passing marks (90/150), and lifetime certificate validity.",
+    "table": {
+      "caption": "CTET Paper-I vs Paper-II Structure",
+      "headers": [
+        "Section",
+        "Paper-I (1–5)",
+        "Paper-II (6–8)"
+      ],
+      "rows": [
+        [
+          "Child Dev. & Pedagogy",
+          "30 MCQs",
+          "30 MCQs"
+        ],
+        [
+          "Language I & Language II",
+          "30 + 30 MCQs",
+          "30 + 30 MCQs"
+        ],
+        [
+          "Core Block",
+          "Math (30) + EVS (30)",
+          "Math+Sci (60) or Social St. (60)"
+        ],
+        [
+          "Total / Time",
+          "150 marks · 2h 30m",
+          "150 marks · 2h 30m"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Choosing Language-I & Language-II Smartly",
+        "body": "Candidates often lose easy marks by selecting unfamiliar second languages or mixing up Booklet Codes inside the exam hall.",
+        "bullets": [
+          "Pick your strongest comfortable language (Hindi/English/regional) as Language-I.",
+          "Remember Language-I and Language-II cannot be the exact same language.",
+          "On exam day, match the exact Booklet Code printed beside Language-I & II before bubbling answers."
+        ]
+      },
+      {
+        "heading": "How to Download Your Official CTET Certificate",
+        "body": "CBSE no longer mails paper certificates — both your marksheet and qualifying certificate arrive digitally inside DigiLocker.",
+        "bullets": [
+          "Log into DigiLocker with Aadhaar OTP and pull your CTET certificate using your Roll Number and exam session.",
+          "General passing score is 90/150 (60%); reserved categories (OBC/SC/ST/PwD) typically qualify at 82/150 (55%) per appointing authority norms."
+        ]
+      }
+    ],
+    "steps": [
+      "Register on ctet.nic.in and select Paper-I, Paper-II, or Both Papers based on D.El.Ed/B.Ed eligibility.",
+      "Choose two distinct comfortable languages and upload sharp photo/signature JPGs.",
+      "Download marksheet & qualifying certificate directly from DigiLocker after results."
+    ],
+    "tips": [
+      "Focus on NCERT Classes 3–5 for Paper-I EVS and Classes 6–8 for Paper-II Science/Social Studies.",
+      "Practice pedagogy “elimination” strategies — avoid extreme/rote-learning choices in CDP questions."
+    ],
+    "mistakes": [
+      "Mixing up Language-I and Language-II answer bubble rows on the OMR sheet.",
+      "Leaving unanswered questions even though CTET carries zero negative marking.",
+      "Waiting for a physical postal certificate instead of fetching it from DigiLocker."
+    ],
+    "cta_links": [
+      {
+        "label": "Explore CTET Exam Specs →",
+        "href": "/exams/ctet/",
+        "primary": true
+      },
+      {
+        "label": "Teacher Jobs & TET Guide",
+        "href": "/blog/teacher-govt-jobs-tet-guide-india/"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "CTET Official Website (ctet.nic.in)",
+        "url": "https://ctet.nic.in/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is there negative marking in CBSE CTET?",
+        "a": "No — all 150 questions carry 1 mark each with zero penalty for wrong answers."
+      },
+      {
+        "q": "Can I attempt CTET multiple times to improve my score?",
+        "a": "Yes — there is no cap on attempts, and your certificate carries lifetime validity."
+      },
+      {
+        "q": "Where is the official CTET certificate issued?",
+        "a": "Digitally through DigiLocker (digilocker.gov.in)."
+      }
+    ]
   }
 ]
