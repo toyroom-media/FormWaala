@@ -363,6 +363,20 @@ html.dark .fw-icon-btn {
   border-color: #334155 !important;
   color: #e2e8f0 !important;
 }
+html.dark .fw-nav-link:hover {
+  background-color: #1e293b !important;
+  color: #f8fafc !important;
+}
+html.dark .fw-nav-link[aria-current="page"] {
+  background-color: #1e3a8a !important;
+  color: #dbeafe !important;
+}
+html.dark .fw-lang-btn:hover,
+html.dark .fw-icon-btn:hover {
+  background-color: #1e293b !important;
+  border-color: #475569 !important;
+  color: #f8fafc !important;
+}
 html.dark .fw-chip[aria-pressed="true"],
 html.dark .fw-seg-btn[aria-pressed="true"] {
   background-color: #1d4ed8 !important;
