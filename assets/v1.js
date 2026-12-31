@@ -151,7 +151,7 @@
     });
     var btn = document.getElementById('fw-lang-toggle');
     if (btn) {
-      btn.textContent = isHi ? 'English' : 'हिंदी';
+      btn.textContent = isHi ? 'EN' : 'हिं';
       btn.setAttribute('aria-label', isHi ? 'Switch to English' : 'हिंदी में बदलें');
     }
     refreshFilterCount();

@@ -473,6 +473,7 @@ summary:focus-visible {
   outline-offset: 2px;
 }
 @media (max-width: 767px) {
+  .fw-header-search-desktop { display: none !important; }
   input[type="search"],
   input[type="text"],
   select {
