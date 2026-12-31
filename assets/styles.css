@@ -443,6 +443,43 @@ html[lang="hi"] .fw-chip { padding-top: 0.625rem; padding-bottom: 0.625rem; }
   }
 }
 
+/* Impeccable Harden: Overflow, Long Text, Focus Rings & Mobile Input Zoom Safety */
+.fw-card,
+.fw-grid-2 > *,
+.fw-grid-3 > *,
+.fw-grid-4 > * {
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+.fw-card h1,
+.fw-card h2,
+.fw-card h3,
+.fw-card p,
+.fw-table td,
+.fw-table th {
+  overflow-wrap: break-word;
+}
+.fw-card a,
+.fw-table a {
+  overflow-wrap: anywhere;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--fw-blue-primary);
+  outline-offset: 2px;
+}
+@media (max-width: 767px) {
+  input[type="search"],
+  input[type="text"],
+  select {
+    font-size: 16px !important;
+  }
+}
+
 .relative { position: relative; }
 .absolute { position: absolute; }
 .fixed { position: fixed; }

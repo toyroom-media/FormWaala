@@ -339,9 +339,14 @@
       });
     }
     if (searchEl) {
+      var filterTimer;
       searchEl.addEventListener('input', function () {
-        query = searchEl.value.trim().toLowerCase();
-        update();
+        clearTimeout(filterTimer);
+        var val = searchEl.value;
+        filterTimer = setTimeout(function () {
+          query = String(val || '').trim().toLowerCase();
+          update();
+        }, 120);
       });
     }
     refreshFilterCount();

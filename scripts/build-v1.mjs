@@ -160,7 +160,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/styles.css?v=20261231b" />
+  <link rel="stylesheet" href="/assets/styles.css?v=20261231c" />
   <script>try{if(localStorage.getItem('fw-theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}</script>
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -263,7 +263,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <div id="toast" role="status" aria-live="polite" class="fixed bottom-20 md:bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-xl"></div>
   <script src="/assets/data.js"></script>
   <script src="/assets/search-index.js"></script>
-  <script src="/assets/v1.js?v=20261231b"></script>
+  <script src="/assets/v1.js?v=20261231c"></script>
   ${extraScripts}
 </body>
 </html>`;
@@ -294,7 +294,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           <span class="fw-trust-pill" data-en="Files stay on your device • Zero login" data-hi="फाइलें आपके डिवाइस पर सुरक्षित • बिना लॉगिन">Files stay on your device • Zero login</span>
         </div>
         <h1 class="fw-h1" data-en="Simple Indian Govt Jobs, Exams, Schemes & Free Form Tools" data-hi="सरकारी नौकरी, परीक्षाएं, योजनाएं और फ्री फॉर्म टूल्स — एक जगह">Simple Indian Govt Jobs, Exams, Schemes &amp; Free Form Tools</h1>
-        <p class="fw-sub" data-en="Search across active jobs, official exam upload rules, 30 private on-device tools, welfare schemes, and government loans." data-hi="सक्रिय नौकरियाँ, परीक्षा नियम, 30 ऑन-डिवाइस टूल्स, सरकारी योजनाएं और लोन तुरंत खोजें।">Search across active jobs, official exam upload rules, 30 private on-device tools, welfare schemes, and government loans.</p>
+        <p class="fw-sub" data-en="Search active jobs, official upload rules, welfare schemes, loans, and private browser tools — no login needed." data-hi="सरकारी नौकरी, परीक्षा अपलोड नियम, योजनाएं, लोन और प्राइवेट ब्राउज़र टूल्स तुरंत खोजें — बिना लॉगिन।">Search active jobs, official upload rules, welfare schemes, loans, and private browser tools — no login needed.</p>
         <div class="fw-search-wrap" style="margin-top:0.25rem;">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;left:14px;top:50%;transform:translateY(-50%);pointer-events:none;" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           <label for="fw-global-search" class="sr-only">Search jobs, exams, tools, schemes and loans</label>
@@ -601,7 +601,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         <table class="fw-table">
           <thead><tr><th data-en="Important Links" data-hi="महत्वपूर्ण लिंक">Important Links</th><th data-en="Action" data-hi="लिंक">Action</th></tr></thead>
           <tbody>
-            <tr><th data-en="Official Apply / Recruitment Portal" data-hi="आधिकारिक आवेदन / भर्ती पोर्टल">Official Apply / Recruitment Portal</th><td><a href="${esc(j.official_url)}" target="_blank" rel="noopener noreferrer" class="fw-link">Open Official Site ↗</a></td></tr>
+            <tr><th data-en="Official Apply / Recruitment Portal" data-hi="आधिकारिक आवेदन / भर्ती पोर्टल">Official Apply / Recruitment Portal</th><td><a href="${esc(j.official_url)}" target="_blank" rel="noopener noreferrer" class="fw-link" data-en="Open official portal ↗" data-hi="आधिकारिक पोर्टल खोलें ↗">Open official portal ↗</a></td></tr>
             <tr><th data-en="Resize Photo / Signature (Free)" data-hi="फोटो / साइन रिसाइज़ करें (फ्री)">Resize Photo / Signature (Free)</th><td><a href="/tools/presets/${preset.slug}/" class="fw-link">Open Tool →</a></td></tr>
             <tr><th data-en="Compress / Merge Documents PDF" data-hi="दस्तावेज़ PDF कंप्रेस / जोड़ें">Compress / Merge Documents PDF</th><td><a href="/tools/pdf-compressor/" class="fw-link">Compress PDF →</a></td></tr>
             ${exam ? `<tr><th data-en="Exam Pattern & Upload Specs" data-hi="परीक्षा पैटर्न व अपलोड नियम">Exam Pattern &amp; Upload Specs</th><td><a href="/exams/${exam.slug}/" class="fw-link">${esc(exam.short_code)} Guide →</a></td></tr>` : ''}
@@ -931,7 +931,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         }).join('')}
       </div>
       <div id="fw-filter-empty" class="hidden" style="text-align:center;padding:2rem 0;color:#475569;display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
-        <p data-en="No tools match your filter." data-hi="इस फ़िल्टर से कोई टूल नहीं मिला।">No tools match your filter.</p>
+        <p data-en="No tools match this filter. Clear filters to see all 30 tools." data-hi="इस फ़िल्टर से कोई टूल नहीं मिला। सभी 30 टूल्स देखने के लिए फ़िल्टर साफ करें।">No tools match this filter. Clear filters to see all 30 tools.</p>
         <button type="button" data-clear-filters class="fw-btn-secondary" data-en="Clear filters" data-hi="फ़िल्टर साफ करें">Clear filters</button>
       </div>
     </section>
@@ -1132,7 +1132,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
             <option value="all">All States &amp; Central (${SCHEMES.length})</option>
             ${schemeStates.map(st => `<option value="${esc(st)}">${esc(st === 'All India' ? 'Central (All India)' : st)}</option>`).join('')}
           </select>
-          <input type="search" data-filter-search placeholder="Search ${SCHEMES.length} schemes, states..." aria-label="Search schemes and loans" class="fw-search-input" style="max-width:300px;min-height:40px;padding:0.45rem 0.85rem;font-size:0.875rem;" />
+          <input type="search" data-filter-search placeholder="Search schemes, states, or loans..." data-ph-en="Search schemes, states, or loans..." data-ph-hi="योजना, राज्य या लोन खोजें..." aria-label="Search schemes and loans" class="fw-search-input" style="max-width:300px;min-height:44px;padding:0.5rem 0.85rem;font-size:1rem;" />
         </div>
         <div class="fw-pill-strip" role="group" aria-label="Sector filter">
           ${sectors.map((sec, i) => `<button type="button" class="fw-chip" data-fgroup-btn="${sec}" aria-pressed="${i === 0}" data-en="${sec === 'all' ? 'All Sectors' : sec}" data-hi="${esc(SECTOR_HI[sec] || sec)}">${sec === 'all' ? 'All Sectors' : sec}</button>`).join('')}
@@ -1160,7 +1160,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       ).join('')}
     </div>
     <div id="fw-filter-empty" class="hidden" style="text-align:center;padding:2rem 0;color:#475569;display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
-      <p data-en="No schemes or loans match the selected filters." data-hi="इस फ़िल्टर से कोई योजना या लोन नहीं मिला।">No schemes or loans match the selected filters.</p>
+      <p data-en="No schemes or loans match these filters. Clear filters to see all entries." data-hi="इन फ़िल्टर से कोई योजना या लोन नहीं मिला। सभी विकल्प देखने के लिए फ़िल्टर साफ करें।">No schemes or loans match these filters. Clear filters to see all entries.</p>
       <button type="button" data-clear-filters class="fw-btn-secondary" data-en="Clear filters" data-hi="फ़िल्टर साफ करें">Clear filters</button>
     </div>
   `;
