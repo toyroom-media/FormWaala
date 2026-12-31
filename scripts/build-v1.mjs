@@ -645,53 +645,37 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         <a href="#faqs" class="fw-chip" data-en="FAQs" data-hi="सवाल-जवाब">FAQs</a>
       </div>
 
-      <div class="fw-grid-4" style="margin-bottom:1.25rem;">
-        <div class="fw-card" style="padding:0.875rem 1rem;"><div style="font-size:0.75rem;color:#475569;" data-en="Board / Dept" data-hi="बोर्ड / विभाग">Board / Dept</div><div style="font-weight:700;color:#0f172a;margin-top:0.15rem;">${esc(j.board)}</div></div>
-        <div class="fw-card" style="padding:0.875rem 1rem;"><div style="font-size:0.75rem;color:#475569;" data-en="Vacancies" data-hi="कुल पद">Vacancies</div><div style="font-weight:700;color:#0f172a;margin-top:0.15rem;">${esc(j.vacancies)}</div></div>
-        <div class="fw-card" style="padding:0.875rem 1rem;"><div style="font-size:0.75rem;color:#475569;" data-en="Qualification" data-hi="योग्यता">Qualification</div><div style="font-weight:700;color:#0f172a;margin-top:0.15rem;">${esc(j.qualification)}</div></div>
-        <div class="fw-card" style="padding:0.875rem 1rem;"><div style="font-size:0.75rem;color:#475569;" data-en="Last Date" data-hi="अंतिम तिथि">Last Date</div><div style="font-weight:700;color:#1d4ed8;margin-top:0.15rem;">${esc(j.dates.last)}</div></div>
-      </div>
-
       <div id="dates" class="fw-grid-2" style="margin-bottom:1.25rem;">
         <div class="fw-table-wrap">
           <table class="fw-table">
-            <thead><tr><th colspan="2" data-en="Important Dates" data-hi="प्रमुख तिथियाँ">Important Dates</th></tr></thead>
+            <thead><tr><th colspan="2" data-en="Key Facts" data-hi="मुख्य विवरण">Key Facts</th></tr></thead>
             <tbody>
-              <tr><th data-en="Application Begin / Published" data-hi="आवेदन प्रारंभ / सूचना तिथि">Application Begin / Published</th><td>${esc(j.dates.start)}</td></tr>
-              <tr><th data-en="Last Date to Apply Online" data-hi="आवेदन की अंतिम तिथि">Last Date to Apply Online</th><td><strong>${esc(j.dates.last)}</strong></td></tr>
-              <tr><th data-en="Exam Date" data-hi="परीक्षा तिथि">Exam Date</th><td>${esc(j.dates.exam)}</td></tr>
-              <tr><th data-en="Admit Card" data-hi="एडमिट कार्ड">Admit Card</th><td data-en="Before exam (check official portal)" data-hi="परीक्षा से पहले (आधिकारिक पोर्टल देखें)">Before exam (check official portal)</td></tr>
-              <tr><th data-en="Last Verified" data-hi="अंतिम सत्यापन">Last Verified</th><td>${esc(j.last_verified)}</td></tr>
+              <tr><th>Board</th><td>${esc(j.board)}</td></tr>
+              <tr><th>Posts</th><td>${esc(j.vacancies)}</td></tr>
+              <tr><th>Start</th><td>${esc(j.dates.start)}</td></tr>
+              <tr><th>Last Date</th><td><strong>${esc(j.dates.last)}</strong></td></tr>
+              <tr><th>Exam</th><td>${esc(j.dates.exam)}</td></tr>
+              <tr><th>Verified</th><td>${esc(j.last_verified)}</td></tr>
             </tbody>
           </table>
         </div>
         <div id="eligibility" class="fw-card" style="display:flex;flex-direction:column;gap:0.75rem;">
           <h2 class="fw-h2" data-en="${esc(EN.jobs.eligibility_heading)}" data-hi="${esc(HI.jobs.eligibility_heading)}">${esc(EN.jobs.eligibility_heading)}</h2>
-          <p style="font-size:0.9375rem;color:#334155;" data-en="${esc(j.eligibility_en)}" data-hi="${esc(j.eligibility_hi)}">${esc(j.eligibility_en)}</p>
-          <p style="font-size:0.875rem;color:#475569;"><strong data-en="Application Fee:" data-hi="आवेदन शुल्क:">Application Fee:</strong> <span data-en="${esc(j.fee_en)}" data-hi="${esc(j.fee_hi)}">${esc(j.fee_en)}</span></p>
+          <p data-en="${esc(j.eligibility_en)}" data-hi="${esc(j.eligibility_hi)}">${esc(j.eligibility_en)}</p>
+          <p><strong data-en="Fee:" data-hi="शुल्क:">Fee:</strong> <span data-en="${esc(j.fee_en)}" data-hi="${esc(j.fee_hi)}">${esc(j.fee_en)}</span></p>
         </div>
       </div>
 
-      <div class="fw-card" style="background-color:#eff6ff;border-color:#bfdbfe;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.25rem;">
+      <div id="important-links" class="fw-card" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.25rem;">
         <div>
-          <span class="fw-badge fw-badge-blue" style="margin-bottom:0.375rem;" data-en="Form Prep Kit" data-hi="फॉर्म तैयारी किट">Form Prep Kit</span>
-          <h2 class="fw-h2" data-en="Prepare ${esc(preset.title_en)}" data-hi="${esc(preset.title_hi)} तैयार करें">Prepare ${esc(preset.title_en)}</h2>
-          <p style="font-size:0.875rem;color:#334155;" data-en="${esc(preset.summary_en)}" data-hi="${esc(preset.summary_hi)}">${esc(preset.summary_en)}</p>
+          <h2 class="fw-h2">${esc(preset.title_en)}</h2>
+          <p>${esc(preset.summary_en)}</p>
         </div>
-        <a href="/tools/presets/${preset.slug}/" class="fw-btn-primary" data-en="Prepare Photo / Sign →" data-hi="फोटो / साइन तैयार करें →">Prepare Photo / Sign →</a>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <a href="/tools/presets/${preset.slug}/" class="fw-btn-primary">Resize →</a>
+          <a href="/tools/pdf-compressor/" class="fw-btn-secondary">PDF →</a>
+        </div>
       </div>
-
-      <section id="important-links" class="fw-table-wrap" style="margin-bottom:1.25rem;">
-        <table class="fw-table">
-          <thead><tr><th data-en="Important Links" data-hi="महत्वपूर्ण लिंक">Important Links</th><th data-en="Action" data-hi="लिंक">Action</th></tr></thead>
-          <tbody>
-            <tr><th data-en="Official Apply / Recruitment Portal" data-hi="आधिकारिक आवेदन / भर्ती पोर्टल">Official Apply / Recruitment Portal</th><td><a href="${esc(j.official_url)}" target="_blank" rel="noopener noreferrer" class="fw-link" data-en="Open official portal ↗" data-hi="आधिकारिक पोर्टल खोलें ↗">Open official portal ↗</a></td></tr>
-            <tr><th data-en="Resize Photo / Signature (Free)" data-hi="फोटो / साइन रिसाइज़ करें (फ्री)">Resize Photo / Signature (Free)</th><td><a href="/tools/presets/${preset.slug}/" class="fw-link">Open Tool →</a></td></tr>
-            <tr><th data-en="Compress / Merge Documents PDF" data-hi="दस्तावेज़ PDF कंप्रेस / जोड़ें">Compress / Merge Documents PDF</th><td><a href="/tools/pdf-compressor/" class="fw-link">Compress PDF →</a></td></tr>
-            ${exam ? `<tr><th data-en="Exam Pattern & Upload Specs" data-hi="परीक्षा पैटर्न व अपलोड नियम">Exam Pattern &amp; Upload Specs</th><td><a href="/exams/${exam.slug}/" class="fw-link">${esc(exam.short_code)} Guide →</a></td></tr>` : ''}
-          </tbody>
-        </table>
-      </section>
 
       <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
         <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="${esc(EN.jobs.faqs_heading)}" data-hi="${esc(HI.jobs.faqs_heading)}">${esc(EN.jobs.faqs_heading)}</h2>
@@ -1401,12 +1385,11 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       </section>
 
       ${relatedSchemes.length > 0 ? `<section>
-        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="More ${esc(sc.sector)} Schemes & Loans" data-hi="${esc(sc.sector)} की अन्य योजनाएं व लोन">More ${esc(sc.sector)} Schemes &amp; Loans</h2>
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;">${esc(sc.sector)}</h2>
         <div class="fw-grid-2">
-          ${relatedSchemes.map(rs => `<a href="/schemes/${rs.slug}/" class="fw-card" style="display:flex;flex-direction:column;gap:0.35rem;">
-            <div style="display:flex;gap:0.4rem;"><span class="fw-badge ${rs.kind === 'loan' ? 'fw-badge-blue' : 'fw-badge-green'}">${rs.kind === 'loan' ? 'Govt Loan' : 'Scheme'}</span><span class="fw-badge fw-badge-slate">${esc(rs.sector)}</span></div>
-            <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;" data-en="${esc(rs.title_en)}" data-hi="${esc(rs.title_hi)}">${esc(rs.title_en)}</h3>
-            <span class="fw-link" style="font-size:0.8125rem;">View details →</span>
+          ${relatedSchemes.map(rs => `<a href="/schemes/${rs.slug}/" class="fw-card fw-card-hub">
+            <h3 class="fw-card-title" data-en="${esc(rs.title_en)}" data-hi="${esc(rs.title_hi)}">${esc(rs.title_en)}</h3>
+            <span class="fw-link">→</span>
           </a>`).join('')}
         </div>
       </section>` : ''}
