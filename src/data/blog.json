@@ -6,7 +6,7 @@
     "title_en": "India School & Govt Holidays 2027: Key Dates Guide",
     "title_hi": "भारत में स्कूल व सरकारी अवकाश 2027: प्रमुख छुट्टियाँ",
     "summary_en": "Overview of major national, gazetted, and bank holidays in India for 2027 — plan exam prep, bank visits & CSC form work smoothly.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Trend: 5K+ Searches",
@@ -87,6 +87,44 @@
         "q": "Where do I verify official bank holidays?",
         "a": "On the Reserve Bank of India (rbi.org.in) state-wise holiday calendar."
       }
+    ],
+    "seo_title": "India School & Govt Holidays 2027 Guide",
+    "short_label": "Holidays 2027",
+    "key_takeaway": "Central and state governments in India release separate holiday lists every year. Online exam portals stay open 24×7 during public holidays, while banks, treasury offices, and offline CSC counters close on notified gazetted dates and 2nd/4th Saturdays.",
+    "sections": [
+      {
+        "heading": "How Indian Holiday Lists Are Divided",
+        "body": "Planning an exam application, document attestation, or bank challan requires knowing which office follows which calendar. India uses three distinct holiday classifications across government departments and schools.",
+        "bullets": [
+          "National Holidays (26 January, 15 August, 2 October): mandatory closure across all central, state, private offices, and banks nationwide.",
+          "Gazetted (Public) Holidays: major festivals such as Holi, Eid, Dussehra, Diwali, Mahavir Jayanti, Buddha Purnima, and Christmas — exact dates can shift by one day based on state moon-sighting or regional circulars.",
+          "Restricted (Optional) Holidays: employees may pick limited dates from the DoPT list while offices stay open to citizens; exam centers usually remain unaffected."
+        ]
+      },
+      {
+        "heading": "Planning Bank Challans, Court Work & Document Prep",
+        "body": "Most recruitment rejection issues near long weekends happen when applicants wait until the last afternoon for offline SBI challans, notary stamps, or tehsil-issued income/caste certificates. Complete offline tasks at least 5 working days before a recruitment deadline.",
+        "bullets": [
+          "Bank branches remain closed on all Sundays plus the 2nd and 4th Saturdays of every month.",
+          "Online UPI, debit card, and NetBanking payments on .gov.in portals continue running 24×7 unless a bank server posts scheduled maintenance.",
+          "School winter/summer breaks and heatwave or cold-wave closures are announced independently by district magistrates and state education boards."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Assuming a state festival holiday applies to central recruitment exams scheduled on the same weekend.",
+      "Leaving offline e-Challan or demand draft payments for the final day before a long festival weekend.",
+      "Relying on viral WhatsApp calendars instead of the official DoPT or RBI state-wise notification."
+    ],
+    "official_links": [
+      {
+        "label": "Reserve Bank of India Holiday Calendar",
+        "url": "https://rbi.org.in/Scripts/HolidayMatrixDisplay.aspx"
+      },
+      {
+        "label": "National Portal of India (india.gov.in)",
+        "url": "https://www.india.gov.in/"
+      }
     ]
   },
   {
@@ -96,7 +134,7 @@
     "title_en": "January 2027 Govt Exam & Job Form Calendar",
     "title_hi": "जनवरी 2027 सरकारी परीक्षा व जॉब फॉर्म कैलेंडर",
     "summary_en": "Quick monthly checklist of active January 2027 govt recruitment windows, upcoming admit cards, and documents to keep ready.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "January 2027",
@@ -167,6 +205,44 @@
         "q": "Should I pay fees on third-party alert sites?",
         "a": "Never. Always pay fees only inside the official .gov.in / .nic.in application portal."
       }
+    ],
+    "seo_title": "Jan 2027 Govt Exam & Job Form Calendar",
+    "short_label": "Jan 2027 Calendar",
+    "key_takeaway": "January typically brings early-year recruitment notices, UPSC/SSC annual calendar updates, engineering/banking interview schedules, and NTA session-1 admit card releases. Keep your OTR profile and resized JPG/PDF files ready ahead of closing dates.",
+    "sections": [
+      {
+        "heading": "What to Track Every Week in January",
+        "body": "Recruiting boards stagger notifications across the first quarter so candidates juggling multiple exams can apply systematically without missing overlapping windows. Treat Monday mornings as your weekly portal check routine.",
+        "bullets": [
+          "Annual Exam Calendars: review SSC, UPSC, and IBPS tentative schedules early so you map prelims and mains gaps across the year.",
+          "One-Time Registration (OTR): finish SSC, UPSC, UPPSC, and BPSC profile updates before peak traffic hits final-week form closures.",
+          "Document Readiness: refresh OBC-NCL / EWS certificates dated for the current financial year if your category requires annual renewal."
+        ]
+      },
+      {
+        "heading": "Pre-Build Your Digital Application Folder",
+        "body": "Saving pre-sized documents on your phone or computer cuts form-filling time from 30 minutes to 5 minutes and stops blurry re-uploads on slow cyber-café connections.",
+        "bullets": [
+          "Keep a clean passport photo (20–50 KB JPG) plus a sharp running-hand signature (10–20 KB JPG) saved in a dedicated folder.",
+          "Store merged marksheets, caste/EWS proof, and photo ID PDFs compressed cleanly under 200 KB.",
+          "Bookmark official board domains (.gov.in / .nic.in) so you never land on lookalike fee-scam pages during peak announcement weeks."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Waiting until the final 48 hours when portal servers slow down or reject OTP requests.",
+      "Uploading expired OBC-NCL or EWS certificates issued before the notified cut-off financial year.",
+      "Submitting duplicate applications on the same board, which can trigger automatic disqualification."
+    ],
+    "official_links": [
+      {
+        "label": "SSC Official Website (ssc.gov.in)",
+        "url": "https://ssc.gov.in/"
+      },
+      {
+        "label": "UPSC Official Calendar (upsc.gov.in)",
+        "url": "https://www.upsc.gov.in/"
+      }
     ]
   },
   {
@@ -176,7 +252,7 @@
     "title_en": "Pariksha Pe Charcha (PPC 2027): Registration & Certificate",
     "title_hi": "परीक्षा पे चर्चा (PPC 2027): रजिस्ट्रेशन व सर्टिफिकेट",
     "summary_en": "How Classes 6–12 students, teachers, and parents register for PPC 2027 on innovateindia.mygov.in and download participation certificates.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Classes 6 to 12",
@@ -242,6 +318,44 @@
         "q": "Where do I download my PPC certificate?",
         "a": "Inside your MyGov account dashboard after completing the official activity."
       }
+    ],
+    "seo_title": "Pariksha Pe Charcha 2027 Registration",
+    "short_label": "PPC 2027 Guide",
+    "key_takeaway": "Pariksha Pe Charcha (PPC) is the Ministry of Education’s annual interactive programme hosted on MyGov (innovateindia1.mygov.in). Students in Classes 6–12, teachers, and parents can participate free online and download an official participation certificate.",
+    "sections": [
+      {
+        "heading": "Who Can Participate & How Tracks Work",
+        "body": "PPC is completely free and open across India through four separate login tracks designed for school students, parents, and educators. No examination fee or physical paperwork is required.",
+        "bullets": [
+          "Student Self-Participation (Classes 6–12): register directly using a valid mobile number or email OTP.",
+          "Student Through Teacher Login: ideal for students without personal phones or email accounts; schools submit entries in bulk.",
+          "Teacher & Parent Tracks: dedicated multiple-choice reflection activities designed for mentoring and exam-stress support."
+        ]
+      },
+      {
+        "heading": "Certificate Download & School Records",
+        "body": "After completing the short MCQ activity and submitting your optional question within the character limit, the portal unlocks a downloadable digital participation certificate bearing your name.",
+        "bullets": [
+          "Double-check name spelling before final submission because certificates pull directly from the entered profile.",
+          "Save the certificate PDF immediately on your phone or Google Drive for school portfolio records.",
+          "Use only official MyGov links ending in mygov.in — ignore third-party apps asking for registration charges."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Entering a nickname or school shorthand instead of the student’s full legal name before downloading the certificate.",
+      "Paying fees to unofficial websites claiming to guarantee selection to attend the live Delhi event.",
+      "Missing the final MyGov submission button after answering the MCQ quiz questions."
+    ],
+    "official_links": [
+      {
+        "label": "MyGov Innovate India Portal",
+        "url": "https://innovateindia1.mygov.in/"
+      },
+      {
+        "label": "Ministry of Education (education.gov.in)",
+        "url": "https://www.education.gov.in/"
+      }
     ]
   },
   {
@@ -251,7 +365,7 @@
     "title_en": "Telangana Govt Jobs, Exams & Welfare Schemes Guide",
     "title_hi": "तेलंगाना सरकारी नौकरी, परीक्षा व योजना गाइड",
     "summary_en": "All key official Telangana portals — TGPSC jobs, Police Recruitment, Gruha Jyothi, Rythu Bharosa & Mahalakshmi schemes in one place.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Trend: 5K+ Searches",
@@ -322,6 +436,45 @@
         "q": "Are FormWaala photo & PDF tools accepted on TGPSC?",
         "a": "Yes — just match the exact KB and dimension limits stated in the active TGPSC notification."
       }
+    ],
+    "seo_title": "Telangana Jobs, Exams & Schemes Guide",
+    "short_label": "Telangana Guide",
+    "key_takeaway": "Telangana job seekers and citizens can access official recruitment, welfare benefits, and student scholarships through verified .telangana.gov.in portals — including TGPSC, TSLPRB, Telangana High Court, Aarogyasri, Gruha Jyothi, and ePASS.",
+    "sections": [
+      {
+        "heading": "Key Recruitment & Exam Portals in Telangana",
+        "body": "State-level vacancies in Telangana are handled by dedicated commissions and recruitment boards. Keeping one active One-Time Registration (OTR) profile saves repeated document uploads across every notification cycle.",
+        "bullets": [
+          "TGPSC (tgpsc.gov.in): Group 1, 2, 3, 4 services, AEE, hostel welfare, and gazetted state cadres.",
+          "TSLPRB (tslprb.in): Police Constable, Sub-Inspector, fire, and excise uniformed recruitment drives.",
+          "Telangana High Court (tshc.gov.in): Junior Assistant, Typist, Stenographer, Office Subordinate, and Driver posts.",
+          "DSC / School Education & Medical Recruitment (MHSRB): teacher and healthcare positions announced department-wise."
+        ]
+      },
+      {
+        "heading": "Major Welfare & Student Portals",
+        "body": "Citizen schemes in Telangana frequently connect to ration card / Praja Palana household data, Aadhaar e-KYC, and Class 4–10 study certificates for local zone verification.",
+        "bullets": [
+          "ePASS Scholarships (telanganaepass.cgg.gov.in): post-matric scholarships and tuition fee reimbursement for eligible students.",
+          "MeeSeva & Praja Palana Counters: income, caste, birth, and residence certificate applications plus scheme updates.",
+          "Aarogyasri & Gruha Jyothi: verify family ration card and electricity consumer ID details before applying."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Forgetting Class 4–10 study certificates needed to claim Telangana local district/zone reservation.",
+      "Applying through lookalike private domains instead of official .telangana.gov.in or .gov.in sites.",
+      "Leaving MeeSeva income/caste certificate renewals until the last week of ePASS or TGPSC deadlines."
+    ],
+    "official_links": [
+      {
+        "label": "Telangana State Portal",
+        "url": "https://www.telangana.gov.in/"
+      },
+      {
+        "label": "TGPSC Official Website",
+        "url": "https://www.tgpsc.gov.in/"
+      }
     ]
   },
   {
@@ -331,7 +484,7 @@
     "title_en": "RRB NTPC Admit Card & Hall Ticket Download Guide",
     "title_hi": "RRB NTPC एडमिट कार्ड व हॉल टिकट डाउनलोड गाइड",
     "summary_en": "Step-by-step instructions to download RRB NTPC city intimation slip (10 days before) and e-Call Letter (4 days before CBT).",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "10 Days: City Slip",
@@ -397,6 +550,43 @@
         "q": "Which photo ID is accepted at the RRB centre?",
         "a": "Original Aadhaar, PAN, Passport, Driving Licence, or Voter ID matching your form details."
       }
+    ],
+    "seo_title": "RRB NTPC Admit Card Download Guide",
+    "short_label": "RRB NTPC Hall Ticket",
+    "key_takeaway": "Indian Railways releases Exam City Intimation Slips roughly 10 days before the CBT date and final e-Call Letters (Admit Cards) about 4 days before your exam shift. Always download strictly from the official RRB regional portal where you applied.",
+    "sections": [
+      {
+        "heading": "City Intimation Slip vs Final e-Call Letter",
+        "body": "Many first-time railway applicants confuse the Exam City slip with the entry pass. Both documents serve different purposes and appear inside your regional RRB login at different times.",
+        "bullets": [
+          "Exam City Intimation Slip: shows exam city, shift date, and SC/ST free travel authority pass so you can book trains in advance — it is NOT valid for exam hall entry.",
+          "e-Call Letter (Admit Card): contains exact test center street address, gate closing time, barcode, and self-declaration block — print at least 2 clear A4 copies."
+        ]
+      },
+      {
+        "heading": "Mandatory Items for CBT Exam Center Entry",
+        "body": "Railway test centers enforce strict Aadhaar biometric checks and zero-tolerance rules for electronic gadgets or mismatched ID spellings.",
+        "bullets": [
+          "Printed e-Call Letter with clear barcode (black-and-white or color laser print).",
+          "Original valid photo ID (Aadhaar card unlocked for biometric verification, Voter ID, Driving Licence, or Passport) — photocopies and phone screenshots are rejected.",
+          "Recent passport-size color photograph matching the one uploaded in your RRB application form."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Arriving at the exam center carrying only the Exam City slip instead of the final e-Call Letter.",
+      "Keeping Aadhaar biometrics locked inside the mAadhaar app before reaching verification desks.",
+      "Visiting the wrong RRB zone website when your application belongs to a different railway board."
+    ],
+    "official_links": [
+      {
+        "label": "RRB Official Apply Portal",
+        "url": "https://www.rrbapply.gov.in/"
+      },
+      {
+        "label": "Indian Railways Official Website",
+        "url": "https://indianrailways.gov.in/"
+      }
     ]
   },
   {
@@ -406,7 +596,7 @@
     "title_en": "UP Board 10th Exam 2027: Time Table & Admit Card Tips",
     "title_hi": "यूपी बोर्ड 10वीं परीक्षा 2027: टाइम टेबल व एडमिट कार्ड",
     "summary_en": "Official UPMSP (upmsp.edu.in) Class 10 High School date sheet check, admit card rules, and smart document prep checklist.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Trend: 2K+ Searches",
@@ -472,6 +662,40 @@
         "q": "What government jobs can I apply for after 10th?",
         "a": "India Post GDS, SSC MTS, SSC GD, Railway Group D, and ITI Apprentice drives."
       }
+    ],
+    "seo_title": "UP Board 10th Exam 2027 Tips & Rules",
+    "short_label": "UP Board 10th 2027",
+    "key_takeaway": "UPMSP (upmsp.edu.in) publishes the official Class 10 (High School) time table online, while regular students collect signed and stamped admit cards directly from their registered school principal prior to the first exam morning.",
+    "sections": [
+      {
+        "heading": "Check Your Admit Card Carefully on Collection Day",
+        "body": "Your Class 10 board admit card shapes your marksheet and future government job verification records. Inspect every field the moment your school hands it over.",
+        "bullets": [
+          "Verify exact spelling of your name, mother’s name, father’s name, and Date of Birth against your Aadhaar and school register.",
+          "Confirm all opted subject codes match your classroom registration sheet.",
+          "Ensure the school principal’s signature and official rubber stamp are clearly visible on the card."
+        ]
+      },
+      {
+        "heading": "Exam Hall Routine & Smart Answer Presentation",
+        "body": "UP Board High School exams combine an OMR objective section with a descriptive answer booklet. Managing the opening 15-minute reading window keeps time pressure low.",
+        "bullets": [
+          "Use only a dark blue or black ballpoint pen for OMR bubbles; avoid whiteners, erasers, or gel pens on the OMR sheet.",
+          "Reach the allotted exam center 45 minutes early during winter mornings to account for fog and seating checks.",
+          "Ignore social media rumors about leaked datesheets or results — trust only notices stamped on upmsp.edu.in."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Waiting until exam morning to report a spelling mistake in the student’s name or subject code.",
+      "Using whitener or scratching circles on the OMR objective answer sheet.",
+      "Leaving the original admit card unlaminated or torn inside a wet school bag."
+    ],
+    "official_links": [
+      {
+        "label": "UPMSP Official Portal (upmsp.edu.in)",
+        "url": "https://upmsp.edu.in/"
+      }
     ]
   },
   {
@@ -481,7 +705,7 @@
     "title_en": "RRB ALP Result & Scorecard: Check Cut-Off & Next Stage",
     "title_hi": "RRB ALP रिज़ल्ट व स्कोरकार्ड: कट-ऑफ व अगला चरण",
     "summary_en": "Check Assistant Loco Pilot (ALP) CBT results, zonal merit list PDFs, normalized marks, and CBT-2 / CBAT preparation steps.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Trend: 2K+ Searches",
@@ -552,6 +776,40 @@
         "q": "Does CBT-1 count in the final merit list?",
         "a": "No — CBT-1 is screening only. Final merit combines CBT-2 Part A (70%) and CBAT (30%)."
       }
+    ],
+    "seo_title": "RRB ALP Result, Cut-Off & Next Stage",
+    "short_label": "RRB ALP Result",
+    "key_takeaway": "RRB ALP publishes two separate outputs for each CBT round: a zonal roll-number shortlist PDF and an individual normalized scorecard showing raw marks, pro-rated score, and category cut-offs. Final selection combines CBT-2 Part-A (70%) and CBAT (30%).",
+    "sections": [
+      {
+        "heading": "Understanding Normalization & Cut-Off PDFs",
+        "body": "Because Railway CBT exams run across multiple shifts with slight difficulty differences, RRBs normalize raw marks mathematically so every candidate is evaluated on a comparable scale.",
+        "bullets": [
+          "Shortlist PDF: press Ctrl+F (PC) or Find in Page (phone) to search your full roll number in the zone PDF.",
+          "Scorecard Dashboard: log in with Registration Number and DOB to view raw marks, ignored/objected questions, and normalized score.",
+          "Cut-off Table: separate thresholds apply for UR, OBC, EWS, SC, ST, and Ex-Servicemen within each zone."
+        ]
+      },
+      {
+        "heading": "What Comes After CBT-1 & CBT-2",
+        "body": "Assistant Loco Pilot recruitment tests both technical knowledge and rapid visual-spatial aptitude, followed by strict railway safety medical screening.",
+        "bullets": [
+          "CBT-2 Part-B (Trade Test) is strictly qualifying — you must score the minimum threshold regardless of Part-A marks.",
+          "CBAT (Aptitude / Psycho Test) carries zero negative marking and accounts for 30% of the final merit score.",
+          "Medical Standard A-1 requires 6/6 distant vision without glasses — check vision standards early before investing months in preparation."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Checking the cut-off table of a different RRB zone instead of the exact zone you selected in your form.",
+      "Confusing CBT-2 Part-B trade score with Part-A merit calculation.",
+      "Neglecting CBAT timed practice batteries after qualifying CBT-2."
+    ],
+    "official_links": [
+      {
+        "label": "RRB Official Apply Portal",
+        "url": "https://www.rrbapply.gov.in/"
+      }
     ]
   },
   {
@@ -561,7 +819,7 @@
     "title_en": "NCERT Books Free PDF Download (Classes 1–12 Official)",
     "title_hi": "NCERT किताबें फ्री PDF डाउनलोड (कक्षा 1–12 आधिकारिक)",
     "summary_en": "Download genuine NCERT textbooks free for school boards, UPSC, SSC, and NEET preparation directly from ncert.nic.in.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Trend: 5K+ Searches",
@@ -636,6 +894,44 @@
         "q": "Can I combine multiple NCERT chapters into one PDF?",
         "a": "Yes — use FormWaala Merge PDF locally on your device with no watermark."
       }
+    ],
+    "seo_title": "NCERT Books Free PDF (Classes 1–12)",
+    "short_label": "NCERT Free PDFs",
+    "key_takeaway": "Every official NCERT textbook from Class 1 to 12 in English, Hindi, and Urdu is free to download chapter-wise or as a full ZIP bundle from ncert.nic.in/textbook.php and the ePathshala portal — zero login or paid apps needed.",
+    "sections": [
+      {
+        "heading": "Why Official NCERT PDFs Beat Third-Party Sites",
+        "body": "Competitive exams like UPSC CSE, NEET UG, JEE Main, CUET, NDA, and State PSCs rely heavily on the latest rationalized NCERT editions. Third-party blogs frequently redistribute outdated pre-revision chapters or ad-heavy mirrors.",
+        "bullets": [
+          "Always verify the print year and copyright page on the first downloaded PDF inside the bundle.",
+          "Download single chapters for quick phone revision, or grab the complete book ZIP on Wi-Fi for offline reading.",
+          "Pair Class 11–12 NCERT Exemplar problems alongside main textbooks for JEE/NEET conceptual depth."
+        ]
+      },
+      {
+        "heading": "Organizing NCERT Files for Fast Exam Revision",
+        "body": "A clean folder structure on your phone or laptop saves hours during peak prelims or board revision weeks.",
+        "bullets": [
+          "Group books by Subject → Class (e.g., Polity / Class 11 Indian Constitution at Work).",
+          "Use FormWaala’s free on-device PDF Merge tool to stitch selective high-yield chapters into one revision packet.",
+          "Use PDF Compressor locally if you need lightweight copies that open quickly on older budget Android phones."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Paying for repackaged NCERT PDF bundles on Telegram channels or sketchy websites.",
+      "Reading unlabelled old scans missing updated rationalized syllabus edits and map labels.",
+      "Leaving 50 individual chapter files scattered inside Downloads with confusing filenames like \"kech102.pdf\"."
+    ],
+    "official_links": [
+      {
+        "label": "NCERT Official Textbooks (ncert.nic.in)",
+        "url": "https://ncert.nic.in/textbook.php"
+      },
+      {
+        "label": "ePathshala Official Portal",
+        "url": "https://epathshala.nic.in/"
+      }
     ]
   },
   {
@@ -645,7 +941,7 @@
     "title_en": "NTA JEE Main 2027: City Slip, Admit Card & Rules",
     "title_hi": "NTA JEE Main 2027: सिटी स्लिप, एडमिट कार्ड व नियम",
     "summary_en": "How to download JEE Main Session 1 city intimation slip and admit card on jeemain.nta.nic.in with exact exam-day document rules.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Trend: 50K+ Searches",
@@ -716,6 +1012,43 @@
         "q": "Can I show a digital Aadhaar on phone?",
         "a": "No — carry an original physical photo ID along with the printed admit card."
       }
+    ],
+    "seo_title": "NTA JEE Main 2027 Admit Card & Rules",
+    "short_label": "JEE Main 2027",
+    "key_takeaway": "NTA releases JEE Main Advance City Intimation Slips ahead of the exam window and final Admit Cards roughly 3 days before each candidate’s specific exam date on jeemain.nta.nic.in. Verify barcode clarity, photo match, and valid original photo ID.",
+    "sections": [
+      {
+        "heading": "Step-by-Step Verification After Download",
+        "body": "NTA strictly checks photo consistency and reporting windows at CBT gates. Print your admit card cleanly right after download and inspect every detail.",
+        "bullets": [
+          "Confirm Application Number, Roll Number, Shift Timing (Morning / Afternoon), and Gate Closing Time.",
+          "Verify your uploaded photograph and signature render properly without blank boxes or stretched edges.",
+          "Read the self-declaration / undertaking page carefully; sign only where instructed (often inside the exam hall in front of the invigilator)."
+        ]
+      },
+      {
+        "heading": "What to Carry & What Is Banned at the Gate",
+        "body": "Digital IDs on phones, smartwatches, thick-soled footwear, and metallic jewelry regularly delay entry checks. Pack lightly the night before.",
+        "bullets": [
+          "Allowed: printed admit card, original government photo ID (Aadhaar/PAN/Passport/Voter ID), extra passport photo (matching form), transparent ballpoint pen, and clear water bottle.",
+          "Banned: calculators, log tables, Bluetooth devices, wallets with metal clips, smart bands, and printed rough sheets."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Trying to enter using a DigiLocker or phone screenshot of Aadhaar instead of an original hard-copy ID.",
+      "Signing the candidate signature box at home when the instruction explicitly says to sign in front of the invigilator.",
+      "Relying on old cached city-slip details if NTA issues a revised test center notice."
+    ],
+    "official_links": [
+      {
+        "label": "JEE Main Official Portal",
+        "url": "https://jeemain.nta.nic.in/"
+      },
+      {
+        "label": "NTA Exams Portal (exams.nta.ac.in)",
+        "url": "https://exams.nta.ac.in/"
+      }
     ]
   },
   {
@@ -725,7 +1058,7 @@
     "title_en": "UPSSSC PET Result 2026: Check Scorecard & Cut-Off",
     "title_hi": "UPSSSC PET रिज़ल्ट 2026: स्कोरकार्ड व कट-ऑफ देखें",
     "summary_en": "Direct steps to check UPSSSC PET 2026 result, normalized scorecard, and next Group C mains eligibility on upsssc.gov.in.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Trend: 20K+ Searches",
@@ -791,6 +1124,40 @@
         "q": "What happens after qualifying UPSSSC PET?",
         "a": "You become eligible to apply for UPSSSC Group C Mains notifications such as Lekhpal, Junior Assistant, and VDO based on shortlisting cut-offs."
       }
+    ],
+    "seo_title": "UPSSSC PET Result & Scorecard Guide",
+    "short_label": "UPSSSC PET Result",
+    "key_takeaway": "UPSSSC PET scorecards display three key figures — Actual (Raw) Score, Normalized Score, and Percentile — on upsssc.gov.in. Your PET eligibility score unlocks main recruitment applications such as Lekhpal, VDO, Junior Assistant, and Technical posts in UP.",
+    "sections": [
+      {
+        "heading": "Raw Marks vs Normalized Score vs Percentile",
+        "body": "Many Uttar Pradesh aspirants mistakenly compare their percentile directly with cut-off marks. Understanding how each number works helps you judge eligibility for upcoming UPSSSC Mains shortlists.",
+        "bullets": [
+          "Actual (Raw) Score: marks earned directly after applying the negative marking deduction.",
+          "Normalized Score: shift-adjusted score used by UPSSSC to compare candidates across morning and evening sessions fairly.",
+          "Percentile: percentage of total test-takers who scored equal to or below you — strong indicator for high-demand vacancies like Lekhpal."
+        ]
+      },
+      {
+        "heading": "Steps After Downloading Your Scorecard",
+        "body": "Keep your PET Registration Number and printed scorecard safe because every subsequent UPSSSC mains application requires entering those credentials directly.",
+        "bullets": [
+          "Download and save at least two backup PDF copies on Google Drive or email.",
+          "Check the official PET validity period noted at the bottom of your scorecard PDF.",
+          "Watch upsssc.gov.in “Notice Board” weekly for Mains shortlisting cut-offs tied to your normalized score."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Confusing Percentile with Raw Marks when comparing against Mains shortlist cut-offs.",
+      "Losing the PET Registration Number needed to apply for future Group C main exams.",
+      "Paying unofficial brokers claiming to improve normalized scores or guarantee UPSSSC shortlisting."
+    ],
+    "official_links": [
+      {
+        "label": "UPSSSC Official Website (upsssc.gov.in)",
+        "url": "https://upsssc.gov.in/"
+      }
     ]
   },
   {
@@ -800,7 +1167,7 @@
     "title_en": "Passport Size Photo Size in cm, mm & Pixels (+ 4×6 Sheet)",
     "title_hi": "पासपोर्ट साइज़ फोटो: cm, mm व पिक्सल (+ 4×6 शीट)",
     "summary_en": "Exact Indian passport, visa, PAN & govt exam photo dimensions in cm, mm, inches, and 300 DPI pixels with free 4×6 print sheet tool.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "3.5 × 4.5 cm (Standard)",
@@ -876,6 +1243,41 @@
         "q": "Can I wear spectacles in govt exam photos?",
         "a": "Avoid tinted glasses or glare. Most portals like SSC and UPSC recommend removing spectacles if possible."
       }
+    ],
+    "seo_title": "Passport Photo Size India (+ 4×6 Sheet)",
+    "short_label": "Passport Photo Size",
+    "key_takeaway": "Standard Indian passport-size photo dimensions are 3.5 × 4.5 cm (35 × 45 mm), which equals roughly 413 × 531 pixels at 300 DPI. You can arrange 8 crisp passport photos with cut guides on a single 4×6 inch (10×15 cm) print sheet free inside your browser.",
+    "sections": [
+      {
+        "heading": "Exact Sizes Across Indian Portals & Prints",
+        "body": "Different authorities enforce slightly different aspect ratios. Using the exact dimension upfront avoids cropped ears, squashed faces, or rejected courier packets.",
+        "bullets": [
+          "Standard Indian Forms & Print: 3.5 × 4.5 cm (35 × 45 mm) — 413 × 531 px at 300 DPI.",
+          "Indian Passport (Passport Seva) / US Visa / OCI: 51 × 51 mm (2 × 2 inch square) — 600 × 600 px at 300 DPI.",
+          "PAN Card (NSDL / UTIITSL): 2.5 × 3.5 cm (smaller portrait ratio) — verify exact pixel rules before upload.",
+          "Cyber Café 4×6 Sheet: holds 8 standard 3.5 × 4.5 cm photos cleanly at ₹10–₹20 per glossy print."
+        ]
+      },
+      {
+        "heading": "How to Take a Studio-Quality Photo at Home",
+        "body": "Natural window light and a plain wall beat expensive phone filters every time. Stand roughly 2 feet ahead of the wall so head shadows disappear.",
+        "bullets": [
+          "Use a plain white or light sky-blue wall facing a bright window during daytime.",
+          "Keep both ears visible, shoulders straight, neutral expression, and avoid tinted glasses or heavy glare.",
+          "Generate your 4×6 sheet locally on FormWaala — files stay on your phone with zero uploads."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Uploading a square 2×2 inch image where a 3.5×4.5 cm vertical rectangle is required (or vice versa).",
+      "Printing a 4×6 photo sheet with “Fit to Page” margin scaling enabled, which shrinks every photo.",
+      "Wearing dark sunglasses, heavy beauty filters, or standing directly against a textured wallpaper."
+    ],
+    "official_links": [
+      {
+        "label": "Passport Seva Official Portal",
+        "url": "https://www.passportindia.gov.in/"
+      }
     ]
   },
   {
@@ -885,7 +1287,7 @@
     "title_en": "How to Resize Photo to 20KB–50KB Online (Phone & PC)",
     "title_hi": "फोटो को 20KB–50KB में ऑनलाइन कैसे बदलें",
     "summary_en": "Shrink any mobile photo to exactly 20 KB or 50 KB in seconds on your phone without losing sharpness or uploading to servers.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "100% On-Device",
@@ -961,6 +1363,39 @@
         "q": "How do I avoid a blurry photo at 20 KB?",
         "a": "Start with good lighting, crop extra background, and keep pixel dimensions around 200×230 to 413×531 px."
       }
+    ],
+    "seo_title": "Resize Photo to 20KB–50KB Online",
+    "short_label": "Resize 20–50KB Photo",
+    "key_takeaway": "Most Indian government forms ask for JPG photos between 20 KB and 50 KB (and signatures between 10 KB and 20 KB). Cropping excess background and resizing pixel dimensions first lets you hit 20–50 KB while keeping faces and text razor-sharp.",
+    "sections": [
+      {
+        "heading": "Why Resizing Dimensions Matters More Than Crushing Quality",
+        "body": "A typical smartphone camera saves a 4000×3000 pixel photo weighing 3–5 MB. Simply lowering JPEG quality on a giant canvas makes faces blocky and unreadable, whereas shrinking the canvas to exam dimensions (~350×450 px or 413×531 px) cuts file weight by 95% cleanly.",
+        "bullets": [
+          "Step 1 — Crop tightly: head + upper shoulders for photos; ink borders only for signatures.",
+          "Step 2 — Convert PNG/HEIC/WebP to JPG: government portals reject HEIC from iPhones and WebP from WhatsApp.",
+          "Step 3 — Target mid-range KB: aim for ~32–42 KB inside a 20–50 KB window so server re-encoding never breaks the boundary."
+        ]
+      },
+      {
+        "heading": "Keep Personal Photos Off Random Upload Servers",
+        "body": "Unlike cloud resizers that upload your passport photo and signature to remote servers, FormWaala processes everything inside your own browser tab using HTML5 Canvas. Even on weak 4G connections, resizing finishes instantly with zero watermarks.",
+        "bullets": [
+          "Works seamlessly in Chrome on budget Android phones and desktop cyber-café PCs.",
+          "Supports instant KB presets for SSC, UPSC, RRB, IBPS, NEET, and PAN applications."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Using a WhatsApp-forwarded photo without verifying it saved as .jpg instead of .webp.",
+      "Aiming right on the boundary (e.g., 20.0 KB or 49.9 KB) where KB/KiB rounding causes portal rejection.",
+      "Submitting a blurry screenshot instead of cropping the original crisp camera image."
+    ],
+    "official_links": [
+      {
+        "label": "FormWaala Free Photo Resizer (20–200 KB)",
+        "url": "https://formwaala.com/tools/photo-resizer-200kb/"
+      }
     ]
   },
   {
@@ -970,7 +1405,7 @@
     "title_en": "How to Compress PDF Under 200KB Without Blur",
     "title_hi": "PDF को बिना धुंधला किए 200KB से कम कैसे करें",
     "summary_en": "Quick guide to shrinking Aadhaar, marksheets, caste certificates, and income proof PDFs below 100 KB, 200 KB, or 500 KB safely.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Target: 100–500 KB",
@@ -1045,6 +1480,39 @@
         "q": "What if my PDF is still over 200 KB?",
         "a": "Use fewer pages, switch to grayscale, or re-scan at 150 DPI instead of 300+ DPI."
       }
+    ],
+    "seo_title": "Compress PDF Under 200KB Without Blur",
+    "short_label": "PDF Under 200KB",
+    "key_takeaway": "To shrink scanned marksheets, Aadhaar, or income certificates below 200 KB cleanly, photograph pages flat in bright daylight, crop out dark desk borders, switch to clean grayscale when color isn’t mandatory, and compress locally on-device to keep sensitive KYC docs private.",
+    "sections": [
+      {
+        "heading": "Why Some PDFs Stay Huge Even After Compression",
+        "body": "PDF size depends almost entirely on embedded image resolution and shadow noise. A dark table edge around a white page forces JPEG encoders to spend precious kilobytes storing useless gray grain.",
+        "bullets": [
+          "Bright, even window lighting cuts background noise by half before any compressor touches the file.",
+          "Tight border cropping removes dead margins and lets text occupy more resolution per kilobyte.",
+          "Grayscale / balanced document contrast produces crisp black lettering on pure white paper under 150 KB."
+        ]
+      },
+      {
+        "heading": "Never Upload Aadhaar, PAN, or Salary Slips to Unknown Sites",
+        "body": "Identity certificates contain sensitive personal numbers, addresses, and signatures. Processing them inside an on-device browser compressor means your documents never leave your phone or laptop.",
+        "bullets": [
+          "Verify readability at 100% zoom after compression — check roll numbers, QR codes, and issuing officer seals.",
+          "Merge front and back Aadhaar pages neatly into one clean PDF before running final compression."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Uploading multi-page colorful camera shots with no border cropping and expecting tiny crystal-clear output.",
+      "Sending unmasked Aadhaar or bank statements to random cloud PDF compressors with unknown retention policies.",
+      "Skipping a quick zoom check on small serial numbers and QR stamps after shrinking below 100 KB."
+    ],
+    "official_links": [
+      {
+        "label": "FormWaala On-Device PDF Compressor",
+        "url": "https://formwaala.com/tools/pdf-compressor/"
+      }
     ]
   },
   {
@@ -1054,7 +1522,7 @@
     "title_en": "SSC Photo & Signature Size Rules (CGL, CHSL, GD, MTS)",
     "title_hi": "SSC फोटो व सिग्नेचर साइज़ नियम (CGL, CHSL, GD, MTS)",
     "summary_en": "Official ssc.gov.in live photo & signature upload limits for CGL, CHSL, MTS, GD, CPO & JE — plus common rejection mistakes to avoid.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Live Webcam Photo",
@@ -1122,6 +1590,40 @@
         "q": "Which ink color should I use?",
         "a": "Black or dark blue pen on plain white paper gives the clearest scan."
       }
+    ],
+    "seo_title": "SSC Photo & Signature Size Rules",
+    "short_label": "SSC Photo Rules",
+    "key_takeaway": "Recent SSC notifications (CGL, CHSL, GD, MTS, CPO, JE) capture candidate photographs live via webcam directly on ssc.gov.in / mySSC app — while still requiring a clean JPG signature upload (10–20 KB, horizontal rectangle, white background).",
+    "sections": [
+      {
+        "heading": "Live Webcam Photo Rules on ssc.gov.in",
+        "body": "SSC moved away from manual JPG photo uploads on most major exams to reduce impersonation. Poor webcam lighting or caps/glasses still remain the #1 reason for avoidable application rejection.",
+        "bullets": [
+          "Face a window or bright white tube light so shadows do not darken your eyes or cheeks.",
+          "Keep head centered with both ears visible against a plain light wall — remove caps, masks, and spectacles.",
+          "Use the official mySSC Android app or a steady laptop webcam if your desktop PC lacks a crisp camera."
+        ]
+      },
+      {
+        "heading": "Exact Signature Upload Rules (10–20 KB JPG)",
+        "body": "Unlike the live photograph, your signature is still uploaded as a file and inspected during document verification. Sloppy crops or miniature signatures regularly trigger scrutiny.",
+        "bullets": [
+          "Sign with black or dark blue ballpoint pen on clean unlined white A4 paper.",
+          "Crop closely around the ink strokes leaving ~5% white margin; maintain landscape ratio (~4 × 2 cm or ~6 × 2 cm as notified).",
+          "Target 13–18 KB JPG so file size stays safely inside the 10–20 KB window."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Uploading a signature written in all CAPITAL letters or dotted lines instead of your running hand.",
+      "Capturing the live webcam photo with spectacles, dim backlight, or tilted shoulders.",
+      "Uploading an old photo file where the notice specifies mandatory live capture."
+    ],
+    "official_links": [
+      {
+        "label": "SSC Official Portal (ssc.gov.in)",
+        "url": "https://ssc.gov.in/"
+      }
     ]
   },
   {
@@ -1131,7 +1633,7 @@
     "title_en": "PAN Card Photo & Signature Size (NSDL & UTIITSL)",
     "title_hi": "पैन कार्ड फोटो व सिग्नेचर साइज़ (NSDL / UTIITSL)",
     "summary_en": "Exact photo, signature, and supporting PDF size limits for Protean (NSDL) and UTIITSL PAN card new applications and corrections.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Photo: ≤ 50 KB",
@@ -1195,6 +1697,43 @@
         "q": "Are NSDL and UTIITSL limits identical?",
         "a": "No — use the table above to match whichever portal you applied through."
       }
+    ],
+    "seo_title": "PAN Card Photo & Sign Size (NSDL / UTI)",
+    "short_label": "PAN Photo & Sign",
+    "key_takeaway": "NSDL (Protean) and UTIITSL use slightly different pixel dimensions and KB limits for PAN card photos, signatures, and supporting PDFs. Picking the exact portal rule upfront stops costly upload failures and processing delays.",
+    "sections": [
+      {
+        "heading": "Protean (NSDL) vs UTIITSL Requirements",
+        "body": "Always check which agency URL you are filling your Form 49A / CSF correction on before exporting images, because pixel ratios differ between the two portals.",
+        "bullets": [
+          "Protean (NSDL): 3.5 × 2.5 cm photo (≤50 KB JPG at 200 DPI) · 2 × 4.5 cm signature (≤50 KB JPG) · PDF ≤300 KB.",
+          "UTIITSL: 213 × 213 px square photo (≤30 KB JPG at 300 DPI) · 600 DPI clean signature (≤60 KB JPG) · PDF ≤2 MB.",
+          "Supporting proof PDFs (Aadhaar/Address/DOB) must remain legible at normal zoom without password locks."
+        ]
+      },
+      {
+        "heading": "Avoid Name-Mismatch Delays With Aadhaar e-KYC",
+        "body": "Even after perfect photo uploads, most PAN rejections stem from tiny mismatches between Aadhaar and Form 49A spellings or Date of Birth formats.",
+        "bullets": [
+          "Match full name order (First, Middle, Last) strictly to Aadhaar when using e-KYC / e-Sign.",
+          "Keep father’s name accurate (even for married applicants, Indian PAN cards print the father’s name)."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Uploading a 3.5×4.5 cm passport rectangle on UTIITSL when it asks for a 213×213 px square crop.",
+      "Submitting password-protected Aadhaar PDFs — unlock PDFs first before attaching.",
+      "Uploading dark/shadowed phone photos of your signature instead of a crisp bright scan."
+    ],
+    "official_links": [
+      {
+        "label": "Protean (NSDL) PAN Portal",
+        "url": "https://www.onlineservices.nsdl.com/"
+      },
+      {
+        "label": "UTIITSL PAN Portal",
+        "url": "https://www.pan.utiitsl.com/"
+      }
     ]
   },
   {
@@ -1204,7 +1743,7 @@
     "title_en": "How to Convert JPG to PDF & Merge Pages on Phone",
     "title_hi": "फोन से JPG को PDF बनाएं और पेज जोड़ें",
     "summary_en": "Turn phone photos of marksheets, Aadhaar, and certificates into one clean multi-page PDF without watermark or app downloads.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Multi-Page PDF",
@@ -1279,6 +1818,40 @@
         "q": "Can I combine Aadhaar front and back on one PDF?",
         "a": "Yes — pick both photos in PDF Scanner or convert and merge into one file."
       }
+    ],
+    "seo_title": "JPG to PDF & Merge Pages on Phone",
+    "short_label": "JPG to PDF Mobile",
+    "key_takeaway": "You can scan, reorder, convert JPG/PNG photos into one neat A4 PDF, and compress it below 200 KB straight inside your phone browser — zero app installs, zero watermarks, and zero server uploads.",
+    "sections": [
+      {
+        "heading": "How to Build a Clean Multi-Page Form PDF",
+        "body": "Scholarship portals, state PSC document verification, and banking KYC uploads expect multi-page certificates combined in logical reading order.",
+        "bullets": [
+          "Photograph every page vertically from straight above on a bright flat surface.",
+          "Keep pages rotated upright (0° landscape/portrait matching text) before stitching.",
+          "Name the final file clearly with lowercase letters and no special symbols (e.g., marksheet_10_12.pdf)."
+        ]
+      },
+      {
+        "heading": "Order of Pages Matters for Verification Officers",
+        "body": "Neat sequencing prevents unnecessary queries during document scrutiny at universities, banks, and recruiting boards.",
+        "bullets": [
+          "Keep front side first, back side second (e.g., Aadhaar, Voter ID, marksheets).",
+          "For mark sheets across semesters, sort chronologically from Semester 1 through Final Provisional Certificate.",
+          "Run FormWaala’s PDF Compressor right after merging if the total size exceeds the portal limit."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Leaving pages sideways or upside down inside the merged PDF.",
+      "Uploading separate files named \"IMG_20270101.jpg\" where a single merged PDF is mandated.",
+      "Adding special characters like # % & in filenames, which break older government upload scripts."
+    ],
+    "official_links": [
+      {
+        "label": "FormWaala Free PDF Merger",
+        "url": "https://formwaala.com/tools/pdf-merge/"
+      }
     ]
   },
   {
@@ -1288,7 +1861,7 @@
     "title_en": "10th Pass Govt Jobs in India: Top Exams & Roles",
     "title_hi": "10वीं पास सरकारी नौकरियाँ: प्रमुख भर्ती व परीक्षाएं",
     "summary_en": "Clean overview of major matriculation-level central & state government jobs including SSC MTS, GD, Railway Group D, India Post GDS, and CAPFs.",
-    "read_time": "3 min",
+    "read_time": "5 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Age: 18–25/33 yrs",
@@ -1374,6 +1947,45 @@
         "q": "Can girls apply for SSC MTS, GDS, and Group D?",
         "a": "Yes — almost all central 10th pass vacancies are open to both male and female candidates."
       }
+    ],
+    "seo_title": "10th Pass Govt Jobs in India: Top Exams",
+    "short_label": "10th Pass Jobs",
+    "key_takeaway": "Candidates who have passed Class 10 (Matriculation) can apply for major permanent central and state government jobs including SSC MTS, SSC GD Constable, Railway Group D (Level-1), India Post GDS, Agniveer, and State Police Constable posts.",
+    "sections": [
+      {
+        "heading": "Top Central 10th-Pass Recruitment Categories",
+        "body": "Matriculation-level government exams run across recurring annual cycles with transparent merit lists, steady Pay Level-1 to Level-3 salaries, and strong allowances.",
+        "bullets": [
+          "SSC MTS & Havaldar: non-technical clerical/support posts in central ministries plus Havaldar in CBIC/CBN (physical test for Havaldar).",
+          "SSC GD Constable: BSF, CISF, CRPF, SSB, ITBP, AR, and SSF — combines CBT, PST/PET running test, and medical exam.",
+          "RRB Group D (Level-1): track maintainer, pointsman, assistant depot roles across Indian Railways zones.",
+          "India Post GDS: Branch Postmaster & Assistant BPM positions filled directly on Class 10 marks merit (no written exam)."
+        ]
+      },
+      {
+        "heading": "How to Prepare Smartly for 10th-Pass Exams",
+        "body": "Most matriculation CBTs test school-level fundamentals under strict speed limits. Daily accuracy practice outperforms memorizing obscure trivia.",
+        "bullets": [
+          "Master arithmetic shortcuts, basic reasoning puzzles, static GK, and Hindi/English grammar.",
+          "Start running/stamina training early if targeting SSC GD, RPF, State Police, or Agniveer physical tests.",
+          "Keep your Class 10 board marksheet, Aadhaar, and caste/domicile certificates scanned cleanly before notifications open."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Waiting until after written results to start practicing 5 km / 1.6 km PET running standards.",
+      "Assuming India Post GDS requires a fee for reserved/female categories or forgetting local language eligibility.",
+      "Falling for fake Telegram job PDFs claiming “direct 10th pass joining without process”."
+    ],
+    "official_links": [
+      {
+        "label": "FormWaala 10th Pass Jobs Hub",
+        "url": "https://formwaala.com/jobs/10th-pass/"
+      },
+      {
+        "label": "SSC Official Portal (ssc.gov.in)",
+        "url": "https://ssc.gov.in/"
+      }
     ]
   },
   {
@@ -1383,7 +1995,7 @@
     "title_en": "12th Pass Govt Jobs: Defence, Police, SSC & Rail",
     "title_hi": "12वीं पास सरकारी नौकरियाँ: डिफेंस, पुलिस, SSC व रेल",
     "summary_en": "Best recurring intermediate-level government vacancies — SSC CHSL, Stenographer, NDA, Agniveer, RPF Constable, RRB NTPC UG, and State Police.",
-    "read_time": "3 min",
+    "read_time": "5 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Age: 16.5–28+ yrs",
@@ -1469,6 +2081,43 @@
         "q": "Can Arts/Commerce students apply for NDA?",
         "a": "Yes — Army Wing accepts any 12th stream. Air Force & Navy require Physics and Mathematics."
       }
+    ],
+    "seo_title": "12th Pass Govt Jobs: SSC, Defence, Rail",
+    "short_label": "12th Pass Jobs",
+    "key_takeaway": "After Class 12 (Intermediate), aspirants can target high-value permanent careers via SSC CHSL, SSC Stenographer, UPSC NDA, RRB NTPC Undergraduate, CAPF Head Constable, and State Police/Patwari exams.",
+    "sections": [
+      {
+        "heading": "Stream-Wise Opportunities After 12th",
+        "body": "Your Class 12 stream (Arts, Commerce, or Science PCM) opens slightly different doors — knowing which exams accept any stream keeps you focused.",
+        "bullets": [
+          "Any Stream (Arts/Commerce/Science): SSC CHSL (LDC/JSA/DEO), SSC Steno (Grade C & D), RRB NTPC UG, Police Constable, NDA (Army wing).",
+          "PCM (Physics & Math): UPSC NDA (Air Force & Navy wings), Indian Navy SSR, Air Force Agniveer Vayu (Science group), Technical Entry Scheme.",
+          "Skill Advantage: typing speed (35 wpm English / 30 wpm Hindi) and shorthand massively raise your final selection odds in CHSL & Steno."
+        ]
+      },
+      {
+        "heading": "Balance Board/College Studies With Exam Prep",
+        "body": "Starting mock tests and typing drills right after 12th builds a multi-year head start over candidates who only begin preparing after graduation.",
+        "bullets": [
+          "Attempt previous-year SSC CHSL and RRB NTPC papers weekly to calibrate speed.",
+          "Check exact age cut-off dates (17.5–21 for Defence, 18–27 for SSC CHSL) carefully in every official PDF."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Neglecting typing practice until Tier-II results arrive — speed takes 2–3 months of steady daily drills.",
+      "Confusing NDA age/marital eligibility rules across Army vs Air Force/Navy wings.",
+      "Ignoring official state-level 12th pass clerk/LDC exams that often carry lower competition."
+    ],
+    "official_links": [
+      {
+        "label": "FormWaala 12th Pass Jobs Hub",
+        "url": "https://formwaala.com/jobs/12th-pass/"
+      },
+      {
+        "label": "UPSC Official Website (upsc.gov.in)",
+        "url": "https://www.upsc.gov.in/"
+      }
     ]
   },
   {
@@ -1478,7 +2127,7 @@
     "title_en": "UPSC, SSC, RRB, IBPS & NEET Photo Size Cheat Sheet",
     "title_hi": "UPSC, SSC, RRB, IBPS व NEET फोटो साइज़ चार्ट",
     "summary_en": "One-page master comparison chart of photo, signature, and background rules across India's top 5 recruitment & entrance portals.",
-    "read_time": "2 min",
+    "read_time": "5 min",
     "published": "2026-12-31",
     "quick_facts": [
       "5 Major Portals",
@@ -1564,6 +2213,40 @@
         "q": "Where can I check specs for state PSC exams?",
         "a": "Search your state PSC inside FormWaala's 208-exam directory at /exams/."
       }
+    ],
+    "seo_title": "Govt Exam Photo & Sign Size Cheat Sheet",
+    "short_label": "Exam Size Chart",
+    "key_takeaway": "Every Indian recruitment portal sets its own KB, pixel, and background specification. Keep this single reference chart bookmarked alongside FormWaala’s pre-configured browser presets for SSC, UPSC, RRB, IBPS, NEET, and PAN.",
+    "sections": [
+      {
+        "heading": "Quick Troubleshooting When a Portal Rejects Your File",
+        "body": "Even when your file looks crisp, upload validators fail for four predictable technical reasons. Checking them in order solves 99% of errors immediately.",
+        "bullets": [
+          "Wrong File Extension: convert .png, .webp, or iPhone .heic directly to .jpg.",
+          "KB Boundary Rounding: if a portal says 20–50 KB, target 32–42 KB (never 20.1 or 49.9 KB).",
+          "Aspect Ratio Lock: portrait photos need vertical dimensions; signatures need wide horizontal crops.",
+          "Live Capture Portals: SSC and several newer UPSC/RRB drives now take live webcam photos during registration."
+        ]
+      },
+      {
+        "heading": "Cyber Café Batch Workflow Tip",
+        "body": "Operators handling dozens of student forms daily save hours by verifying notice specs first, exporting JPGs into one customer folder named cleanly, and keeping zero temporary files left behind after submission.",
+        "bullets": [
+          "Always double-check whether the latest notification added Name + Date text printed under the photograph.",
+          "Keep black-ink signatures on bright white paper so JPEG compression stays sharp below 20 KB."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Reusing last year’s exam preset blindly without reading the active notification’s “Instructions to Candidates” PDF.",
+      "Editing a photo via WhatsApp forward, which strips DPI metadata and sometimes outputs WebP.",
+      "Uploading a signature written inside a ruled notebook with visible blue margin lines."
+    ],
+    "official_links": [
+      {
+        "label": "FormWaala 30 Free Form Tools",
+        "url": "https://formwaala.com/tools/"
+      }
     ]
   },
   {
@@ -1573,7 +2256,7 @@
     "title_en": "PM Mudra Loan: Shishu, Kishore, Tarun & Tarun Plus",
     "title_hi": "PM मुद्रा लोन: शिशु, किशोर, तरुण व तरुण प्लस",
     "summary_en": "Complete quick guide to collateral-free PMMY business loans up to ₹20 lakh — loan categories, eligibility, papers, and official portal.",
-    "read_time": "2 min",
+    "read_time": "5 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Up to ₹20 Lakh",
@@ -1644,6 +2327,45 @@
         "q": "What is the official Mudra apply portal?",
         "a": "Apply via udyamimitra.in, jansamarth.in, or directly at any scheduled bank branch."
       }
+    ],
+    "seo_title": "PM Mudra Loan Limits & Eligibility Guide",
+    "short_label": "PM Mudra Loan",
+    "key_takeaway": "Pradhan Mantri Mudra Yojana (PMMY) provides collateral-free business loans across four tiers — Shishu (up to ₹50,000), Kishore (₹50,001–₹5 lakh), Tarun (₹5–₹10 lakh), and Tarun Plus (₹10–₹20 lakh for repeat borrowers with clean repayment). Apply free via JanSamarth or banks.",
+    "sections": [
+      {
+        "heading": "Choosing the Right Mudra Category for Your Business",
+        "body": "Banks assess loan eligibility based on practical business cashflow, equipment quotes, and credit history — not simply the maximum slab headline.",
+        "bullets": [
+          "Shishu (up to ₹50,000): street vendors, tailors, mobile repair kiosks, small kirana setups starting out.",
+          "Kishore (₹50,001 to ₹5 lakh): growing shops adding stock, machinery, computers, or delivery tools.",
+          "Tarun (₹5 lakh to ₹10 lakh): established micro-enterprises expanding capacity with bank statements.",
+          "Tarun Plus (up to ₹20 lakh): strictly for entrepreneurs who successfully repaid an earlier Tarun loan."
+        ]
+      },
+      {
+        "heading": "How to Strengthen Your Bank Approval Odds",
+        "body": "Zero collateral does not mean automatic approval without paperwork. Clean financial proof speeds underwriting noticeably.",
+        "bullets": [
+          "Register free on Udyam (udyamregistration.gov.in) to establish formal MSME identity.",
+          "Bring realistic supplier quotations, shop rent/ownership proof, and 6-month bank statements.",
+          "Never pay upfront “file charges” or “guaranteed Mudra commission” to agents — apply only at banks or jansamarth.in."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Applying for Tarun Plus directly without having repaid a previous Mudra Tarun loan.",
+      "Paying middlemen promising 100% Mudra sanction over WhatsApp or phone calls.",
+      "Applying with an existing NPA/loan default or unverified business quotation."
+    ],
+    "official_links": [
+      {
+        "label": "JanSamarth Official Loan Portal",
+        "url": "https://www.jansamarth.in/"
+      },
+      {
+        "label": "PMMY Mudra Official Website",
+        "url": "https://www.mudra.org.in/"
+      }
     ]
   },
   {
@@ -1653,7 +2375,7 @@
     "title_en": "PM Awas Yojana Urban 2.0: Eligibility & Papers",
     "title_hi": "PM आवास योजना शहरी 2.0: पात्रता व कागज़",
     "summary_en": "Income slabs, vertical options (BLC, AHP, ISS), mandatory documents, and official apply portal for PMAY-Urban 2.0.",
-    "read_time": "2 min",
+    "read_time": "5 min",
     "published": "2026-12-31",
     "quick_facts": [
       "EWS / LIG / MIG",
@@ -1719,6 +2441,45 @@
         "q": "Where do I apply officially?",
         "a": "Only through pmaymis.gov.in or your urban local body."
       }
+    ],
+    "seo_title": "PMAY-Urban 2.0 Eligibility & Documents",
+    "short_label": "PMAY-Urban 2.0",
+    "key_takeaway": "PMAY-Urban 2.0 supports eligible EWS (≤₹3L), LIG (≤₹6L), and MIG (≤₹9L) urban families who do not own a pucca house anywhere in India through four verticals including BLC, AHP, ARH, and the Interest Subsidy Scheme (ISS).",
+    "sections": [
+      {
+        "heading": "Understanding the Four PMAY-U 2.0 Verticals",
+        "body": "Picking the correct vertical during registration avoids rejection during municipal verification.",
+        "bullets": [
+          "BLC (Beneficiary-Led Construction): for EWS families building or enhancing a house on their own land.",
+          "AHP (Affordable Housing in Partnership): allotted flats built jointly by state/private agencies.",
+          "ARH (Affordable Rental Housing): rental support for working women, migrants, and urban workers.",
+          "ISS (Interest Subsidy Scheme): home-loan interest subsidy (up to ₹1.80 lakh over 5 tranches on eligible loan limits) for EWS/LIG/MIG homebuyers."
+        ]
+      },
+      {
+        "heading": "Documents That Speed Up Verification",
+        "body": "Have clean digital PDFs ready before opening the Unified Web Portal (pmaymis.gov.in) so your application does not stall in draft status.",
+        "bullets": [
+          "Aadhaar details for the applicant and all adult family members (must be linked to active mobile OTP).",
+          "Valid annual family income certificate issued by the competent state authority.",
+          "Land title / allotment deed (for BLC) or active bank home-loan sanction letter (for ISS)."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Applying if any household member already owns a pucca house anywhere in India.",
+      "Submitting an outdated income certificate or missing Aadhaar OTP linkage for family members.",
+      "Paying agents for priority allotment — registration is free on pmaymis.gov.in."
+    ],
+    "official_links": [
+      {
+        "label": "PMAY-Urban Official Portal",
+        "url": "https://pmay-urban.gov.in/"
+      },
+      {
+        "label": "PMAY-U Unified Web Portal",
+        "url": "https://pmaymis.gov.in/"
+      }
     ]
   },
   {
@@ -1728,7 +2489,7 @@
     "title_en": "PM Surya Ghar Muft Bijli Yojana: Subsidy Slab",
     "title_hi": "PM सूर्य घर मुफ्त बिजली योजना: सब्सिडी स्लैब",
     "summary_en": "Rooftop solar subsidy chart (up to ₹78,000), electricity bill requirements, and official pmsuryaghar.gov.in application steps.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Up to ₹78,000 Subsidy",
@@ -1794,6 +2555,40 @@
         "q": "Where do I track my subsidy status?",
         "a": "Log in directly at pmsuryaghar.gov.in."
       }
+    ],
+    "seo_title": "PM Surya Ghar Solar Subsidy Guide",
+    "short_label": "PM Surya Ghar Solar",
+    "key_takeaway": "PM Surya Ghar: Muft Bijli Yojana provides direct central rooftop solar subsidies of ₹30,000 (1 kW), ₹60,000 (2 kW), and ₹78,000 (3 kW and above) for residential homes, credited directly to the homeowner’s bank account after DISCOM net-meter inspection.",
+    "sections": [
+      {
+        "heading": "Sizing Your Rooftop Solar System Practically",
+        "body": "Subsidy caps out at 3 kW per residential household, so matching capacity to your actual monthly units bill gives the fastest payback.",
+        "bullets": [
+          "1 kW (~100 sq ft shadow-free roof): typically suits small homes using up to ~120 units/month.",
+          "2 kW (~200 sq ft): fits average households running lights, fans, fridge, TV, and cooler.",
+          "3 kW (~300 sq ft): suits families running 1–1.5 ton ACs or electric cooking appliances."
+        ]
+      },
+      {
+        "heading": "End-to-End Subsidy Release Flow",
+        "body": "Only buy DCR-compliant Made-in-India solar panels installed by vendors registered inside the official portal — otherwise the subsidy claim will be rejected.",
+        "bullets": [
+          "Register with your latest DISCOM consumer number on pmsuryaghar.gov.in.",
+          "Wait for technical feasibility approval before signing a vendor installation quote.",
+          "Once installed and net-metered, upload a cancelled cheque/bank proof for DBT credit."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Installing panels from an unregistered vendor or using non-DCR modules without feasibility approval.",
+      "Mismatch between the electricity bill holder’s name and the bank account submitted for subsidy.",
+      "Installing on a heavily shaded terrace surrounded by parapet walls or neighboring towers."
+    ],
+    "official_links": [
+      {
+        "label": "PM Surya Ghar Official Portal",
+        "url": "https://pmsuryaghar.gov.in/"
+      }
     ]
   },
   {
@@ -1803,7 +2598,7 @@
     "title_en": "NSP Scholarship Guide: Eligibility, OTR & Docs",
     "title_hi": "NSP छात्रवृत्ति गाइड: पात्रता, OTR व कागज़",
     "summary_en": "How One-Time Registration (OTR), Aadhaar eKYC, income certificates, and document uploads work on scholarships.gov.in.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "OTR Mandatory",
@@ -1874,6 +2669,39 @@
         "q": "What is the official NSP website?",
         "a": "Only scholarships.gov.in (free — never share OTP with agents)."
       }
+    ],
+    "seo_title": "NSP Scholarship: OTR, Eligibility & Docs",
+    "short_label": "NSP Scholarship",
+    "key_takeaway": "The National Scholarship Portal (scholarships.gov.in) now requires a permanent 14-digit One-Time Registration (OTR) ID generated via Aadhaar face-authentication e-KYC. Scholarships are paid directly via Aadhaar-seeded NPCI DBT bank accounts.",
+    "sections": [
+      {
+        "heading": "Three-Stage Verification Before Payout",
+        "body": "NSP prevents duplicate payments by passing every fresh and renewal form through sequential institutional and nodal officer checks.",
+        "bullets": [
+          "Stage 1 — Institute Nodal Officer (INO): verifies attendance, admission receipt, and fee structure.",
+          "Stage 2 — District / State Nodal Officer (DNO/SNO): checks income, domicile, and caste certificates.",
+          "Stage 3 — PFMS / DBT Dispatch: confirms your bank account is active and NPCI Aadhaar-seeded before releasing funds."
+        ]
+      },
+      {
+        "heading": "Track Your Application & Avoid Defect Loops",
+        "body": "Log in once every two weeks after submission so you catch “Defective” remarks before correction deadlines close.",
+        "bullets": [
+          "Keep PDF uploads crystal clear (under 200 KB) — blurry income certificates are the #1 reason for defective returns.",
+          "Remember that minor students can register with a parent/guardian’s Aadhaar where permitted by OTR rules."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Applying for two overlapping central/state scholarships in the same academic year (strictly barred).",
+      "Ignoring NPCI Aadhaar-bank seeding — funds fail silently even after SNO approval.",
+      "Waiting until the closing night to complete face-authentication OTR e-KYC."
+    ],
+    "official_links": [
+      {
+        "label": "National Scholarship Portal",
+        "url": "https://scholarships.gov.in/"
+      }
     ]
   },
   {
@@ -1883,7 +2711,7 @@
     "title_en": "NEET UG, JEE Main & CUET Photo & Sign Rules (NTA)",
     "title_hi": "NEET UG, JEE Main व CUET फोटो व साइन नियम (NTA)",
     "summary_en": "Exact NTA passport photo, postcard 4×6 photo, signature, and finger-impression size limits for NEET UG, JEE Main & CUET.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Passport: 10–200 KB",
@@ -1959,6 +2787,39 @@
         "q": "Are signatures in capital letters accepted?",
         "a": "No — NTA rejects signatures written in all capital letters."
       }
+    ],
+    "seo_title": "NEET UG, JEE Main & CUET Photo Rules",
+    "short_label": "NTA Photo Rules",
+    "key_takeaway": "NTA entrance exams (NEET UG, JEE Main, CUET UG/PG) demand strict white-background JPG photos (10–200 KB), clean signatures (4–30 KB / 4–50 KB), and clear supporting PDFs. NEET UG also requires a postcard-size (4×6 inch) copy for exam-day pasting.",
+    "sections": [
+      {
+        "heading": "Avoiding NTA Correction-Window Stress",
+        "body": "NTA opens only a short correction window after registration closes, and blurred images or wrong document formats can trigger provisional hold notices.",
+        "bullets": [
+          "Passport Photo: 80% face coverage including ears against a pure white background (recent, no masks or goggles).",
+          "NEET Postcard Photo: print the exact same photograph in 4×6 inch format and keep 4–6 extra copies for counselling.",
+          "Thumb Impressions (NEET): crisp left & right hand thumb impressions on plain white paper without smudged ink."
+        ]
+      },
+      {
+        "heading": "Checklist Before Final Submit",
+        "body": "Click the portal’s preview link on every uploaded file — if small digits or cursive ink look soft, re-export at higher sharpness.",
+        "bullets": [
+          "Check exact category certificate issuing date (especially OBC-NCL / EWS) per the active NTA bulletin.",
+          "Keep your registered email and mobile active through counselling and seat allotment."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Using a selfie with a dark/colorful background instead of a straight white-background portrait.",
+      "Uploading a signature written in capital letters or cropped without clean white borders.",
+      "Forgetting to keep extra physical copies of the exact uploaded NEET photo for exam day."
+    ],
+    "official_links": [
+      {
+        "label": "NTA Official Exams Portal",
+        "url": "https://exams.nta.ac.in/"
+      }
     ]
   },
   {
@@ -1968,7 +2829,7 @@
     "title_en": "How to Spot Fake Govt Job Websites (.gov.in Checklist)",
     "title_hi": "फर्जी सरकारी जॉब वेबसाइट कैसे पहचानें (.gov.in जांच)",
     "summary_en": "5-second checklist to verify real Indian government portals, avoid OTP/UPI scams, and safely submit job or loan applications.",
-    "read_time": "2 min",
+    "read_time": "4 min",
     "published": "2026-12-31",
     "quick_facts": [
       "Check .gov.in / .nic.in",
@@ -2038,6 +2899,44 @@
       {
         "q": "Does FormWaala ever charge application fees?",
         "a": "No. FormWaala is 100% free and always links directly to the real official portal."
+      }
+    ],
+    "seo_title": "How to Spot Fake Govt Job Websites",
+    "short_label": "Spot Fake Job Sites",
+    "key_takeaway": "Real Indian government recruitment notices and fee payments live on .gov.in, .nic.in, or verified .ac.in / PSU corporate domains. Never pay application fees to a personal UPI ID, never share OTPs, and cross-check every viral PDF against the recruiting board’s official site.",
+    "sections": [
+      {
+        "heading": "5-Second Domain & Payment Safety Test",
+        "body": "Scam portals buy lookalike spellings (.org, .online, .in, .co, hyphens) and copy official logos to harvest Aadhaar copies or UPI transfers. Run this quick check before entering a single detail.",
+        "bullets": [
+          "Read the ending before the first slash (/): \"ssc.gov.in\" is real — \"ssc-gov-in.online\" is fake.",
+          "Official recruitment payments go strictly through SBI Collect, Bharatkosh, or authorized PSU gateways — never a personal phone number UPI QR.",
+          "No genuine govt department sends “direct selection letter without exam” via WhatsApp, SMS, or Telegram."
+        ]
+      },
+      {
+        "heading": "How to Verify Viral Job PDFs Safely",
+        "body": "When a friend forwards a dramatic vacancy screenshot, spend 30 seconds verifying it directly on the authority’s Notice Board or Employment News.",
+        "bullets": [
+          "Open the board’s real domain typed manually in Chrome (never tap shortened bit.ly links).",
+          "Match the Advertisement Number, publishing date, and closing date on the official homepage PDF.",
+          "Report suspected cyber fraud immediately at cybercrime.gov.in or dial the national helpline 1930."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Trusting a website solely because it displays the Ashoka emblem, HTTPS padlock, or Hindi text.",
+      "Paying “refundable interview deposit” or “uniform charges” to an individual UPI account.",
+      "Uploading Aadhaar/PAN scans to unverified Google Forms circulated on social media."
+    ],
+    "official_links": [
+      {
+        "label": "National Cyber Crime Reporting Portal",
+        "url": "https://cybercrime.gov.in/"
+      },
+      {
+        "label": "FormWaala Trust & Official Portals",
+        "url": "https://formwaala.com/trust/"
       }
     ]
   }

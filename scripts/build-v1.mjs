@@ -1826,20 +1826,50 @@ if (BLOG.length > 0) {
   );
   trackUrl('/blog/', '0.9', 'weekly', today, 'blog');
 
-  for (const post of BLOG) {
-    const related = BLOG.filter(p => p.slug !== post.slug && p.category === post.category).slice(0, 3);
-    const more = related.length < 3 ? [...related, ...BLOG.filter(p => p.slug !== post.slug && !related.includes(p)).slice(0, 3 - related.length)] : related;
+  for (let bi = 0; bi < BLOG.length; bi++) {
+    const post = BLOG[bi];
+    const sameCat = BLOG.filter(p => p.slug !== post.slug && p.category === post.category);
+    const otherCat = BLOG.filter(p => p.slug !== post.slug && p.category !== post.category);
+    const relPool = [...sameCat, ...otherCat];
+    const rotStart = (bi * 2) % Math.max(1, relPool.length);
+    const more = [...relPool.slice(rotStart), ...relPool.slice(0, rotStart)].slice(0, 3);
+    const wordText = [
+      post.title_en,
+      post.summary_en,
+      post.key_takeaway || '',
+      ...(post.sections || []).flatMap(s => [s.heading, s.body, ...(s.bullets || [])]),
+      ...(post.steps || []),
+      ...(post.tips || []),
+      ...(post.mistakes || []),
+      ...(post.faqs || []).flatMap(f => [f.q, f.a]),
+    ].join(' ');
+    const wordCount = (wordText.match(/\S+/g) || []).length;
+    const shareText = encodeURIComponent(`${post.title_en} — ${SITE_URL}/blog/${post.slug}/`);
     const postBody = `
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <a href="/blog/">Guides</a> <span>/</span> <strong>${esc(post.category)}</strong></nav>
       <header style="margin-bottom:1.25rem;">
         <div class="fw-meta-row" style="margin-bottom:0.5rem;">
           <span class="fw-badge fw-badge-blue" data-en="${esc(post.category)}" data-hi="${esc(post.category_hi || post.category)}">${esc(post.category)}</span>
-          <span class="fw-badge fw-badge-slate">${esc(post.read_time)}</span>
+          <span class="fw-badge fw-badge-slate">${esc(post.read_time)} read</span>
           <span class="fw-badge fw-badge-green">Updated ${esc(fmtDate(post.published))}</span>
         </div>
         <h1 class="fw-h1" data-en="${esc(post.title_en)}" data-hi="${esc(post.title_hi || post.title_en)}">${esc(post.title_en)}</h1>
         <p class="fw-sub">${esc(post.summary_en)}</p>
       </header>
+
+      ${post.key_takeaway ? `<aside class="fw-card" aria-label="Key takeaway" style="margin-bottom:1.25rem;background-color:#eff6ff;border-color:#bfdbfe;">
+        <p style="font-size:0.75rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#1d4ed8;margin-bottom:0.35rem;">Quick Answer</p>
+        <p style="font-size:0.9375rem;line-height:1.6;color:#0f172a;margin:0;">${esc(post.key_takeaway)}</p>
+      </aside>` : ''}
+
+      <nav class="fw-pill-strip" aria-label="On this page" style="margin-bottom:1rem;">
+        ${post.table ? `<a href="#summary-table" class="fw-chip">Table</a>` : ''}
+        ${(post.sections || []).length ? `<a href="#details" class="fw-chip">Guide</a>` : ''}
+        <a href="#steps-tips" class="fw-chip">Steps &amp; Tips</a>
+        ${(post.mistakes || []).length ? `<a href="#mistakes" class="fw-chip">Mistakes</a>` : ''}
+        ${(post.official_links || []).length ? `<a href="#official-links" class="fw-chip">Official Links</a>` : ''}
+        <a href="#faqs" class="fw-chip">FAQs</a>
+      </nav>
 
       <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.25rem;">
         ${(post.quick_facts || []).map(f => `<span class="fw-trust-pill">${esc(f)}</span>`).join('')}
@@ -1847,9 +1877,10 @@ if (BLOG.length > 0) {
 
       <div style="display:flex;flex-wrap:wrap;gap:0.625rem;margin-bottom:1.5rem;">
         ${(post.cta_links || []).map(l => `<a href="${esc(l.href)}" class="${l.primary ? 'fw-btn-primary' : 'fw-btn-secondary'}">${esc(l.label)}</a>`).join('')}
+        <a href="https://wa.me/?text=${shareText}" target="_blank" rel="noopener noreferrer" class="fw-btn-secondary">Share on WhatsApp</a>
       </div>
 
-      ${post.table ? `<section class="fw-card" style="margin-bottom:1.25rem;">
+      ${post.table ? `<section id="summary-table" class="fw-card" style="margin-bottom:1.25rem;">
         <h2 class="fw-h2" style="margin-bottom:0.75rem;">${esc(post.table.caption)}</h2>
         <div class="fw-table-wrap">
           <table class="fw-table">
@@ -1859,54 +1890,82 @@ if (BLOG.length > 0) {
         </div>
       </section>` : ''}
 
-      <section class="fw-grid-2" style="margin-bottom:1.25rem;">
+      ${(post.sections || []).length ? `<div id="details" style="display:flex;flex-direction:column;gap:1.25rem;margin-bottom:1.25rem;">
+        ${post.sections.map(sec => `<section class="fw-card">
+          <h2 class="fw-h2" style="margin-bottom:0.5rem;">${esc(sec.heading)}</h2>
+          <p style="font-size:0.9375rem;line-height:1.65;color:#334155;margin-bottom:0.65rem;">${esc(sec.body)}</p>
+          ${(sec.bullets || []).length ? `<ul style="margin:0;padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.45rem;font-size:0.9rem;line-height:1.6;color:#334155;">
+            ${sec.bullets.map(b => `<li>${esc(b)}</li>`).join('')}
+          </ul>` : ''}
+        </section>`).join('')}
+      </div>` : ''}
+
+      <section id="steps-tips" class="fw-grid-2" style="margin-bottom:1.25rem;">
         <div class="fw-card">
           <h2 class="fw-h2" style="margin-bottom:0.75rem;">3 Steps</h2>
-          <ol style="margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:0.5rem;font-size:0.9rem;line-height:1.55;color:#334155;">
+          <ol style="margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:0.5rem;font-size:0.9rem;line-height:1.6;color:#334155;">
             ${(post.steps || []).map(s => `<li>${esc(s)}</li>`).join('')}
           </ol>
         </div>
         <div class="fw-card">
           <h2 class="fw-h2" style="margin-bottom:0.75rem;">Quick Tips</h2>
-          <ul style="margin:0;padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.5rem;font-size:0.9rem;line-height:1.55;color:#334155;">
+          <ul style="margin:0;padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.5rem;font-size:0.9rem;line-height:1.6;color:#334155;">
             ${(post.tips || []).map(t => `<li>${esc(t)}</li>`).join('')}
           </ul>
         </div>
       </section>
 
-      <section class="fw-card" style="margin-bottom:1.25rem;">
+      ${(post.mistakes || []).length ? `<section id="mistakes" class="fw-card" style="margin-bottom:1.25rem;background-color:#fffbeb;border-color:#fde68a;">
+        <h2 class="fw-h2" style="color:#92400e;margin-bottom:0.65rem;">Avoid These Mistakes</h2>
+        <ul style="margin:0;padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.45rem;font-size:0.9rem;line-height:1.6;color:#78350f;">
+          ${post.mistakes.map(m => `<li>${esc(m)}</li>`).join('')}
+        </ul>
+      </section>` : ''}
+
+      ${(post.official_links || []).length ? `<section id="official-links" class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.5rem;">Official References</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:0.625rem;margin-bottom:0.75rem;">
+          ${post.official_links.map(ol => `<a href="${esc(ol.url)}"${/^https?:\/\/(?!formwaala\.com)/.test(ol.url) ? ' target="_blank" rel="noopener noreferrer"' : ''} class="fw-btn-secondary">${esc(ol.label)}${/^https?:\/\/(?!formwaala\.com)/.test(ol.url) ? ' ↗' : ' →'}</a>`).join('')}
+        </div>
+        <p style="font-size:0.8125rem;color:#475569;margin:0;">Reviewed by FormWaala Editorial · Updated ${esc(fmtDate(post.published))}. Independent guide — always confirm final dates, fees, and PDFs directly on official government portals.</p>
+      </section>` : ''}
+
+      <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
         <h2 class="fw-h2" style="margin-bottom:0.75rem;">FAQs</h2>
         <div style="display:grid;gap:0.5rem;">
           ${(post.faqs || []).map(f => `<details style="border:1px solid #e2e8f0;border-radius:10px;padding:0.75rem 1rem;"><summary style="font-weight:700;font-size:0.9rem;cursor:pointer;">${esc(f.q)}</summary><p style="font-size:0.875rem;color:#475569;margin-top:0.5rem;line-height:1.6;">${esc(f.a)}</p></details>`).join('')}
         </div>
       </section>
 
-      <section>
+      <nav aria-label="More guides">
         <h2 class="fw-h2" style="margin-bottom:0.75rem;">More Guides</h2>
         <div class="fw-grid-3">
           ${more.map(r => `<a href="/blog/${r.slug}/" class="fw-card fw-card-hub">
             <span class="fw-badge fw-badge-blue" style="width:fit-content;">${esc(r.category)}</span>
-            <h3 class="fw-card-title">${esc(r.title_en)}</h3>
+            <h3 class="fw-card-title">${esc(r.short_label || r.title_en)}</h3>
             <span class="fw-link" style="font-size:0.8125rem;">Read →</span>
           </a>`).join('')}
         </div>
-      </section>
+      </nav>
     `;
     writeFile(
       `blog/${post.slug}/index.html`,
       pageShell({
         route: `/blog/${post.slug}/`,
         nav: 'blog',
-        title: `${post.title_en} | FormWaala`,
+        title: `${post.seo_title || post.title_en} | FormWaala`,
         description: post.summary_en,
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
-            breadcrumbLd([['Home', '/'], ['Guides', '/blog/'], [post.title_en, `/blog/${post.slug}/`]]),
+            breadcrumbLd([['Home', '/'], ['Guides', '/blog/'], [post.short_label || post.title_en, `/blog/${post.slug}/`]]),
             {
               '@type': 'Article',
               headline: post.title_en,
               description: post.summary_en,
+              articleSection: post.category,
+              inLanguage: 'en-IN',
+              wordCount,
               datePublished: isoOrToday(post.published),
               dateModified: isoOrToday(post.published),
               author: { '@type': 'Organization', name: 'FormWaala', url: SITE_URL },
