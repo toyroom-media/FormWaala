@@ -98,8 +98,8 @@ html[lang="hi"] body.fw-v1,
   border: 1px solid var(--md-sys-color-outline-variant) !important;
   border-radius: var(--md-sys-shape-corner-full);
   font-size: var(--md-sys-typescale-label-large-size);
-  min-height: 42px;
-  min-width: 42px;
+  min-height: 44px;
+  min-width: 44px;
   transition: background-color var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard),
               border-color var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard);
 }
@@ -257,7 +257,7 @@ a.fw-pillar-card:hover .fw-pillar-arrow { color: var(--md-sys-color-primary); }
   font-size: var(--md-sys-typescale-label-large-size);
   line-height: var(--md-sys-typescale-label-large-line);
   font-weight: 600;
-  min-height: 40px;
+  min-height: 44px;
 }
 .fw-chip:hover {
   background-color: var(--md-sys-color-state-hover) !important;
