@@ -32,7 +32,7 @@ export const PIPELINE_LIMITS = {
  * Exclude blog roundup posts, listicles, and non-government promotional articles from RSS feeds.
  */
 export const SKIP_TITLE_PATTERN =
-  /\b(earn\s*money|work\s*from\s*home|without\s*investment|closing\s*govt\s*jobs|latest\s*government\s*jobs\s*on|latest\s*fresher\s*govt\s*jobs|government\s*jobs\s*without\s*exam|scientist\s*govt\s*jobs\s*20\d{2}|all\s*india\s*vacancies\s*open\s*now)\b/i;
+  /\b(earn\s*money|work\s*from\s*home|without\s*investment|closing\s*govt\s*jobs|free\s*job\s*alert|latest\s+(?:government|govt|fresher|railway|psu|bank|apprentice|yp|central)\b.*?\b(?:jobs|vacancies)|vacancies\s*open\s*now)\b/i;
 
 /**
  * Job ingestion sources (RSS feeds from existing worker/src/types.ts + curated HTML index).

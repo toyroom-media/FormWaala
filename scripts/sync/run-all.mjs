@@ -1,7 +1,8 @@
 import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
 import path from 'node:path';
 import { DATA_FILES, ROOT_DIR } from './config.mjs';
-import { writeJsonAtomic } from './utils.mjs';
+import { readJsonSafe, writeJsonAtomic } from './utils.mjs';
 import { syncJobs } from './sync-jobs.mjs';
 import { syncExams } from './sync-exams.mjs';
 import { syncSchemes } from './sync-schemes.mjs';
@@ -59,9 +60,15 @@ async function main() {
     build: { ran: false, ok: null },
   };
 
-  if (!dryRun && !skipBuild && failedCount < 3) {
+  const hasRealChanges =
+    (jobs.added ?? 0) > 0 ||
+    (jobs.updated ?? 0) > 0 ||
+    (exams.updated ?? 0) > 0 ||
+    (schemes.updated ?? 0) > 0;
+
+  if (!dryRun && !skipBuild && hasRealChanges && failedCount < 3) {
     try {
-      console.log('[sync] Rebuilding static site & sitemap via scripts/build-v1.mjs...');
+      console.log('[sync] New notifications detected — rebuilding static site & sitemap via scripts/build-v1.mjs...');
       execFileSync(process.execPath, [path.join(ROOT_DIR, 'scripts', 'build-v1.mjs')], {
         cwd: ROOT_DIR,
         stdio: 'inherit',
@@ -71,9 +78,22 @@ async function main() {
       meta.build = { ran: true, ok: false, error: err.message };
       meta.overall_status = 'degraded';
     }
+  } else if (!hasRealChanges) {
+    console.log('[sync] No new notifications detected — skipping rebuild & commit.');
   }
 
-  if (!dryRun) {
+  const prevMeta = readJsonSafe(DATA_FILES.syncMeta, {});
+  const fsExistsMeta =
+    fs.existsSync(DATA_FILES.syncMeta) &&
+    (Object.keys(prevMeta?.pipelines?.exams?.signatures || {}).length > 0 ||
+      Object.keys(prevMeta?.pipelines?.schemes?.signatures || {}).length > 0);
+
+  // Check if we need to save an initial notification baseline without triggering a site rebuild
+  const hasNewBaseline =
+    Object.keys(exams.signatures || {}).length > 0 ||
+    Object.keys(schemes.signatures || {}).length > 0;
+
+  if (!dryRun && (hasRealChanges || (!fsExistsMeta && hasNewBaseline))) {
     writeJsonAtomic(DATA_FILES.syncMeta, meta);
   }
 
