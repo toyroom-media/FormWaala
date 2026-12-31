@@ -82,7 +82,7 @@ const trackUrl = (routePath, priority = '0.8', freq = 'weekly') => {
   SITEMAP_URLS.push({ loc: `${SITE_URL}${routePath}`, priority, freq });
 };
 
-// Build universal search index across ALL 4 pillars + Presets
+// Build universal search index across ALL 4 pillars
 const SEARCH_INDEX = [
   ...JOBS.map(j => ({
     t: j.title_en, th: j.title_hi, b: 'Job', bh: 'नौकरी', u: `/jobs/${j.slug}/`,
@@ -91,10 +91,6 @@ const SEARCH_INDEX = [
   ...EXAMS.map(e => ({
     t: e.title_en, th: e.title_hi, b: 'Exam', bh: 'परीक्षा', u: `/exams/${e.slug}/`,
     s: `${e.title_en} ${e.title_hi} ${e.short_code} ${e.category} ${e.conducting_body}`.toLowerCase(),
-  })),
-  ...PRESETS.map(p => ({
-    t: p.title_en, th: p.title_hi, b: 'Preset', bh: 'प्रीसेट', u: `/tools/presets/${p.slug}/`,
-    s: `${p.title_en} ${p.title_hi} ${p.short_en} ${p.min_kb}kb ${p.max_kb}kb ${p.kind}`.toLowerCase(),
   })),
   ...FW_TOOLS.map(t => ({
     t: t.en.title, th: t.hi.title, b: 'Tool', bh: 'टूल', u: `/tools/${t.id}/`,
@@ -242,13 +238,13 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   const topSchemes = SCHEMES.slice(0, 6);
   const quickChips = [
     { href: '/tools/photo-resizer-200kb/', en: 'Photo Resizer', hi: 'फोटो रिसाइज़र' },
-    { href: '/tools/presets/ssc-cgl-signature/', en: '20KB Signature', hi: '20KB हस्ताक्षर' },
+    { href: '/tools/signature-resizer/', en: 'Signature Resizer', hi: 'सिग्नेचर रिसाइज़र' },
     { href: '/tools/pdf-compressor/', en: 'Compress PDF', hi: 'PDF कंप्रेस' },
-    { href: '/tools/presets/passport-4x6-sheet/', en: 'Passport 4×6 Sheet', hi: 'पासपोर्ट 4×6 शीट' },
-    { href: '/tools/presets/ssc-gd-photo/', en: 'SSC Preset', hi: 'SSC प्रीसेट' },
-    { href: '/tools/presets/upsc-cse-photo/', en: 'UPSC Preset', hi: 'UPSC प्रीसेट' },
-    { href: '/tools/presets/ibps-po-photo/', en: 'IBPS Photo', hi: 'IBPS फोटो' },
-    { href: '/tools/presets/neet-ug-photo/', en: 'NEET UG Photo', hi: 'NEET UG फोटो' },
+    { href: '/tools/passport-photo-maker/', en: 'Passport 4×6 Sheet', hi: 'पासपोर्ट 4×6 शीट' },
+    { href: '/tools/pdf-merge/', en: 'Merge PDF', hi: 'PDF जोड़ें' },
+    { href: '/tools/pdf-scanner/', en: 'PDF Scanner', hi: 'PDF स्कैनर' },
+    { href: '/tools/hindi-ocr/', en: 'Hindi OCR', hi: 'हिंदी OCR' },
+    { href: '/tools/file-converter/', en: 'File Converter', hi: 'फाइल कन्वर्टर' },
   ];
 
   const body = `
@@ -262,7 +258,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         <p class="fw-sub" data-en="Search across active jobs, official exam upload rules, 30 private on-device tools, welfare schemes, and government loans." data-hi="सक्रिय नौकरियाँ, परीक्षा नियम, 30 ऑन-डिवाइस टूल्स, सरकारी योजनाएं और लोन तुरंत खोजें।">Search across active jobs, official exam upload rules, 30 private on-device tools, welfare schemes, and government loans.</p>
         <div class="fw-search-wrap" style="margin-top:0.25rem;">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;left:14px;top:50%;transform:translateY(-50%);pointer-events:none;" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <label for="fw-global-search" class="sr-only">Search jobs, exams, tools, presets, schemes and loans</label>
+          <label for="fw-global-search" class="sr-only">Search jobs, exams, tools, schemes and loans</label>
           <input id="fw-global-search" type="search" role="combobox" aria-controls="fw-search-results" aria-expanded="false" aria-autocomplete="list" class="fw-search-input" placeholder="Search SSC, 20KB photo, Mudra..." data-ph-en="Search SSC, 20KB photo, Mudra..." data-ph-hi="खोजें: SSC, 20KB फोटो, मुद्रा..." autocomplete="off" />
           <div id="fw-search-results" class="fw-search-results hidden" role="listbox" aria-label="Search suggestions"></div>
         </div>
@@ -283,7 +279,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           <p style="font-size:0.875rem;color:#475569;" data-en="Official eligibility & photo/signature KB upload specs." data-hi="पात्रता और आधिकारिक फोटो/हस्ताक्षर KB नियम।">Official eligibility &amp; photo/signature KB upload specs.</p>
         </a>
         <a href="/tools/" class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
-          <span class="fw-badge fw-badge-slate" style="width:fit-content;">${FW_TOOLS.length + PRESETS.length} <span data-en="Tools & Presets" data-hi="टूल्स व प्रीसेट">Tools &amp; Presets</span></span>
+          <span class="fw-badge fw-badge-slate" style="width:fit-content;">${FW_TOOLS.length} <span data-en="Free Tools" data-hi="फ्री टूल्स">Free Tools</span></span>
           <h2 class="fw-h2" data-en="Free Tools" data-hi="फ्री टूल्स">Free Tools</h2>
           <p style="font-size:0.875rem;color:#475569;" data-en="Photo, signature, PDF, OCR, QR & shop utilities." data-hi="फोटो, साइन, PDF, OCR, QR व दुकान टूल्स।">Photo, signature, PDF, OCR, QR &amp; shop utilities.</p>
         </a>
@@ -492,7 +488,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           <h2 class="fw-h2" data-en="Prepare ${esc(preset.title_en)}" data-hi="${esc(preset.title_hi)} तैयार करें">Prepare ${esc(preset.title_en)}</h2>
           <p style="font-size:0.875rem;color:#334155;" data-en="${esc(preset.summary_en)}" data-hi="${esc(preset.summary_hi)}">${esc(preset.summary_en)}</p>
         </div>
-        <a href="/tools/presets/${preset.slug}/" class="fw-btn-primary" data-en="Open Pre-Set Tool →" data-hi="प्री-सेट टूल खोलें →">Open Pre-Set Tool →</a>
+        <a href="/tools/presets/${preset.slug}/" class="fw-btn-primary" data-en="Prepare Photo / Sign →" data-hi="फोटो / साइन तैयार करें →">Prepare Photo / Sign →</a>
       </div>
     `;
 
@@ -577,7 +573,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         <h1 class="fw-h1" data-en="${esc(e.title_en)}" data-hi="${esc(e.title_hi)}">${esc(e.title_en)}</h1>
         <p class="fw-sub" data-en="${esc(e.summary_en)}" data-hi="${esc(e.summary_hi)}">${esc(e.summary_en)}</p>
         <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
-          <a href="/tools/presets/${preset.slug}/" class="fw-btn-primary" data-en="Open Pre-Set Tool →" data-hi="प्री-सेट टूल खोलें →">Open Pre-Set Tool →</a>
+          <a href="/tools/presets/${preset.slug}/" class="fw-btn-primary" data-en="Prepare Photo / Sign →" data-hi="फोटो / साइन तैयार करें →">Prepare Photo / Sign →</a>
           <a href="${esc(e.official_url)}" target="_blank" rel="noopener noreferrer" class="fw-btn-secondary" data-en="Official Portal ↗" data-hi="आधिकारिक पोर्टल ↗">Official Portal ↗</a>
         </div>
       </div>
