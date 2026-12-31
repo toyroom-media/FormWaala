@@ -638,24 +638,10 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <strong data-en="Tools" data-hi="टूल्स">Tools</strong></nav>
       <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;">
         <div>
-          <h1 class="fw-h1" data-en="Free On-Device Tools & Exam Presets" data-hi="फ्री ऑन-डिवाइस टूल्स व परीक्षा प्रीसेट">Free On-Device Tools &amp; Exam Presets</h1>
+          <h1 class="fw-h1" data-en="Free On-Device Tools" data-hi="फ्री ऑन-डिवाइस टूल्स">Free On-Device Tools</h1>
           <p class="fw-sub" data-en="All 30 tools run 100% inside your browser. Zero login, zero server upload." data-hi="सभी 30 टूल्स सीधे आपके ब्राउज़र में चलते हैं — बिना लॉगिन, बिना अपलोड।">All 30 tools run 100% inside your browser. Zero login, zero server upload.</p>
         </div>
         <span class="fw-trust-pill" data-en="Files stay on your device" data-hi="फाइलें आपके डिवाइस पर रहती हैं">Files stay on your device</span>
-      </div>
-    </section>
-
-    <!-- Dedicated Exam Presets Row -->
-    <section class="fw-section" style="border-bottom:1px solid #e2e8f0;">
-      <h2 class="fw-h2" style="margin-bottom:0.875rem;" data-en="Exam Presets (One-Tap Exact Limits)" data-hi="एग्जाम प्रीसेट (एक टैप में सटीक साइज)">Exam Presets (One-Tap Exact Limits)</h2>
-      <div class="fw-grid-4">
-        ${PRESETS.map(
-          p => `<a href="/tools/presets/${p.slug}/" class="fw-card" style="display:flex;flex-direction:column;gap:0.4rem;">
-            <span class="fw-badge fw-badge-blue" style="width:fit-content;">${p.min_kb}–${p.max_kb} KB</span>
-            <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;line-height:1.3;" data-en="${esc(p.short_en)}" data-hi="${esc(p.short_hi)}">${esc(p.short_en)}</h3>
-            <span style="font-size:0.75rem;color:#475569;">${p.width_px && p.height_px ? `${p.width_px}×${p.height_px} px` : p.format}</span>
-          </a>`
-        ).join('')}
       </div>
     </section>
 
@@ -691,7 +677,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     pageShell({
       route: '/tools/',
       nav: 'tools',
-      title: '30 Free On-Device Tools & Exam Presets | FormWaala',
+      title: '30 Free On-Device Tools | FormWaala',
       description: 'Resize exam photos, signatures, compress/merge PDFs, OCR, resumes, UPI QR & GST invoices directly in your browser.',
       jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'FormWaala Tools', url: `${SITE_URL}/tools/` },
       body,
