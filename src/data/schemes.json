@@ -25,11 +25,29 @@
       "18+ भारतीय नागरिक जिसके पास गैर-कृषि व्यवसाय की योजना हो।",
       "किसी भी बैंक में पिछला डिफ़ॉल्ट रिकॉर्ड न हो।"
     ],
-    "docs_en": ["Aadhaar Card & PAN Card", "Passport-size Photograph", "Business proof / quotation of equipment", "Last 6 months bank statement"],
-    "docs_hi": ["आधार कार्ड व PAN कार्ड", "पासपोर्ट साइज फोटो", "व्यवसाय प्रमाण / कोटेशन", "पिछले 6 माह का बैंक स्टेटमेंट"],
+    "docs_en": [
+      "Aadhaar Card & PAN Card",
+      "Passport-size Photograph",
+      "Business proof / quotation of equipment",
+      "Last 6 months bank statement"
+    ],
+    "docs_hi": [
+      "आधार कार्ड व PAN कार्ड",
+      "पासपोर्ट साइज फोटो",
+      "व्यवसाय प्रमाण / कोटेशन",
+      "पिछले 6 माह का बैंक स्टेटमेंट"
+    ],
     "prep_tools": [
-      { "slug": "photo-resizer-200kb", "en": "Resize Applicant Photo", "hi": "फोटो रिसाइज़ करें" },
-      { "slug": "pdf-merge", "en": "Merge KYC PDF", "hi": "KYC PDF जोड़ें" }
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      },
+      {
+        "slug": "pdf-merge",
+        "en": "Merge KYC PDF",
+        "hi": "KYC PDF जोड़ें"
+      }
     ],
     "official_url": "https://www.jansamarth.in/",
     "last_verified": "2026-12-31"
@@ -58,11 +76,29 @@
       "18 वर्ष से अधिक आयु का कोई भी भारतीय नागरिक।",
       "₹10 लाख से ऊपर (निर्माण) या ₹5 लाख (सेवा) हेतु न्यूनतम 8वीं पास।"
     ],
-    "docs_en": ["Aadhaar & PAN", "Detailed Project Report (PDF)", "Caste / Category Certificate (if applicable)", "Passport Photo"],
-    "docs_hi": ["आधार व PAN", "प्रोजेक्ट रिपोर्ट (PDF)", "जाति प्रमाण पत्र (यदि लागू हो)", "पासपोर्ट फोटो"],
+    "docs_en": [
+      "Aadhaar & PAN",
+      "Detailed Project Report (PDF)",
+      "Caste / Category Certificate (if applicable)",
+      "Passport Photo"
+    ],
+    "docs_hi": [
+      "आधार व PAN",
+      "प्रोजेक्ट रिपोर्ट (PDF)",
+      "जाति प्रमाण पत्र (यदि लागू हो)",
+      "पासपोर्ट फोटो"
+    ],
     "prep_tools": [
-      { "slug": "pdf-compressor", "en": "Compress Project PDF", "hi": "प्रोजेक्ट PDF कंप्रेस करें" },
-      { "slug": "passport-photo-maker", "en": "Passport Photo Sheet", "hi": "पासपोर्ट फोटो शीट" }
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Project PDF",
+        "hi": "प्रोजेक्ट PDF कंप्रेस करें"
+      },
+      {
+        "slug": "passport-photo-maker",
+        "en": "Passport Photo Sheet",
+        "hi": "पासपोर्ट फोटो शीट"
+      }
     ],
     "official_url": "https://www.kviconline.gov.in/pmegpeportal/",
     "last_verified": "2026-12-31"
@@ -91,11 +127,29 @@
       "पात्र शीर्ष उच्च शिक्षण संस्थानों में मेरिट के आधार पर प्रवेश।",
       "किसी अन्य केंद्रीय छात्रवृत्ति या ब्याज सब्सिडी का लाभ न ले रहा हो।"
     ],
-    "docs_en": ["Admission Letter (PDF)", "10th & 12th Marksheets", "Family Income Certificate", "Aadhaar & Student Photo"],
-    "docs_hi": ["एडमिशन लेटर (PDF)", "10वीं व 12वीं मार्कशीट", "आय प्रमाण पत्र", "आधार व छात्र फोटो"],
+    "docs_en": [
+      "Admission Letter (PDF)",
+      "10th & 12th Marksheets",
+      "Family Income Certificate",
+      "Aadhaar & Student Photo"
+    ],
+    "docs_hi": [
+      "एडमिशन लेटर (PDF)",
+      "10वीं व 12वीं मार्कशीट",
+      "आय प्रमाण पत्र",
+      "आधार व छात्र फोटो"
+    ],
     "prep_tools": [
-      { "slug": "pdf-scanner", "en": "Scan Marksheets to PDF", "hi": "मार्कशीट स्कैन करें" },
-      { "slug": "pdf-merge", "en": "Combine Documents PDF", "hi": "दस्तावेज़ PDF जोड़ें" }
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Marksheets to PDF",
+        "hi": "मार्कशीट स्कैन करें"
+      },
+      {
+        "slug": "pdf-merge",
+        "en": "Combine Documents PDF",
+        "hi": "दस्तावेज़ PDF जोड़ें"
+      }
     ],
     "official_url": "https://pmvidyalaxmi.co.in/",
     "last_verified": "2026-12-31"
@@ -124,11 +178,29 @@
       "परिवार के पास भारत में कहीं भी पक्का घर न हो।",
       "EWS (₹3 लाख तक), LIG (₹3–6 लाख) या MIG (₹6–9 लाख) वार्षिक आय।"
     ],
-    "docs_en": ["Aadhaar of Family Members", "Income Certificate", "Bank Account Passbook", "Land / Address Proof"],
-    "docs_hi": ["परिवार के आधार कार्ड", "आय प्रमाण पत्र", "बैंक पासबुक", "भूमि / पता प्रमाण"],
+    "docs_en": [
+      "Aadhaar of Family Members",
+      "Income Certificate",
+      "Bank Account Passbook",
+      "Land / Address Proof"
+    ],
+    "docs_hi": [
+      "परिवार के आधार कार्ड",
+      "आय प्रमाण पत्र",
+      "बैंक पासबुक",
+      "भूमि / पता प्रमाण"
+    ],
     "prep_tools": [
-      { "slug": "pdf-compressor", "en": "Compress Income PDF", "hi": "आय PDF कंप्रेस करें" },
-      { "slug": "photo-resizer-200kb", "en": "Resize Family Photo", "hi": "फोटो रिसाइज़ करें" }
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Income PDF",
+        "hi": "आय PDF कंप्रेस करें"
+      },
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Family Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
     ],
     "official_url": "https://pmay-urban.gov.in/",
     "last_verified": "2026-12-31"
@@ -157,11 +229,27 @@
       "उपयुक्त छत व वैध बिजली कनेक्शन वाला भारतीय गृहस्वामी।",
       "पहले कोई अन्य रूफटॉप सोलर सब्सिडी न ली हो।"
     ],
-    "docs_en": ["Latest Electricity Bill (PDF/JPG)", "Bank Account / Cancelled Cheque", "Roof Photograph"],
-    "docs_hi": ["ताज़ा बिजली बिल (PDF/JPG)", "बैंक पासबुक / कैंसल्ड चेक", "छत की फोटो"],
+    "docs_en": [
+      "Latest Electricity Bill (PDF/JPG)",
+      "Bank Account / Cancelled Cheque",
+      "Roof Photograph"
+    ],
+    "docs_hi": [
+      "ताज़ा बिजली बिल (PDF/JPG)",
+      "बैंक पासबुक / कैंसल्ड चेक",
+      "छत की फोटो"
+    ],
     "prep_tools": [
-      { "slug": "file-converter", "en": "Convert Bill to PDF/JPG", "hi": "बिल को PDF/JPG में बदलें" },
-      { "slug": "photo-resizer-200kb", "en": "Resize Roof Photo", "hi": "फोटो रिसाइज़ करें" }
+      {
+        "slug": "file-converter",
+        "en": "Convert Bill to PDF/JPG",
+        "hi": "बिल को PDF/JPG में बदलें"
+      },
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Roof Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
     ],
     "official_url": "https://pmsuryaghar.gov.in/",
     "last_verified": "2026-12-31"
@@ -190,10 +278,20 @@
       "70 वर्ष या अधिक आयु का भारतीय नागरिक (आधार जन्म तिथि से)।",
       "beneficiary.nha.gov.in पर आसान e-KYC पूरा करें।"
     ],
-    "docs_en": ["Aadhaar Card (with active mobile OTP)", "Recent Photo (optional for card print)"],
-    "docs_hi": ["आधार कार्ड (सक्रिय मोबाइल OTP सहित)", "हाल की फोटो"],
+    "docs_en": [
+      "Aadhaar Card (with active mobile OTP)",
+      "Recent Photo (optional for card print)"
+    ],
+    "docs_hi": [
+      "आधार कार्ड (सक्रिय मोबाइल OTP सहित)",
+      "हाल की फोटो"
+    ],
     "prep_tools": [
-      { "slug": "photo-resizer-200kb", "en": "Resize Senior Photo", "hi": "फोटो रिसाइज़ करें" }
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Senior Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
     ],
     "official_url": "https://beneficiary.nha.gov.in/",
     "last_verified": "2026-12-31"
@@ -222,11 +320,29 @@
       "मान्यता प्राप्त स्कूल/कॉलेज में अध्ययनरत व आय/अंक मानदंड पूरे करने वाले छात्र।",
       "NSP पर वैध One-Time Registration (OTR)।"
     ],
-    "docs_en": ["Bonafide Student Certificate", "Previous Year Marksheet", "Income & Caste Certificate", "Aadhaar & Bank Passbook"],
-    "docs_hi": ["बोनाफाइड प्रमाण पत्र", "पिछले वर्ष की मार्कशीट", "आय व जाति प्रमाण पत्र", "आधार व बैंक पासबुक"],
+    "docs_en": [
+      "Bonafide Student Certificate",
+      "Previous Year Marksheet",
+      "Income & Caste Certificate",
+      "Aadhaar & Bank Passbook"
+    ],
+    "docs_hi": [
+      "बोनाफाइड प्रमाण पत्र",
+      "पिछले वर्ष की मार्कशीट",
+      "आय व जाति प्रमाण पत्र",
+      "आधार व बैंक पासबुक"
+    ],
     "prep_tools": [
-      { "slug": "pdf-compressor", "en": "Compress Certificates PDF", "hi": "प्रमाण पत्र PDF कंप्रेस करें" },
-      { "slug": "pdf-scanner", "en": "Scan Bonafide Form", "hi": "फॉर्म स्कैन करें" }
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Certificates PDF",
+        "hi": "प्रमाण पत्र PDF कंप्रेस करें"
+      },
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Bonafide Form",
+        "hi": "फॉर्म स्कैन करें"
+      }
     ],
     "official_url": "https://scholarships.gov.in/",
     "last_verified": "2026-12-31"
@@ -255,13 +371,1947 @@
       "18 अधिसूचित पारंपरिक व्यवसायों (बढ़ई, दर्जी, कुम्हार, लोहार आदि) में काम करने वाले 18+ कारीगर।",
       "प्रति परिवार केवल एक सदस्य पात्र।"
     ],
-    "docs_en": ["Aadhaar Card", "Bank Account Passbook", "Mobile Number linked to Aadhaar", "Ration Card (optional)"],
-    "docs_hi": ["आधार कार्ड", "बैंक पासबुक", "आधार से लिंक मोबाइल नंबर", "राशन कार्ड (वैकल्पिक)"],
+    "docs_en": [
+      "Aadhaar Card",
+      "Bank Account Passbook",
+      "Mobile Number linked to Aadhaar",
+      "Ration Card (optional)"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बैंक पासबुक",
+      "आधार से लिंक मोबाइल नंबर",
+      "राशन कार्ड (वैकल्पिक)"
+    ],
     "prep_tools": [
-      { "slug": "photo-resizer-200kb", "en": "Resize Applicant Photo", "hi": "फोटो रिसाइज़ करें" },
-      { "slug": "pdf-merge", "en": "Merge Verification Docs", "hi": "दस्तावेज़ PDF जोड़ें" }
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      },
+      {
+        "slug": "pdf-merge",
+        "en": "Merge Verification Docs",
+        "hi": "दस्तावेज़ PDF जोड़ें"
+      }
     ],
     "official_url": "https://pmvishwakarma.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-kisan",
+    "kind": "scheme",
+    "sector": "Farmers",
+    "title_en": "PM-KISAN Samman Nidhi",
+    "title_hi": "पीएम-किसान सम्मान निधि",
+    "summary_en": "Direct income support of ₹6,000 per year in three ₹2,000 installments to eligible landholding farmer families.",
+    "summary_hi": "पात्र किसान परिवारों को हर वर्ष ₹6,000 की सीधी आर्थिक सहायता (3 किस्तों में)।",
+    "benefits_en": [
+      "₹6,000/year transferred directly to Aadhaar-linked bank account (DBT).",
+      "Three equal installments of ₹2,000 every four months."
+    ],
+    "benefits_hi": [
+      "आधार-लिंक्ड बैंक खाते में सीधे ₹6,000 प्रति वर्ष।",
+      "हर 4 माह में ₹2,000 की तीन समान किस्तें।"
+    ],
+    "eligibility_en": [
+      "Landholding farmer families with cultivable land in their name.",
+      "e-KYC and Aadhaar bank seeding required."
+    ],
+    "eligibility_hi": [
+      "खेती योग्य भूमि वाले पात्र किसान परिवार।",
+      "e-KYC व आधार बैंक लिंकिंग अनिवार्य।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Land Ownership Records (Khatauni)",
+      "Bank Account Passbook"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड (खतौनी)",
+      "बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      },
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://pmkisan.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pmfby-crop-insurance",
+    "kind": "scheme",
+    "sector": "Farmers",
+    "title_en": "PM Fasal Bima Yojana (PMFBY)",
+    "title_hi": "प्रधानमंत्री फसल बीमा योजना (PMFBY)",
+    "summary_en": "Low-premium government crop insurance protecting farmers against drought, flood, hailstorm, and pest losses.",
+    "summary_hi": "सूखा, बाढ़, ओलावृष्टि व कीट नुकसान से किसानों को बचाने हेतु कम प्रीमियम फसल बीमा।",
+    "benefits_en": [
+      "Premium capped at 2% (Kharif), 1.5% (Rabi) & 5% (horticulture crops).",
+      "Full sum insured claim paid directly to farmer bank account."
+    ],
+    "benefits_hi": [
+      "खरीफ 2%, रबी 1.5% व बागवानी फसलों पर मात्र 5% प्रीमियम।",
+      "नुकसान पर सीधा बैंक खाते में बीमा क्लेम।"
+    ],
+    "eligibility_en": [
+      "All farmers growing notified crops in notified areas (loanee & non-loanee).",
+      "Enroll before seasonal cut-off date."
+    ],
+    "eligibility_hi": [
+      "अधिसूचित क्षेत्रों में फसल उगाने वाले सभी किसान।",
+      "मौसमी अंतिम तिथि से पहले आवेदन।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Land Record / Sowing Certificate",
+      "Bank Passbook"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड / बुवाई प्रमाण पत्र",
+      "बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      },
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://pmfby.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "kisan-credit-card",
+    "kind": "loan",
+    "sector": "Farmers",
+    "title_en": "Kisan Credit Card (KCC) Loan",
+    "title_hi": "किसान क्रेडिट कार्ड (KCC) लोन",
+    "summary_en": "Short-term subsidized crop & working capital loan up to ₹3 lakh at an effective 4% annual interest rate.",
+    "summary_hi": "खेती व पशुपालन हेतु मात्र 4% प्रभावी ब्याज पर ₹3 लाख तक का कृषि ऋण।",
+    "benefits_en": [
+      "Effective 4% interest rate for timely repayment up to ₹3 lakh.",
+      "Flexible withdrawal for seeds, fertilizer, dairy & fisheries."
+    ],
+    "benefits_hi": [
+      "समय पर भुगतान करने पर प्रभावी ब्याज दर मात्र 4%।",
+      "बीज, खाद, डेयरी व मत्स्य पालन हेतु सुविधाजनक ऋण।"
+    ],
+    "eligibility_en": [
+      "Owner-cultivators, tenant farmers, SHGs & dairy/fishery farmers.",
+      "Indian citizen aged 18–75 years."
+    ],
+    "eligibility_hi": [
+      "किसान, बटाईदार, स्वयं सहायता समूह व पशुपालक।",
+      "आयु 18–75 वर्ष।"
+    ],
+    "docs_en": [
+      "Aadhaar & PAN Card",
+      "Land Document",
+      "Passport Photo"
+    ],
+    "docs_hi": [
+      "आधार व PAN कार्ड",
+      "भूमि दस्तावेज़",
+      "पासपोर्ट फोटो"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      },
+      {
+        "slug": "pdf-merge",
+        "en": "Merge Documents PDF",
+        "hi": "दस्तावेज़ PDF जोड़ें"
+      }
+    ],
+    "official_url": "https://www.jansamarth.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "soil-health-card",
+    "kind": "scheme",
+    "sector": "Farmers",
+    "title_en": "Soil Health Card Scheme",
+    "title_hi": "मृदा स्वास्थ्य कार्ड योजना",
+    "summary_en": "Free soil nutrient testing and crop-wise fertilizer recommendation card issued every cycle to boost yield.",
+    "summary_hi": "खेत की मिट्टी की मुफ्त जांच व सही खाद की मात्रा बताने वाला कार्ड।",
+    "benefits_en": [
+      "Testing of 12 soil parameters (N, P, K, pH, EC, micronutrients).",
+      "Reduces excess fertilizer cost and improves crop productivity."
+    ],
+    "benefits_hi": [
+      "मिट्टी के 12 पोषक तत्वों की जांच।",
+      "अनावश्यक खाद खर्च घटाकर पैदावार बढ़ाता है।"
+    ],
+    "eligibility_en": [
+      "All farmers with agricultural land in India.",
+      "Apply via Krishi Vigyan Kendra or state agriculture office."
+    ],
+    "eligibility_hi": [
+      "भारत में कृषि भूमि रखने वाले सभी किसान।",
+      "कृषि विज्ञान केंद्र या राज्य कृषि कार्यालय से आवेदन।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Land Details / Khasra Number"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि विवरण / खसरा नंबर"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://soilhealth.dac.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "enam-mandi",
+    "kind": "scheme",
+    "sector": "Farmers",
+    "title_en": "e-NAM (National Agriculture Market)",
+    "title_hi": "ई-नाम (राष्ट्रीय कृषि बाजार)",
+    "summary_en": "Pan-India electronic trading portal connecting APMC mandis for transparent bidding and better crop prices.",
+    "summary_hi": "देशभर की मंडियों को जोड़ने वाला ऑनलाइन प्लेटफॉर्म, जहाँ फसल का सही दाम मिलता है।",
+    "benefits_en": [
+      "Real-time price discovery across 1,300+ linked mandis.",
+      "Direct online payment into farmer bank account."
+    ],
+    "benefits_hi": [
+      "1,300+ मंडियों में ऑनलाइन पारदर्शी बोली।",
+      "सीधे किसान के बैंक खाते में भुगतान।"
+    ],
+    "eligibility_en": [
+      "Farmers, FPOs & licensed traders across participating states.",
+      "Single license registration on enam.gov.in."
+    ],
+    "eligibility_hi": [
+      "किसान, FPO और पंजीकृत व्यापारी।",
+      "enam.gov.in पर सरल पंजीकरण।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "Mobile Number"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बैंक खाता विवरण",
+      "मोबाइल नंबर"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://www.enam.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-kmy-pension",
+    "kind": "scheme",
+    "sector": "Farmers",
+    "title_en": "PM Kisan Maandhan Yojana (PM-KMY)",
+    "title_hi": "पीएम किसान मानधन योजना",
+    "summary_en": "Voluntary pension scheme guaranteeing ₹3,000/month after age 60 for small and marginal farmers.",
+    "summary_hi": "छोटे व सीमांत किसानों के लिए 60 वर्ष की आयु के बाद ₹3,000 मासिक पेंशन।",
+    "benefits_en": [
+      "Assured ₹3,000 monthly pension after completing 60 years.",
+      "Equal monthly contribution matched by Central Government."
+    ],
+    "benefits_hi": [
+      "60 वर्ष पूर्ण होने पर ₹3,000 प्रतिमाह निश्चित पेंशन।",
+      "केंद्र सरकार द्वारा बराबर का अंशदान।"
+    ],
+    "eligibility_en": [
+      "Small/marginal farmers (up to 2 hectares) aged 18–40 years.",
+      "Not covered under EPFO/ESIC/NPS."
+    ],
+    "eligibility_hi": [
+      "2 हेक्टेयर तक भूमि वाले 18–40 वर्ष के किसान।",
+      "EPFO/ESIC/NPS के सदस्य न हों।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Savings Bank Account / Jan Dhan",
+      "Mobile Number"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बचत बैंक खाता",
+      "मोबाइल नंबर"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://maandhan.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "agri-infra-fund",
+    "kind": "loan",
+    "sector": "Farmers",
+    "title_en": "Agriculture Infrastructure Fund (AIF)",
+    "title_hi": "कृषि अवसंरचना कोष (AIF)",
+    "summary_en": "3% interest subvention and credit guarantee on loans up to ₹2 crore for cold storage, warehouses & grading units.",
+    "summary_hi": "कोल्ड स्टोरेज, गोदाम व ग्रेडिंग यूनिट लगाने पर ₹2 करोड़ तक लोन और 3% ब्याज छूट।",
+    "benefits_en": [
+      "3% annual interest subvention for up to 7 years.",
+      "CGTMSE credit guarantee cover for loans up to ₹2 crore."
+    ],
+    "benefits_hi": [
+      "7 वर्षों तक 3% वार्षिक ब्याज सब्सिडी।",
+      "₹2 करोड़ तक लोन पर क्रेडिट गारंटी कवर।"
+    ],
+    "eligibility_en": [
+      "Farmers, FPOs, PACS, agri-entrepreneurs & startups.",
+      "Viable post-harvest management project report."
+    ],
+    "eligibility_hi": [
+      "किसान, FPO, PACS, कृषि उद्यमी व स्टार्टअप।",
+      "व्यवहार्य प्रोजेक्ट रिपोर्ट अनिवार्य।"
+    ],
+    "docs_en": [
+      "Aadhaar & PAN",
+      "Detailed Project Report (PDF)",
+      "Land Lease / Ownership Proof"
+    ],
+    "docs_hi": [
+      "आधार व PAN",
+      "प्रोजेक्ट रिपोर्ट (PDF)",
+      "भूमि स्वामित्व / पट्टा प्रमाण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      },
+      {
+        "slug": "pdf-merge",
+        "en": "Merge Documents PDF",
+        "hi": "दस्तावेज़ PDF जोड़ें"
+      }
+    ],
+    "official_url": "https://agriinfra.dac.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-kusum-solar-pump",
+    "kind": "scheme",
+    "sector": "Farmers",
+    "title_en": "PM-KUSUM Solar Pump Scheme",
+    "title_hi": "पीएम-कुसुम सोलर पंप योजना",
+    "summary_en": "Up to 60% government subsidy for installing standalone solar irrigation pumps and solarizing farm feeders.",
+    "summary_hi": "खेतों में सोलर पंप लगाने पर सरकार द्वारा 60% तक सब्सिडी।",
+    "benefits_en": [
+      "30% Central + 30% State subsidy (total up to 60%).",
+      "Bank loan option covers up to 30% of remaining cost."
+    ],
+    "benefits_hi": [
+      "30% केंद्र व 30% राज्य सरकार से सब्सिडी (कुल 60%)।",
+      "शेष 30% तक बैंक लोन की सुविधा।"
+    ],
+    "eligibility_en": [
+      "Individual farmers, FPOs, cooperatives & panchayats.",
+      "Valid land record & water source availability."
+    ],
+    "eligibility_hi": [
+      "किसान, FPO, सहकारी समितियाँ व पंचायतें।",
+      "वैध भूमि रिकॉर्ड व जल स्रोत।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Land Record (Khatauni)",
+      "Bank Passbook",
+      "Passport Photo"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक",
+      "पासपोर्ट फोटो"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      },
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      }
+    ],
+    "official_url": "https://pmkusum.mnre.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "stand-up-india",
+    "kind": "loan",
+    "sector": "Business / MSME",
+    "title_en": "Stand-Up India Loan (SC/ST & Women)",
+    "title_hi": "स्टैंड-अप इंडिया लोन (SC/ST व महिला)",
+    "summary_en": "Greenfield business loans from ₹10 lakh to ₹1 crore for SC/ST and women entrepreneurs.",
+    "summary_hi": "SC/ST और महिला उद्यमियों को नया उद्योग शुरू करने हेतु ₹10 लाख से ₹1 करोड़ तक लोन।",
+    "benefits_en": [
+      "Composite loan covering working capital and term loan.",
+      "Repayment tenure up to 7 years with 18-month moratorium."
+    ],
+    "benefits_hi": [
+      "₹10 लाख से ₹1 करोड़ तक नया बिजनेस लोन।",
+      "7 वर्ष तक भुगतान अवधि व 18 माह मोरेटोरियम।"
+    ],
+    "eligibility_en": [
+      "SC/ST or Woman entrepreneur aged 18+.",
+      "First-time greenfield enterprise in manufacturing, services or trading."
+    ],
+    "eligibility_hi": [
+      "18+ वर्ष की महिला या SC/ST उद्यमी।",
+      "नया (ग्रीनफील्ड) व्यवसाय शुरू करने हेतु।"
+    ],
+    "docs_en": [
+      "Aadhaar & PAN",
+      "Caste Certificate (if SC/ST)",
+      "Business Project Report",
+      "Bank Statement"
+    ],
+    "docs_hi": [
+      "आधार व PAN",
+      "जाति प्रमाण पत्र",
+      "बिजनेस प्रोजेक्ट रिपोर्ट",
+      "बैंक स्टेटमेंट"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      },
+      {
+        "slug": "pdf-merge",
+        "en": "Merge Documents PDF",
+        "hi": "दस्तावेज़ PDF जोड़ें"
+      }
+    ],
+    "official_url": "https://www.standupmitra.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-svanidhi",
+    "kind": "loan",
+    "sector": "Business / MSME",
+    "title_en": "PM SVANidhi Street Vendor Loan",
+    "title_hi": "पीएम स्वनिधि स्ट्रीट वेंडर लोन",
+    "summary_en": "Collateral-free working capital micro-loans of ₹10,000, ₹20,000 & ₹50,000 with 7% interest subsidy.",
+    "summary_hi": "रेहड़ी-पटरी दुकानदारों को बिना गारंटी ₹10,000 से ₹50,000 तक का लोन व ब्याज सब्सिडी।",
+    "benefits_en": [
+      "Step-up loans: ₹10k → ₹20k → ₹50k on timely repayment.",
+      "7% annual interest subsidy + digital payment cashback."
+    ],
+    "benefits_hi": [
+      "समय पर चुकाने पर ₹10k → ₹20k → ₹50k लोन।",
+      "7% ब्याज सब्सिडी व डिजिटल पेमेंट कैशबैक।"
+    ],
+    "eligibility_en": [
+      "Urban street vendors engaged in vending on or before cut-off date.",
+      "Certificate of Vending or Letter of Recommendation."
+    ],
+    "eligibility_hi": [
+      "शहरी रेहड़ी-पटरी विक्रेता।",
+      "वेंडिंग सर्टिफिकेट या अनुशंसा पत्र।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Bank Account Passbook",
+      "Vending Certificate / LoR"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बैंक पासबुक",
+      "वेंडिंग सर्टिफिकेट"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      },
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      }
+    ],
+    "official_url": "https://pmsvanidhi.mohua.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "udyam-registration",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "Udyam Registration (Free MSME Certificate)",
+    "title_hi": "उद्यम रजिस्ट्रेशन (निःशुल्क MSME प्रमाण पत्र)",
+    "summary_en": "100% free official government registration giving small businesses priority lending and tender benefits.",
+    "summary_hi": "छोटे व्यवसायों के लिए 100% मुफ्त सरकारी पंजीकरण — लोन व टेंडर में प्राथमिकता।",
+    "benefits_en": [
+      "Lifetime valid MSME certificate with zero registration fee.",
+      "Access to collateral-free CGTMSE loans & subsidy schemes."
+    ],
+    "benefits_hi": [
+      "बिना किसी शुल्क के आजीवन वैध MSME सर्टिफिकेट।",
+      "CGTMSE लोन व सरकारी सब्सिडी में प्राथमिकता।"
+    ],
+    "eligibility_en": [
+      "Any Micro, Small, or Medium manufacturing or service enterprise.",
+      "Valid Aadhaar & PAN linked mobile number."
+    ],
+    "eligibility_hi": [
+      "कोई भी सूक्ष्म, लघु या मध्यम उद्योग/सेवा व्यवसाय।",
+      "वैध आधार व PAN नंबर।"
+    ],
+    "docs_en": [
+      "Aadhaar Number",
+      "PAN Card",
+      "Business Bank Account"
+    ],
+    "docs_hi": [
+      "आधार नंबर",
+      "PAN कार्ड",
+      "बिजनेस बैंक खाता"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://udyamregistration.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "cgtmse-guarantee",
+    "kind": "loan",
+    "sector": "Business / MSME",
+    "title_en": "CGTMSE Collateral-Free MSME Guarantee",
+    "title_hi": "CGTMSE बिना गारंटी MSME लोन",
+    "summary_en": "Credit guarantee cover up to ₹5 crore helping micro and small businesses get bank loans without property mortgage.",
+    "summary_hi": "बिना प्रॉपर्टी गिरवी रखे सूक्ष्म व लघु व्यवसायों को ₹5 करोड़ तक बैंक लोन गारंटी।",
+    "benefits_en": [
+      "Up to 85% guarantee coverage for micro units & women entrepreneurs.",
+      "Eliminates third-party guarantee or land collateral requirement."
+    ],
+    "benefits_hi": [
+      "सूक्ष्म इकाइयों व महिलाओं के लिए 85% तक गारंटी कवर।",
+      "जमीन या संपत्ति गिरवी रखने की आवश्यकता नहीं।"
+    ],
+    "eligibility_en": [
+      "New or existing Micro & Small Enterprises in manufacturing/services.",
+      "Apply through member lending banks/NBFCs."
+    ],
+    "eligibility_hi": [
+      "नए या मौजूदा सूक्ष्म व लघु उद्योग।",
+      "सदस्य बैंकों/NBFC के माध्यम से आवेदन।"
+    ],
+    "docs_en": [
+      "Udyam Certificate",
+      "GST / Business Registration",
+      "Project Report & Financials"
+    ],
+    "docs_hi": [
+      "उद्यम सर्टिफिकेट",
+      "GST / व्यापार पंजीकरण",
+      "प्रोजेक्ट रिपोर्ट"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      },
+      {
+        "slug": "pdf-merge",
+        "en": "Merge Documents PDF",
+        "hi": "दस्तावेज़ PDF जोड़ें"
+      }
+    ],
+    "official_url": "https://www.cgtmse.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "lakhpati-didi",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "Lakhpati Didi Scheme (Women SHGs)",
+    "title_hi": "लखपति दीदी योजना (महिला समूह)",
+    "summary_en": "Skill training and interest-free/low-interest credit empowering rural SHG women to earn ₹1 lakh+ annually.",
+    "summary_hi": "स्वयं सहायता समूह की महिलाओं को प्रशिक्षण व ऋण देकर सालाना ₹1 लाख+ आय का अवसर।",
+    "benefits_en": [
+      "Free skill & entrepreneurship training in 10+ rural trades.",
+      "Market linkage & collateral-free SHG enterprise loans."
+    ],
+    "benefits_hi": [
+      "मुफ्त कौशल व उद्यमिता प्रशिक्षण।",
+      "बाजार लिंकेज व बिना गारंटी समूह ऋण।"
+    ],
+    "eligibility_en": [
+      "Women members of registered Self-Help Groups (SHGs) under NRLM.",
+      "Apply via local Block Mission Management Unit."
+    ],
+    "eligibility_hi": [
+      "NRLM के अंतर्गत स्वयं सहायता समूह की महिला सदस्य।",
+      "स्थानीय ब्लॉक कार्यालय के माध्यम से आवेदन।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "SHG Membership Proof",
+      "Bank Passbook"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "SHG सदस्यता प्रमाण",
+      "बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://lakhpatididi.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-apy-pension",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "Atal Pension Yojana (APY)",
+    "title_hi": "अटल पेंशन योजना (APY)",
+    "summary_en": "Guaranteed monthly pension of ₹1,000 to ₹5,000 after age 60 for unorganized sector workers & shopkeepers.",
+    "summary_hi": "छोटे दुकानदारों व असंगठित क्षेत्र के नागरिकों को 60 वर्ष बाद ₹1,000–₹5,000 मासिक पेंशन।",
+    "benefits_en": [
+      "Choose fixed monthly pension: ₹1k, ₹2k, ₹3k, ₹4k or ₹5k.",
+      "Full pension continues to spouse after subscriber lifetime."
+    ],
+    "benefits_hi": [
+      "₹1,000 से ₹5,000 तक निश्चित मासिक पेंशन का विकल्प।",
+      "जीवनसाथी को भी आजीवन पेंशन सुरक्षा।"
+    ],
+    "eligibility_en": [
+      "Indian citizen aged 18–40 years with a savings bank account.",
+      "Non-income tax payers eligible."
+    ],
+    "eligibility_hi": [
+      "18–40 वर्ष के भारतीय नागरिक जिनका बचत बैंक खाता हो।",
+      "आयकर दाता नहीं होने चाहिए।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Savings Bank Account",
+      "Mobile Number"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बचत बैंक खाता",
+      "मोबाइल नंबर"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://www.npscra.nsdl.co.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pmjjby-life",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "PM Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "title_hi": "पीएम जीवन ज्योति बीमा योजना",
+    "summary_en": "Affordable ₹2 lakh life insurance cover for just ₹436/year via auto-debit from any bank account.",
+    "summary_hi": "मात्र ₹436 प्रति वर्ष प्रीमियम पर ₹2 लाख का सरकारी जीवन बीमा।",
+    "benefits_en": [
+      "₹2 lakh lump-sum payout to nominee in case of death from any cause.",
+      "Simple one-page enrollment through your bank or netbanking."
+    ],
+    "benefits_hi": [
+      "किसी भी कारण से मृत्यु पर परिवार को ₹2 लाख की राशि।",
+      "बैंक खाते या नेटबैंकिंग से आसान पंजीकरण।"
+    ],
+    "eligibility_en": [
+      "Bank account holders aged 18–50 years (renewable up to 55).",
+      "Single policy per individual across all banks."
+    ],
+    "eligibility_hi": [
+      "18–50 वर्ष के बैंक खाताधारक।",
+      "प्रति व्यक्ति केवल एक पॉलिसी।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Bank Account Passbook",
+      "Nominee Details"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बैंक पासबुक",
+      "नॉमिनी विवरण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://jansuraksha.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pmsby-accident",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "PM Suraksha Bima Yojana (PMSBY)",
+    "title_hi": "पीएम सुरक्षा बीमा योजना",
+    "summary_en": "Accidental death and disability insurance cover of ₹2 lakh for only ₹20 per year.",
+    "summary_hi": "मात्र ₹20 सालाना में ₹2 लाख का दुर्घटना बीमा।",
+    "benefits_en": [
+      "₹2 lakh for accidental death / total permanent disability.",
+      "₹1 lakh for partial permanent disability."
+    ],
+    "benefits_hi": [
+      "दुर्घटना मृत्यु या पूर्ण विकलांगता पर ₹2 लाख।",
+      "आंशिक विकलांगता पर ₹1 लाख।"
+    ],
+    "eligibility_en": [
+      "Indian citizens aged 18–70 years with a savings bank account.",
+      "Annual auto-debit consent required."
+    ],
+    "eligibility_hi": [
+      "18–70 वर्ष के बचत खाताधारक।",
+      "वार्षिक ऑटो-डेबिट सहमति आवश्यक।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Bank Account",
+      "Nominee Details"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बैंक खाता",
+      "नॉमिनी विवरण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://jansuraksha.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "aishe-pm-usp-csss",
+    "kind": "scheme",
+    "sector": "Students",
+    "title_en": "PM-USP Central Sector College Scholarship",
+    "title_hi": "पीएम-USP केंद्रीय क्षेत्र कॉलेज छात्रवृत्ति",
+    "summary_en": "₹12,000–₹20,000 annual scholarship for meritorious top-percentile Class 12 students pursuing UG/PG degrees.",
+    "summary_hi": "12वीं में उच्च अंक पाने वाले कॉलेज छात्रों के लिए सालाना ₹12,000–₹20,000 छात्रवृत्ति।",
+    "benefits_en": [
+      "₹12,000/yr for first 3 years of graduation.",
+      "₹20,000/yr for postgraduate / 4th–5th year studies."
+    ],
+    "benefits_hi": [
+      "स्नातक के पहले 3 वर्ष ₹12,000/वर्ष।",
+      "स्नातकोत्तर / चौथे-पांचवें वर्ष में ₹20,000/वर्ष।"
+    ],
+    "eligibility_en": [
+      "Above 80th percentile in Class 12 board exam.",
+      "Family annual income up to ₹4.5 lakh."
+    ],
+    "eligibility_hi": [
+      "12वीं बोर्ड में 80वें पर्सेंटाइल से अधिक अंक।",
+      "वार्षिक पारिवारिक आय ₹4.5 लाख तक।"
+    ],
+    "docs_en": [
+      "12th Marksheet",
+      "Income Certificate",
+      "College Bonafide",
+      "Aadhaar & Bank Passbook"
+    ],
+    "docs_hi": [
+      "12वीं मार्कशीट",
+      "आय प्रमाण पत्र",
+      "कॉलेज बोनाफाइड",
+      "आधार व बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      },
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "aicte-pragati-girls",
+    "kind": "scheme",
+    "sector": "Students",
+    "title_en": "AICTE Pragati Scholarship for Girl Students",
+    "title_hi": "AICTE प्रगति छात्रा छात्रवृत्ति",
+    "summary_en": "₹50,000 per year tuition and study support for girls admitted to AICTE-approved technical degree/diploma.",
+    "summary_hi": "तकनीकी डिग्री/डिप्लोमा करने वाली छात्राओं के लिए ₹50,000 प्रति वर्ष छात्रवृत्ति।",
+    "benefits_en": [
+      "₹50,000 every year of study (up to 4 years for degree).",
+      "Covers tuition fees, books, laptop & software costs."
+    ],
+    "benefits_hi": [
+      "प्रति वर्ष ₹50,000 (डिग्री हेतु अधिकतम 4 वर्ष)।",
+      "फीस, किताबें, लैपटॉप आदि के लिए सहायता।"
+    ],
+    "eligibility_en": [
+      "Maximum 2 girl children per family in 1st-year technical course.",
+      "Annual family income below ₹8 lakh."
+    ],
+    "eligibility_hi": [
+      "परिवार की अधिकतम 2 छात्राएं (प्रथम वर्ष तकनीकी कोर्स)।",
+      "वार्षिक पारिवारिक आय ₹8 लाख से कम।"
+    ],
+    "docs_en": [
+      "Admission Letter",
+      "Income Certificate",
+      "10th/12th Marksheets",
+      "Bank Passbook"
+    ],
+    "docs_hi": [
+      "एडमिशन लेटर",
+      "आय प्रमाण पत्र",
+      "10वीं/12वीं मार्कशीट",
+      "बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      },
+      {
+        "slug": "pdf-merge",
+        "en": "Merge Documents PDF",
+        "hi": "दस्तावेज़ PDF जोड़ें"
+      }
+    ],
+    "official_url": "https://www.aicte-india.org/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "aicte-saksham",
+    "kind": "scheme",
+    "sector": "Students",
+    "title_en": "AICTE Saksham Scholarship (PwD Students)",
+    "title_hi": "AICTE सक्षम छात्रवृत्ति (दिव्यांग छात्र)",
+    "summary_en": "₹50,000/year assistance for specially-abled students pursuing technical degree or diploma courses.",
+    "summary_hi": "तकनीकी शिक्षा प्राप्त करने वाले दिव्यांग छात्रों को ₹50,000 प्रति वर्ष सहायता।",
+    "benefits_en": [
+      "₹50,000 annual grant for tuition & assistive devices.",
+      "No merit cutoff beyond valid admission."
+    ],
+    "benefits_hi": [
+      "ट्यूशन व सहायक उपकरणों हेतु ₹50,000 सालाना।",
+      "वैध प्रवेश वाले सभी पात्र छात्रों के लिए।"
+    ],
+    "eligibility_en": [
+      "Disability of 40% or above in AICTE-approved institute.",
+      "Family annual income up to ₹8 lakh."
+    ],
+    "eligibility_hi": [
+      "40% या अधिक दिव्यांगता।",
+      "पारिवारिक वार्षिक आय ₹8 लाख तक।"
+    ],
+    "docs_en": [
+      "Disability Certificate",
+      "Income Certificate",
+      "Admission Proof"
+    ],
+    "docs_hi": [
+      "दिव्यांगता प्रमाण पत्र",
+      "आय प्रमाण पत्र",
+      "प्रवेश प्रमाण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      },
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://www.aicte-india.org/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-yasasvi",
+    "kind": "scheme",
+    "sector": "Students",
+    "title_en": "PM-YASASVI Scholarship (OBC / EBC / DNT)",
+    "title_hi": "पीएम-यशस्वी छात्रवृत्ति (OBC/EBC/DNT)",
+    "summary_en": "Pre-Matric and Post-Matric scholarships for OBC, Economically Backward & De-notified Tribe students.",
+    "summary_hi": "OBC, EBC व DNT वर्ग के विद्यार्थियों के लिए प्री-मैट्रिक व पोस्ट-मैट्रिक छात्रवृत्ति।",
+    "benefits_en": [
+      "Covers tuition fees & maintenance allowance directly via DBT.",
+      "Supports Class 9–12 & higher education students."
+    ],
+    "benefits_hi": [
+      "DBT के माध्यम से फीस व भत्ते का सीधा भुगतान।",
+      "कक्षा 9–12 व उच्च शिक्षा छात्रों हेतु।"
+    ],
+    "eligibility_en": [
+      "OBC / EBC / DNT students studying in recognized schools/colleges.",
+      "Family annual income up to ₹2.5 lakh."
+    ],
+    "eligibility_hi": [
+      "मान्यता प्राप्त संस्थानों में अध्ययनरत OBC/EBC/DNT छात्र।",
+      "पारिवारिक वार्षिक आय ₹2.5 लाख तक।"
+    ],
+    "docs_en": [
+      "Caste / Category Certificate",
+      "Income Certificate",
+      "Previous Marksheet",
+      "Aadhaar"
+    ],
+    "docs_hi": [
+      "जाति प्रमाण पत्र",
+      "आय प्रमाण पत्र",
+      "पिछली मार्कशीट",
+      "आधार"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      },
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://socialjustice.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "nmms-scholarship",
+    "kind": "scheme",
+    "sector": "Students",
+    "title_en": "NMMS Scholarship (Class 9 to 12)",
+    "title_hi": "राष्ट्रीय आय-सह-योग्यता छात्रवृत्ति (NMMS)",
+    "summary_en": "₹12,000 per year scholarship helping meritorious Class 8 pass students continue through Class 12.",
+    "summary_hi": "मेधावी छात्रों को कक्षा 9 से 12 तक ₹12,000 प्रति वर्ष छात्रवृत्ति।",
+    "benefits_en": [
+      "₹1,000/month (₹12,000/year) for 4 consecutive school years.",
+      "Paid directly via NSP into student bank account."
+    ],
+    "benefits_hi": [
+      "4 वर्षों तक ₹1,000 प्रतिमाह (₹12,000/वर्ष)।",
+      "NSP से सीधे छात्र के बैंक खाते में भुगतान।"
+    ],
+    "eligibility_en": [
+      "Passed Class 8 with 55% marks (50% SC/ST) in govt/aided school.",
+      "Parental annual income up to ₹3.5 lakh."
+    ],
+    "eligibility_hi": [
+      "सरकारी स्कूल से 55% अंकों के साथ 8वीं पास।",
+      "अभिभावकों की वार्षिक आय ₹3.5 लाख तक।"
+    ],
+    "docs_en": [
+      "Class 8 Marksheet",
+      "Income Certificate",
+      "Aadhaar & Bank Passbook"
+    ],
+    "docs_hi": [
+      "कक्षा 8 मार्कशीट",
+      "आय प्रमाण पत्र",
+      "आधार व बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      },
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "sukanya-samriddhi",
+    "kind": "scheme",
+    "sector": "Students",
+    "title_en": "Sukanya Samriddhi Yojana (SSY)",
+    "title_hi": "सुकन्या समृद्धि योजना (SSY)",
+    "summary_en": "High-interest tax-free government savings account for a girl child’s higher education and future.",
+    "summary_hi": "बेटी की उच्च शिक्षा व भविष्य के लिए उच्च ब्याज दर व कर-मुक्त सरकारी बचत योजना।",
+    "benefits_en": [
+      "High government-backed interest rate (EEE tax-free under Sec 80C).",
+      "Start with just ₹250/year; partial withdrawal at age 18 for education."
+    ],
+    "benefits_hi": [
+      "उच्च सरकारी ब्याज दर व पूर्ण कर-मुक्त।",
+      "मात्र ₹250 से खाता खोलें; 18 वर्ष पर शिक्षा हेतु आंशिक निकासी।"
+    ],
+    "eligibility_en": [
+      "Girl child aged below 10 years (opened by parent/legal guardian).",
+      "Up to 2 girl children per family."
+    ],
+    "eligibility_hi": [
+      "10 वर्ष से कम आयु की बालिका के लिए माता-पिता द्वारा।",
+      "प्रति परिवार अधिकतम 2 बालिकाएं।"
+    ],
+    "docs_en": [
+      "Girl Child Birth Certificate",
+      "Parent Aadhaar & PAN",
+      "Address Proof"
+    ],
+    "docs_hi": [
+      "बालिका जन्म प्रमाण पत्र",
+      "माता-पिता आधार व PAN",
+      "पता प्रमाण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "passport-photo-maker",
+        "en": "Passport Photo Sheet",
+        "hi": "पासपोर्ट फोटो शीट"
+      },
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://www.indiapost.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-kaushal-vikas",
+    "kind": "scheme",
+    "sector": "Students",
+    "title_en": "PMKVY 4.0 (Free Skill Training)",
+    "title_hi": "पीएम कौशल विकास योजना (PMKVY 4.0)",
+    "summary_en": "Free short-term industry skill certification in AI, coding, solar, electrical, retail & healthcare.",
+    "summary_hi": "AI, सोलर, इलेक्ट्रिकल, हेल्थकेयर व रिटेल में मुफ्त कौशल प्रशिक्षण व सर्टिफिकेट।",
+    "benefits_en": [
+      "100% free training and nationally recognized Skill India certificate.",
+      "Placement assistance & self-employment guidance."
+    ],
+    "benefits_hi": [
+      "100% मुफ्त प्रशिक्षण व राष्ट्रीय प्रमाण पत्र।",
+      "रोजगार व स्वरोजगार सहायता।"
+    ],
+    "eligibility_en": [
+      "Indian youth aged 15–45 years (school/college dropouts & freshers).",
+      "Valid Aadhaar & active bank account."
+    ],
+    "eligibility_hi": [
+      "15–45 वर्ष के भारतीय युवा।",
+      "वैध आधार व सक्रिय बैंक खाता।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Passport Photo",
+      "Bank Account Details"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "पासपोर्ट फोटो",
+      "बैंक खाता विवरण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://www.skillindiadigital.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "vidya-lakshmi-portal",
+    "kind": "loan",
+    "sector": "Students",
+    "title_en": "Central Sector Interest Subsidy (CSIS)",
+    "title_hi": "केंद्रीय क्षेत्र ब्याज सब्सिडी योजना (CSIS)",
+    "summary_en": "Full interest subsidy during the moratorium period on education loans up to ₹10 lakh for EWS students.",
+    "summary_hi": "आर्थिक रूप से कमजोर छात्रों को ₹10 लाख तक एजुकेशन लोन पर पढ़ाई के दौरान पूर्ण ब्याज छूट।",
+    "benefits_en": [
+      "100% interest waiver during course + 1 year moratorium.",
+      "Applicable to technical & professional degree courses in India."
+    ],
+    "benefits_hi": [
+      "पढ़ाई की अवधि व 1 वर्ष बाद तक ब्याज पूरी तरह माफ।",
+      "भारत में तकनीकी व पेशेवर कोर्स हेतु मान्य।"
+    ],
+    "eligibility_en": [
+      "Family annual income up to ₹4.5 lakh.",
+      "Enrolled in recognized technical/professional degree program."
+    ],
+    "eligibility_hi": [
+      "वार्षिक पारिवारिक आय ₹4.5 लाख तक।",
+      "मान्यता प्राप्त तकनीकी/पेशेवर डिग्री में प्रवेश।"
+    ],
+    "docs_en": [
+      "Income Certificate",
+      "Admission Letter",
+      "Loan Sanction Letter"
+    ],
+    "docs_hi": [
+      "आय प्रमाण पत्र",
+      "एडमिशन लेटर",
+      "लोन स्वीकृति पत्र"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-merge",
+        "en": "Merge Documents PDF",
+        "hi": "दस्तावेज़ PDF जोड़ें"
+      },
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://www.jansamarth.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pmay-gramin",
+    "kind": "scheme",
+    "sector": "Housing",
+    "title_en": "PM Awas Yojana – Gramin (PMAY-G)",
+    "title_hi": "पीएम आवास योजना – ग्रामीण (PMAY-G)",
+    "summary_en": "₹1.20 lakh (plain) / ₹1.30 lakh (hilly) grant to build a pucca house in rural areas plus MGNREGA wage support.",
+    "summary_hi": "ग्रामीण क्षेत्रों में पक्का घर बनाने हेतु ₹1.20 से ₹1.30 लाख तक की सीधी सहायता।",
+    "benefits_en": [
+      "₹1.20 lakh (plains) or ₹1.30 lakh (hilly/difficult areas) direct grant.",
+      "Additional ₹12,000 for toilet + 90–95 days MGNREGA wage."
+    ],
+    "benefits_hi": [
+      "मैदानी क्षेत्र ₹1.20 लाख / पहाड़ी ₹1.30 लाख।",
+      "शौचालय हेतु ₹12,000 अतिरिक्त सहायता।"
+    ],
+    "eligibility_en": [
+      "Rural houseless families or living in kutcha houses (SECC/Awaas+ list).",
+      "No pucca house owned anywhere in India."
+    ],
+    "eligibility_hi": [
+      "ग्रामीण बेघर या कच्चे घर में रहने वाले परिवार।",
+      "भारत में कहीं भी पक्का घर न हो।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Job Card (MGNREGA)",
+      "Bank Account Passbook",
+      "Land Proof"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "जॉब कार्ड (मनरेगा)",
+      "बैंक पासबुक",
+      "भूमि प्रमाण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      },
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://pmayg.nic.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "swachh-bharat-toilet",
+    "kind": "scheme",
+    "sector": "Housing",
+    "title_en": "Swachh Bharat Mission – Rural Toilet Grant",
+    "title_hi": "स्वच्छ भारत मिशन – शौचालय सहायता",
+    "summary_en": "₹12,000 financial incentive for eligible rural households to construct an individual household toilet.",
+    "summary_hi": "ग्रामीण परिवारों को घर में शौचालय निर्माण हेतु ₹12,000 की सरकारी सहायता।",
+    "benefits_en": [
+      "₹12,000 transferred in two installments via DBT.",
+      "Clean sanitation & safe water access for families."
+    ],
+    "benefits_hi": [
+      "DBT के माध्यम से ₹12,000 की सहायता।",
+      "सुरक्षित स्वच्छता सुविधा।"
+    ],
+    "eligibility_en": [
+      "Rural households without an existing functional toilet.",
+      "Apply via Gram Panchayat or online portal."
+    ],
+    "eligibility_hi": [
+      "ग्रामीण परिवार जिनके घर में शौचालय नहीं है।",
+      "ग्राम पंचायत या ऑनलाइन पोर्टल से आवेदन।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Bank Passbook",
+      "House Photo"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बैंक पासबुक",
+      "घर की फोटो"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://swachhbharatmission.ddws.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-ujjwala-yojana",
+    "kind": "scheme",
+    "sector": "Housing",
+    "title_en": "PM Ujjwala Yojana 2.0 (Free LPG Connection)",
+    "title_hi": "पीएम उज्ज्वला योजना 2.0 (मुफ्त गैस कनेक्शन)",
+    "summary_en": "Free LPG connection with deposit waiver, first refill and stove subsidy for eligible women households.",
+    "summary_hi": "पात्र महिलाओं को मुफ्त LPG गैस कनेक्शन, पहला सिलेंडर व चूल्हा सहायता।",
+    "benefits_en": [
+      "₹1,600 financial support per new LPG connection.",
+      "Free first refill + hotplate stove + targeted cylinder subsidy."
+    ],
+    "benefits_hi": [
+      "नए कनेक्शन पर ₹1,600 सहायता।",
+      "पहला रिफिल, चूल्हा व सिलेंडर सब्सिडी।"
+    ],
+    "eligibility_en": [
+      "Adult woman (18+) from BPL/eligible household without an LPG connection.",
+      "Migrants can apply with self-declaration."
+    ],
+    "eligibility_hi": [
+      "18+ वर्ष की पात्र महिला जिसके घर में गैस कनेक्शन न हो।",
+      "प्रवासी परिवार स्व-घोषणा से आवेदन कर सकते हैं।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Ration Card / Family Proof",
+      "Bank Passbook",
+      "Photo"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "राशन कार्ड",
+      "बैंक पासबुक",
+      "फोटो"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      },
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      }
+    ],
+    "official_url": "https://www.pmuy.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "jal-jeevan-mission",
+    "kind": "scheme",
+    "sector": "Housing",
+    "title_en": "Jal Jeevan Mission (Har Ghar Jal)",
+    "title_hi": "जल जीवन मिशन (हर घर जल)",
+    "summary_en": "National drinking water mission providing functional tap water connection to every rural household.",
+    "summary_hi": "हर ग्रामीण घर में नल से शुद्ध पेयजल कनेक्शन उपलब्ध कराने का राष्ट्रीय अभियान।",
+    "benefits_en": [
+      "Dedicated household tap connection (55 LPCD safe water standard).",
+      "Village-level water quality testing support."
+    ],
+    "benefits_hi": [
+      "प्रत्येक घर में नल द्वारा स्वच्छ पेयजल।",
+      "ग्राम स्तर पर जल गुणवत्ता जांच।"
+    ],
+    "eligibility_en": [
+      "All rural households under participating Gram Panchayats.",
+      "Verified via village water & sanitation committee."
+    ],
+    "eligibility_hi": [
+      "सभी ग्रामीण परिवार।",
+      "ग्राम जल व स्वच्छता समिति द्वारा सत्यापन।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "House Address Proof"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "पता प्रमाण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://jaljeevanmission.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "svamitva-property-card",
+    "kind": "scheme",
+    "sector": "Housing",
+    "title_en": "SVAMITVA Rural Property Card",
+    "title_hi": "स्वामित्व योजना (ग्रामीण प्रॉपर्टी कार्ड)",
+    "summary_en": "Drone-mapped legal ownership property cards helping rural homeowners access bank home loans.",
+    "summary_hi": "गाँव के मकानों का कानूनी प्रॉपर्टी कार्ड, जिससे बैंक लोन लेना आसान होता है।",
+    "benefits_en": [
+      "Official legal record of rural residential property ownership.",
+      "Reduces land disputes and enables bank mortgages."
+    ],
+    "benefits_hi": [
+      "ग्रामीण आवासीय संपत्ति का वैध मालिकाना हक।",
+      "बैंक लोन व विवाद समाधान में सहायक।"
+    ],
+    "eligibility_en": [
+      "Rural homeowners in drone-surveyed villages.",
+      "Download property card from official portal/DigiLocker."
+    ],
+    "eligibility_hi": [
+      "ड्रोन सर्वेक्षण वाले गाँवों के गृहस्वामी।",
+      "डिजिलॉकर या पोर्टल से डाउनलोड करें।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Village / House Details"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "ग्राम / मकान विवरण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://svamitva.nic.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "amrut-home-loan",
+    "kind": "loan",
+    "sector": "Housing",
+    "title_en": "PMAY-U 2.0 Interest Subsidy Scheme (ISS)",
+    "title_hi": "PMAY-U 2.0 ब्याज सब्सिडी लोन (ISS)",
+    "summary_en": "4% annual interest subsidy on the first ₹8 lakh of home loans for EWS, LIG, and MIG urban homebuyers.",
+    "summary_hi": "शहरी EWS, LIG व MIG परिवारों को ₹8 लाख तक होम लोन पर 4% ब्याज सब्सिडी।",
+    "benefits_en": [
+      "Up to ₹1.80 lakh interest subsidy released in 5 yearly installments.",
+      "Valid for homes valued up to ₹35 lakh (loan up to ₹25 lakh)."
+    ],
+    "benefits_hi": [
+      "5 वार्षिक किस्तों में ₹1.80 लाख तक ब्याज छूट।",
+      "₹35 लाख तक के घर (₹25 लाख लोन) हेतु मान्य।"
+    ],
+    "eligibility_en": [
+      "Family income up to ₹9 lakh/year (EWS/LIG/MIG).",
+      "Must not own a pucca house anywhere in India."
+    ],
+    "eligibility_hi": [
+      "वार्षिक पारिवारिक आय ₹9 लाख तक।",
+      "देश में कहीं पक्का घर न हो।"
+    ],
+    "docs_en": [
+      "Aadhaar & PAN",
+      "Income Certificate",
+      "Property Agreement",
+      "Bank Statements"
+    ],
+    "docs_hi": [
+      "आधार व PAN",
+      "आय प्रमाण पत्र",
+      "प्रॉपर्टी एग्रीमेंट",
+      "बैंक स्टेटमेंट"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      },
+      {
+        "slug": "pdf-merge",
+        "en": "Merge Documents PDF",
+        "hi": "दस्तावेज़ PDF जोड़ें"
+      }
+    ],
+    "official_url": "https://pmay-urban.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "ayushman-bharat-pmjay",
+    "kind": "scheme",
+    "sector": "Health",
+    "title_en": "Ayushman Bharat PM-JAY (₹5L Health Card)",
+    "title_hi": "आयुष्मान भारत PM-JAY (₹5 लाख स्वास्थ्य कार्ड)",
+    "summary_en": "Free cashless hospitalization up to ₹5 lakh per family per year at empanelled govt and private hospitals.",
+    "summary_hi": "सूचीबद्ध सरकारी व निजी अस्पतालों में प्रति परिवार प्रति वर्ष ₹5 लाख तक मुफ्त इलाज।",
+    "benefits_en": [
+      "Covers 1,900+ secondary and tertiary hospital procedures.",
+      "Zero premiums and pre-existing diseases covered from day one."
+    ],
+    "benefits_hi": [
+      "1,900+ गंभीर बीमारियों व सर्जरी का मुफ्त इलाज।",
+      "पुरानी बीमारियाँ पहले दिन से कवर।"
+    ],
+    "eligibility_en": [
+      "Families listed under SECC / eligible state food security lists.",
+      "Verify eligibility on beneficiary.nha.gov.in."
+    ],
+    "eligibility_hi": [
+      "SECC / पात्र राशन कार्ड सूची में शामिल परिवार।",
+      "beneficiary.nha.gov.in पर पात्रता जांचें।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Ration Card / Family ID"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "राशन कार्ड / परिवार ID"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://beneficiary.nha.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "abha-health-id",
+    "kind": "scheme",
+    "sector": "Health",
+    "title_en": "ABHA Health ID Card (Digital Health Account)",
+    "title_hi": "ABHA हेल्थ ID कार्ड (डिजिटल स्वास्थ्य खाता)",
+    "summary_en": "Free 14-digit digital health ID storing lab reports, prescriptions & hospital records securely.",
+    "summary_hi": "आपकी सभी मेडिकल रिपोर्ट व पर्चे सुरक्षित रखने वाला मुफ्त 14-अंकीय हेल्थ कार्ड।",
+    "benefits_en": [
+      "Paperless hospital OPD check-in and digital record sharing.",
+      "100% free and consent-based privacy control."
+    ],
+    "benefits_hi": [
+      "अस्पताल OPD में बिना कागज़ तुरंत पंजीकरण।",
+      "आपकी अनुमति के बिना कोई रिकॉर्ड साझा नहीं।"
+    ],
+    "eligibility_en": [
+      "Any Indian citizen with Aadhaar or Driving License.",
+      "Generate instantly online in 2 minutes."
+    ],
+    "eligibility_hi": [
+      "आधार या ड्राइविंग लाइसेंस वाला कोई भी नागरिक।",
+      "2 मिनट में ऑनलाइन बनता है।"
+    ],
+    "docs_en": [
+      "Aadhaar Card (with OTP)",
+      "Mobile Number"
+    ],
+    "docs_hi": [
+      "आधार कार्ड (OTP सहित)",
+      "मोबाइल नंबर"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://abha.abdm.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "jan-aushadhi-kendra",
+    "kind": "scheme",
+    "sector": "Health",
+    "title_en": "PM Bhartiya Janaushadhi Pariyojana",
+    "title_hi": "प्रधानमंत्री भारतीय जनऔषधि परियोजना",
+    "summary_en": "High-quality generic medicines at 50%–90% lower prices through 10,000+ government Janaushadhi Kendras.",
+    "summary_hi": "देशभर के 10,000+ जनऔषधि केंद्रों पर 50% से 90% तक सस्ती गुणवत्तापूर्ण दवाएं।",
+    "benefits_en": [
+      "Covers 2,000+ medicines and 300+ surgical items.",
+      "WHO-GMP certified quality at affordable prices."
+    ],
+    "benefits_hi": [
+      "2,000+ दवाएं व 300+ सर्जिकल उत्पाद।",
+      "WHO-GMP प्रमाणित सस्ती दवाएं।"
+    ],
+    "eligibility_en": [
+      "Open to every Indian citizen — no income card needed.",
+      "Carry any doctor prescription to nearest Kendra."
+    ],
+    "eligibility_hi": [
+      "सभी नागरिकों के लिए उपलब्ध (कोई आय सीमा नहीं)।",
+      "डॉक्टर के पर्चे के साथ नज़दीकी केंद्र जाएं।"
+    ],
+    "docs_en": [
+      "Doctor Prescription (optional for OTC)"
+    ],
+    "docs_hi": [
+      "डॉक्टर का पर्चा"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://janaushadhi.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-matru-vandana",
+    "kind": "scheme",
+    "sector": "Health",
+    "title_en": "PM Matru Vandana Yojana (PMMVY)",
+    "title_hi": "प्रधानमंत्री मातृ वंदना योजना (PMMVY)",
+    "summary_en": "₹5,000–₹6,000 direct cash benefit supporting nutrition and rest for pregnant and lactating mothers.",
+    "summary_hi": "गर्भवती व स्तनपान कराने वाली माताओं के पोषण हेतु ₹5,000–₹6,000 की सीधी सहायता।",
+    "benefits_en": [
+      "₹5,000 for first child in two installments via DBT.",
+      "₹6,000 for second child if it is a girl child."
+    ],
+    "benefits_hi": [
+      "पहली संतान पर ₹5,000 की सीधी सहायता।",
+      "दूसरी संतान बालिका होने पर ₹6,000।"
+    ],
+    "eligibility_en": [
+      "Pregnant & lactating women from eligible income/social categories.",
+      "Register at nearest Anganwadi or online portal."
+    ],
+    "eligibility_hi": [
+      "पात्र गर्भवती व स्तनपान कराने वाली महिलाएं।",
+      "आंगनवाड़ी या ऑनलाइन पोर्टल से पंजीकरण।"
+    ],
+    "docs_en": [
+      "Aadhaar of Mother",
+      "MCP Health Card",
+      "Bank Passbook"
+    ],
+    "docs_hi": [
+      "माता का आधार कार्ड",
+      "MCP हेल्थ कार्ड",
+      "बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      },
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      }
+    ],
+    "official_url": "https://pmmvy.wcd.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "janani-suraksha-yojana",
+    "kind": "scheme",
+    "sector": "Health",
+    "title_en": "Janani Suraksha Yojana (JSY)",
+    "title_hi": "जननी सुरक्षा योजना (JSY)",
+    "summary_en": "Cash incentive and free institutional delivery care reducing maternal and neonatal mortality.",
+    "summary_hi": "सरकारी अस्पतालों में सुरक्षित प्रसव के लिए नकद सहायता व मुफ्त देखभाल।",
+    "benefits_en": [
+      "Up to ₹1,400 (rural) / ₹1,000 (urban) in low-performing states.",
+      "Free delivery, medicines & transport via 102/108 ambulance."
+    ],
+    "benefits_hi": [
+      "ग्रामीण ₹1,400 / शहरी ₹1,000 तक नकद प्रोत्साहन।",
+      "मुफ्त प्रसव, दवाएं व एम्बुलेंस सुविधा।"
+    ],
+    "eligibility_en": [
+      "Pregnant women from BPL / SC / ST households.",
+      "Delivery at govt or accredited private hospital."
+    ],
+    "eligibility_hi": [
+      "BPL / SC / ST वर्ग की गर्भवती महिलाएं।",
+      "सरकारी या मान्यता प्राप्त अस्पताल में प्रसव।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "MCP Card",
+      "Bank Account Passbook"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "MCP कार्ड",
+      "बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://nhm.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-national-dialysis",
+    "kind": "scheme",
+    "sector": "Health",
+    "title_en": "PM National Dialysis Programme",
+    "title_hi": "पीएम राष्ट्रीय डायलिसिस कार्यक्रम",
+    "summary_en": "Free haemodialysis services at district hospitals for Below Poverty Line (BPL) kidney patients.",
+    "summary_hi": "जिला अस्पतालों में BPL किडनी मरीजों के लिए मुफ्त डायलिसिस सेवा।",
+    "benefits_en": [
+      "Zero-cost dialysis sessions at public district hospitals.",
+      "Reduces heavy out-of-pocket chronic care expenses."
+    ],
+    "benefits_hi": [
+      "सरकारी जिला अस्पतालों में निःशुल्क डायलिसिस।",
+      "किडनी मरीजों का भारी खर्च बचाता है।"
+    ],
+    "eligibility_en": [
+      "BPL / eligible state ration card patients with renal failure.",
+      "Visit nearest District Hospital Nephrology desk."
+    ],
+    "eligibility_hi": [
+      "BPL / पात्र राशन कार्डधारक किडनी मरीज।",
+      "नज़दीकी जिला अस्पताल में संपर्क करें।"
+    ],
+    "docs_en": [
+      "BPL / Ration Card",
+      "Aadhaar Card",
+      "Nephrologist Prescription"
+    ],
+    "docs_hi": [
+      "BPL / राशन कार्ड",
+      "आधार कार्ड",
+      "डॉक्टर रिपोर्ट"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      }
+    ],
+    "official_url": "https://nhm.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "nikshay-poshan-tb",
+    "kind": "scheme",
+    "sector": "Health",
+    "title_en": "Ni-kshay Poshan Yojana (TB Support)",
+    "title_hi": "निक्षय पोषण योजना (टीबी सहायता)",
+    "summary_en": "₹1,000/month direct financial nutrition support for TB patients throughout their treatment period.",
+    "summary_hi": "टीबी मरीजों को इलाज के दौरान बेहतर पोषण हेतु ₹1,000 प्रतिमाह सीधी सहायता।",
+    "benefits_en": [
+      "₹1,000/month transferred directly to patient bank account.",
+      "Free TB medicines & diagnostics under National TB Elimination Program."
+    ],
+    "benefits_hi": [
+      "सीधे बैंक खाते में ₹1,000 प्रतिमाह।",
+      "मुफ्त टीबी जांच और दवाएं।"
+    ],
+    "eligibility_en": [
+      "All notified TB patients registered on the Ni-kshay portal.",
+      "Active bank account linked with DBT."
+    ],
+    "eligibility_hi": [
+      "निक्षय पोर्टल पर पंजीकृत सभी टीबी रोगी।",
+      "DBT लिंक्ड बैंक खाता आवश्यक।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "TB Notification ID",
+      "Bank Passbook"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "निक्षय ID",
+      "बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://nikshay.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "surya-ghar-collateral-free-loan",
+    "kind": "loan",
+    "sector": "Solar",
+    "title_en": "PM Surya Ghar Low-Interest Solar Loan",
+    "title_hi": "पीएम सूर्य घर सस्ता सोलर लोन",
+    "summary_en": "Collateral-free bank loan up to ₹2 lakh (up to 3 kW) via JanSamarth to install home rooftop solar.",
+    "summary_hi": "घर की छत पर सोलर लगाने हेतु जनसमर्थ से बिना गारंटी ₹2 लाख तक कम ब्याज लोन।",
+    "benefits_en": [
+      "Covers up to 90% of solar system cost with easy 10-year EMI.",
+      "Govt subsidy up to ₹78,000 credited after installation."
+    ],
+    "benefits_hi": [
+      "सिस्टम लागत का 90% तक लोन व आसान EMI।",
+      "इंस्टॉलेशन के बाद ₹78,000 तक सब्सिडी।"
+    ],
+    "eligibility_en": [
+      "Residential homeowners with valid electricity bill.",
+      "Minimum credit eligibility as per participating bank."
+    ],
+    "eligibility_hi": [
+      "वैध बिजली बिल वाले गृहस्वामी।",
+      "बैंक पात्रता मानदंडों के अनुसार।"
+    ],
+    "docs_en": [
+      "Electricity Bill (PDF)",
+      "Aadhaar & PAN",
+      "Bank Statement"
+    ],
+    "docs_hi": [
+      "बिजली बिल (PDF)",
+      "आधार व PAN",
+      "बैंक स्टेटमेंट"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      },
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://www.jansamarth.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "national-portal-rooftop-gchs",
+    "kind": "scheme",
+    "sector": "Solar",
+    "title_en": "Group Housing Society Solar Subsidy",
+    "title_hi": "ग्रुप हाउसिंग सोसाइटी सोलर सब्सिडी",
+    "summary_en": "₹18,000 per kW subsidy for RWAs and housing societies installing common-area rooftop solar plants.",
+    "summary_hi": "हाउसिंग सोसाइटी व RWA के कॉमन एरिया सोलर प्लांट पर ₹18,000 प्रति kW सब्सिडी।",
+    "benefits_en": [
+      "₹18,000/kW up to 500 kW for lifts, water pumps & common lighting.",
+      "Lowers monthly society maintenance charges significantly."
+    ],
+    "benefits_hi": [
+      "लिफ्ट, पंप व कॉमन लाइट हेतु ₹18,000/kW सब्सिडी।",
+      "मासिक मेंटेनेंस खर्च में बड़ी बचत।"
+    ],
+    "eligibility_en": [
+      "Registered Resident Welfare Associations (RWAs) / Cooperative Housing Societies.",
+      "Common utility electricity connection required."
+    ],
+    "eligibility_hi": [
+      "पंजीकृत RWA व हाउसिंग सोसाइटी।",
+      "कॉमन यूटिलिटी बिजली कनेक्शन।"
+    ],
+    "docs_en": [
+      "RWA Registration Certificate",
+      "Common Electricity Bill",
+      "Society Resolution"
+    ],
+    "docs_hi": [
+      "RWA पंजीकरण प्रमाण पत्र",
+      "कॉमन बिजली बिल",
+      "सोसाइटी प्रस्ताव"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-merge",
+        "en": "Merge Documents PDF",
+        "hi": "दस्तावेज़ PDF जोड़ें"
+      },
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://pmsuryaghar.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "fame-pm-edrive-ev",
+    "kind": "scheme",
+    "sector": "Solar",
+    "title_en": "PM E-DRIVE Electric Vehicle Subsidy",
+    "title_hi": "पीएम ई-ड्राइव इलेक्ट्रिक वाहन सब्सिडी",
+    "summary_en": "Direct upfront purchase incentive on electric two-wheelers, e-rickshaws, e-autos & e-buses.",
+    "summary_hi": "इलेक्ट्रिक स्कूटर, ई-रिक्शा व ई-ऑटो खरीदने पर सीधी सरकारी सब्सिडी।",
+    "benefits_en": [
+      "Instant e-voucher discount applied right at the dealer invoice.",
+      "Promotes zero-emission daily commuting & commercial fleets."
+    ],
+    "benefits_hi": [
+      "डीलर बिल पर तुरंत ई-वाउचर छूट।",
+      "दैनिक व व्यावसायिक ई-वाहन उपयोग को बढ़ावा।"
+    ],
+    "eligibility_en": [
+      "Indian citizens buying eligible registered EVs.",
+      "One-time Aadhaar e-voucher per buyer category."
+    ],
+    "eligibility_hi": [
+      "पात्र इलेक्ट्रिक वाहन खरीदने वाले भारतीय नागरिक।",
+      "प्रति श्रेणी एक ई-वाउचर।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Vehicle Invoice",
+      "PAN (for commercial EV)"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "वाहन इनवॉइस",
+      "PAN (व्यावसायिक हेतु)"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://pmedrive.heavyindustries.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "biogas-gobar-dhan",
+    "kind": "scheme",
+    "sector": "Solar",
+    "title_en": "GOBARdhan Biogas Subsidy Scheme",
+    "title_hi": "गोबरधन बायोगैस सब्सिडी योजना",
+    "summary_en": "Clean cooking gas & organic fertilizer plant subsidies for rural households, gaushalas & entrepreneurs.",
+    "summary_hi": "ग्रामीण परिवारों व उद्यमियों को बायोगैस प्लांट लगाने पर सरकारी सब्सिडी।",
+    "benefits_en": [
+      "Clean renewable cooking fuel replacing firewood/LPG expenses.",
+      "High-value organic slurry fertilizer for farming."
+    ],
+    "benefits_hi": [
+      "स्वच्छ व सस्ता खाना पकाने का ईंधन।",
+      "खेती के लिए जैविक खाद प्राप्त होती है।"
+    ],
+    "eligibility_en": [
+      "Rural households with cattle, dairy farms, FPOs & gram panchayats.",
+      "Apply via district rural development / MNRE portal."
+    ],
+    "eligibility_hi": [
+      "पशुपालक ग्रामीण परिवार, डेयरी फार्म व ग्राम पंचायत।",
+      "जिला ग्रामीण विकास / MNRE पोर्टल से आवेदन।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Land Availability Proof",
+      "Bank Passbook"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि उपलब्धता प्रमाण",
+      "बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      },
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      }
+    ],
+    "official_url": "https://gobardhan.sbm.gov.in/",
     "last_verified": "2026-12-31"
   }
 ]

@@ -15,8 +15,22 @@
     "photo_preset_slug": "ssc-gd-photo",
     "last_verified": "2026-12-31",
     "upload_specs": [
-      { "doc_en": "Photograph", "doc_hi": "फोटो", "size": "20–50 KB", "dims": "3.5 × 4.5 cm (JPG)", "notes_en": "No cap/spectacles; live webcam on OTR", "notes_hi": "बिना टोपी/चश्मे के; OTR पर लाइव फोटो" },
-      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "10–20 KB", "dims": "4.0 × 2.0 cm (JPG)", "notes_en": "Running hand, black/blue ink", "notes_hi": "रनिंग हैंड, काली/नीली स्याही" }
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "No cap/spectacles; live webcam on OTR",
+        "notes_hi": "बिना टोपी/चश्मे के; OTR पर लाइव फोटो"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "4.0 × 2.0 cm (JPG)",
+        "notes_en": "Running hand, black/blue ink",
+        "notes_hi": "रनिंग हैंड, काली/नीली स्याही"
+      }
     ]
   },
   {
@@ -35,8 +49,22 @@
     "photo_preset_slug": "rrb-ntpc-photo",
     "last_verified": "2026-12-31",
     "upload_specs": [
-      { "doc_en": "Photograph", "doc_hi": "फोटो", "size": "30–70 KB", "dims": "320 × 240 px (JPG)", "notes_en": "Plain white background", "notes_hi": "सादा सफेद बैकग्राउंड" },
-      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "30–70 KB", "dims": "140 × 60 px (JPG)", "notes_en": "Black/blue ink, no block letters", "notes_hi": "काली/नीली स्याही, ब्लॉक अक्षर नहीं" }
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "30–70 KB",
+        "dims": "320 × 240 px (JPG)",
+        "notes_en": "Plain white background",
+        "notes_hi": "सादा सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "30–70 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black/blue ink, no block letters",
+        "notes_hi": "काली/नीली स्याही, ब्लॉक अक्षर नहीं"
+      }
     ]
   },
   {
@@ -55,9 +83,30 @@
     "photo_preset_slug": "ibps-po-photo",
     "last_verified": "2026-12-31",
     "upload_specs": [
-      { "doc_en": "Photograph", "doc_hi": "फोटो", "size": "20–50 KB", "dims": "200 × 230 px (JPG)", "notes_en": "Light/white background", "notes_hi": "हल्का/सफेद बैकग्राउंड" },
-      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "10–20 KB", "dims": "140 × 60 px (JPG)", "notes_en": "Black ink only, no ALL CAPS", "notes_hi": "केवल काली स्याही, कैपिटल नहीं" },
-      { "doc_en": "Left Thumb Impression", "doc_hi": "बाएं अंगूठे का निशान", "size": "20–50 KB", "dims": "240 × 240 px (JPG)", "notes_en": "Black/blue ink on white paper", "notes_hi": "सफेद कागज़ पर काली/नीली स्याही" }
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "200 × 230 px (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black ink only, no ALL CAPS",
+        "notes_hi": "केवल काली स्याही, कैपिटल नहीं"
+      },
+      {
+        "doc_en": "Left Thumb Impression",
+        "doc_hi": "बाएं अंगूठे का निशान",
+        "size": "20–50 KB",
+        "dims": "240 × 240 px (JPG)",
+        "notes_en": "Black/blue ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली/नीली स्याही"
+      }
     ]
   },
   {
@@ -76,9 +125,30 @@
     "photo_preset_slug": "upsc-cse-photo",
     "last_verified": "2026-12-31",
     "upload_specs": [
-      { "doc_en": "Photograph", "doc_hi": "फोटो", "size": "20–300 KB", "dims": "350×350 to 1000×1000 px", "notes_en": "Name & Date of Photo required", "notes_hi": "नीचे नाम व फोटो की तारीख अनिवार्य" },
-      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "20–300 KB", "dims": "350×350 to 1000×1000 px", "notes_en": "Square JPG on white paper", "notes_hi": "सफेद कागज़ पर वर्गाकार JPG" },
-      { "doc_en": "Photo ID Proof", "doc_hi": "फोटो पहचान पत्र", "size": "20–300 KB", "dims": "PDF", "notes_en": "Aadhaar, PAN, Passport or DL", "notes_hi": "आधार, PAN, पासपोर्ट या DL" }
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Name & Date of Photo required",
+        "notes_hi": "नीचे नाम व फोटो की तारीख अनिवार्य"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Square JPG on white paper",
+        "notes_hi": "सफेद कागज़ पर वर्गाकार JPG"
+      },
+      {
+        "doc_en": "Photo ID Proof",
+        "doc_hi": "फोटो पहचान पत्र",
+        "size": "20–300 KB",
+        "dims": "PDF",
+        "notes_en": "Aadhaar, PAN, Passport or DL",
+        "notes_hi": "आधार, PAN, पासपोर्ट या DL"
+      }
     ]
   },
   {
@@ -97,8 +167,22 @@
     "photo_preset_slug": "neet-ug-photo",
     "last_verified": "2026-12-31",
     "upload_specs": [
-      { "doc_en": "Passport Photo", "doc_hi": "पासपोर्ट फोटो", "size": "10–200 KB", "dims": "3.5 × 4.5 cm (JPG)", "notes_en": "80% face coverage, white BG", "notes_hi": "80% चेहरा, सफेद बैकग्राउंड" },
-      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "4–30 KB", "dims": "JPG", "notes_en": "Black ink on white paper", "notes_hi": "सफेद कागज़ पर काली स्याही" }
+      {
+        "doc_en": "Passport Photo",
+        "doc_hi": "पासपोर्ट फोटो",
+        "size": "10–200 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "80% face coverage, white BG",
+        "notes_hi": "80% चेहरा, सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "4–30 KB",
+        "dims": "JPG",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
     ]
   },
   {
@@ -117,8 +201,1586 @@
     "photo_preset_slug": "ssc-gd-photo",
     "last_verified": "2026-12-31",
     "upload_specs": [
-      { "doc_en": "Photograph", "doc_hi": "फोटो", "size": "20–50 KB", "dims": "3.5 × 4.5 cm (JPG)", "notes_en": "Light/white background", "notes_hi": "हल्का/सफेद बैकग्राउंड" },
-      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "5–20 KB", "dims": "3.5 × 1.5 cm (JPG)", "notes_en": "Black ink on white paper", "notes_hi": "सफेद कागज़ पर काली स्याही" }
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "5–20 KB",
+        "dims": "3.5 × 1.5 cm (JPG)",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "ssc-chsl",
+    "title_en": "SSC CHSL (10+2 Level)",
+    "title_hi": "SSC CHSL (10+2 स्तर)",
+    "short_code": "SSC CHSL",
+    "category": "SSC",
+    "conducting_body": "Staff Selection Commission (SSC)",
+    "summary_en": "National exam for LDC, JSA, Data Entry Operator & Postal Assistant posts in central ministries.",
+    "summary_hi": "केंद्र सरकार के मंत्रालयों में LDC, JSA और DEO पदों के लिए 12वीं स्तरीय परीक्षा।",
+    "eligibility_en": "12th Pass (Intermediate) from a recognized board. Age 18–27 years.",
+    "eligibility_hi": "मान्यता प्राप्त बोर्ड से 12वीं पास। आयु 18–27 वर्ष।",
+    "official_url": "https://ssc.gov.in/",
+    "preset_slug": "ssc-cgl-signature",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Plain light background; no cap/spectacles",
+        "notes_hi": "सादा हल्का बैकग्राउंड; बिना टोपी/चश्मा"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "4.0 × 2.0 cm (JPG)",
+        "notes_en": "Running hand, black/blue ink",
+        "notes_hi": "रनिंग हैंड, काली/नीली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "ssc-mts",
+    "title_en": "SSC MTS & Havaldar",
+    "title_hi": "SSC MTS और हवलदार",
+    "short_code": "SSC MTS",
+    "category": "SSC",
+    "conducting_body": "Staff Selection Commission (SSC)",
+    "summary_en": "Multi-Tasking (Non-Technical) Staff and Havaldar recruitment in CBIC & CBN for 10th pass candidates.",
+    "summary_hi": "10वीं पास अभ्यर्थियों के लिए केंद्र सरकार में MTS व हवलदार भर्ती।",
+    "eligibility_en": "10th Pass (Matriculation) from a recognized board. Age 18–25/27 years.",
+    "eligibility_hi": "मान्यता प्राप्त बोर्ड से 10वीं पास। आयु 18–25/27 वर्ष।",
+    "official_url": "https://ssc.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Plain light background; no cap/spectacles",
+        "notes_hi": "सादा हल्का बैकग्राउंड; बिना टोपी/चश्मा"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "4.0 × 2.0 cm (JPG)",
+        "notes_en": "Running hand, black/blue ink",
+        "notes_hi": "रनिंग हैंड, काली/नीली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "ssc-gd",
+    "title_en": "SSC GD Constable (CAPF, SSF, Rifleman)",
+    "title_hi": "SSC GD कांस्टेबल (CAPF, SSF, राइफलमैन)",
+    "short_code": "SSC GD",
+    "category": "SSC",
+    "conducting_body": "Staff Selection Commission (SSC)",
+    "summary_en": "Central Armed Police Forces recruitment for BSF, CISF, CRPF, SSB, ITBP, AR & SSF.",
+    "summary_hi": "BSF, CISF, CRPF, SSB, ITBP और असम राइफल्स में कांस्टेबल GD भर्ती।",
+    "eligibility_en": "10th Pass (Matriculation). Age 18–23 years (with category relaxation).",
+    "eligibility_hi": "10वीं पास। आयु 18–23 वर्ष (वर्ग अनुसार छूट)।",
+    "official_url": "https://ssc.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Plain light background; no cap/spectacles",
+        "notes_hi": "सादा हल्का बैकग्राउंड; बिना टोपी/चश्मा"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "4.0 × 2.0 cm (JPG)",
+        "notes_en": "Running hand, black/blue ink",
+        "notes_hi": "रनिंग हैंड, काली/नीली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "ssc-cpo",
+    "title_en": "SSC CPO (SI in Delhi Police & CAPF)",
+    "title_hi": "SSC CPO (दिल्ली पुलिस व CAPF SI)",
+    "short_code": "SSC CPO",
+    "category": "SSC",
+    "conducting_body": "Staff Selection Commission (SSC)",
+    "summary_en": "Recruitment of Sub-Inspector (Executive) in Delhi Police and Sub-Inspector (GD) in CAPFs.",
+    "summary_hi": "दिल्ली पुलिस और CAPF में सब-इंस्पेक्टर (SI) पदों के लिए राष्ट्रीय परीक्षा।",
+    "eligibility_en": "Bachelor degree in any discipline. Age 20–25 years.",
+    "eligibility_hi": "किसी भी विषय में स्नातक। आयु 20–25 वर्ष।",
+    "official_url": "https://ssc.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Plain light background; no cap/spectacles",
+        "notes_hi": "सादा हल्का बैकग्राउंड; बिना टोपी/चश्मा"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "4.0 × 2.0 cm (JPG)",
+        "notes_en": "Running hand, black/blue ink",
+        "notes_hi": "रनिंग हैंड, काली/नीली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "ssc-je",
+    "title_en": "SSC JE (Junior Engineer)",
+    "title_hi": "SSC JE (जूनियर इंजीनियर)",
+    "short_code": "SSC JE",
+    "category": "SSC",
+    "conducting_body": "Staff Selection Commission (SSC)",
+    "summary_en": "Group B Junior Engineer (Civil, Mechanical, Electrical) recruitment in CPWD, BRO, MES & CWC.",
+    "summary_hi": "CPWD, BRO, MES और CWC में सिविल, मैकेनिकल व इलेक्ट्रिकल जूनियर इंजीनियर भर्ती।",
+    "eligibility_en": "Engineering Diploma or Degree in Civil / Electrical / Mechanical.",
+    "eligibility_hi": "सिविल, इलेक्ट्रिकल या मैकेनिकल में डिप्लोमा या डिग्री।",
+    "official_url": "https://ssc.gov.in/",
+    "preset_slug": "ssc-cgl-signature",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Plain light background; no cap/spectacles",
+        "notes_hi": "सादा हल्का बैकग्राउंड; बिना टोपी/चश्मा"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "4.0 × 2.0 cm (JPG)",
+        "notes_en": "Running hand, black/blue ink",
+        "notes_hi": "रनिंग हैंड, काली/नीली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "ssc-stenographer",
+    "title_en": "SSC Stenographer Grade C & D",
+    "title_hi": "SSC स्टेनोग्राफर ग्रेड C व D",
+    "short_code": "SSC Steno",
+    "category": "SSC",
+    "conducting_body": "Staff Selection Commission (SSC)",
+    "summary_en": "National recruitment for Stenographer Grade C & D across central government departments.",
+    "summary_hi": "केंद्र सरकार के विभागों में स्टेनोग्राफर ग्रेड C व D पदों के लिए भर्ती।",
+    "eligibility_en": "12th Pass with shorthand skill test proficiency. Age 18–27/30 years.",
+    "eligibility_hi": "12वीं पास व शॉर्टहैंड कौशल। आयु 18–27/30 वर्ष।",
+    "official_url": "https://ssc.gov.in/",
+    "preset_slug": "ssc-cgl-signature",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Plain light background; no cap/spectacles",
+        "notes_hi": "सादा हल्का बैकग्राउंड; बिना टोपी/चश्मा"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "4.0 × 2.0 cm (JPG)",
+        "notes_en": "Running hand, black/blue ink",
+        "notes_hi": "रनिंग हैंड, काली/नीली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "ssc-selection-post",
+    "title_en": "SSC Selection Post (Phase Exams)",
+    "title_hi": "SSC सिलेक्शन पोस्ट (फेज़ परीक्षा)",
+    "short_code": "SSC Phase",
+    "category": "SSC",
+    "conducting_body": "Staff Selection Commission (SSC)",
+    "summary_en": "Combined recruitment for Matric, Higher Secondary & Graduate specialized posts across ministries.",
+    "summary_hi": "विभिन्न मंत्रालयों में 10वीं, 12वीं व स्नातक स्तरीय विशिष्ट पदों की भर्ती।",
+    "eligibility_en": "10th, 12th or Graduate depending on the specific post code.",
+    "eligibility_hi": "पद कोड के अनुसार 10वीं, 12वीं या स्नातक।",
+    "official_url": "https://ssc.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Plain light background; no cap/spectacles",
+        "notes_hi": "सादा हल्का बैकग्राउंड; बिना टोपी/चश्मा"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "4.0 × 2.0 cm (JPG)",
+        "notes_en": "Running hand, black/blue ink",
+        "notes_hi": "रनिंग हैंड, काली/नीली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "upsc-nda",
+    "title_en": "UPSC NDA & NA (National Defence Academy)",
+    "title_hi": "UPSC NDA व NA (राष्ट्रीय रक्षा अकादमी)",
+    "short_code": "UPSC NDA",
+    "category": "UPSC",
+    "conducting_body": "Union Public Service Commission",
+    "summary_en": "Twice-yearly exam for entry into Army, Navy & Air Force wings of NDA and Indian Naval Academy.",
+    "summary_hi": "थल सेना, नौसेना व वायु सेना में अधिकारी बनने के लिए 12वीं स्तरीय परीक्षा।",
+    "eligibility_en": "12th Pass (PCM required for Air Force & Navy). Unmarried candidates.",
+    "eligibility_hi": "12वीं पास (वायु व नौसेना हेतु PCM अनिवार्य)।",
+    "official_url": "https://upsconline.nic.in/",
+    "preset_slug": "upsc-cse-photo",
+    "photo_preset_slug": "upsc-cse-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Recent photo with white background",
+        "notes_hi": "सफेद बैकग्राउंड पर हाल की फोटो"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Square JPG on white paper",
+        "notes_hi": "सफेद कागज़ पर वर्गाकार JPG"
+      }
+    ]
+  },
+  {
+    "slug": "upsc-cds",
+    "title_en": "UPSC CDS (Combined Defence Services)",
+    "title_hi": "UPSC CDS (संयुक्त रक्षा सेवाएं)",
+    "short_code": "UPSC CDS",
+    "category": "UPSC",
+    "conducting_body": "Union Public Service Commission",
+    "summary_en": "Officer entry exam for IMA, INA, Air Force Academy & Officers Training Academy (OTA).",
+    "summary_hi": "IMA, INA, AFA और OTA में अधिकारी चयन हेतु राष्ट्रीय परीक्षा।",
+    "eligibility_en": "Graduate degree (Engineering/PCM for INA & AFA).",
+    "eligibility_hi": "स्नातक डिग्री (INA/AFA हेतु इंजीनियरिंग/PCM)।",
+    "official_url": "https://upsconline.nic.in/",
+    "preset_slug": "upsc-cse-photo",
+    "photo_preset_slug": "upsc-cse-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Recent photo with white background",
+        "notes_hi": "सफेद बैकग्राउंड पर हाल की फोटो"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Square JPG on white paper",
+        "notes_hi": "सफेद कागज़ पर वर्गाकार JPG"
+      }
+    ]
+  },
+  {
+    "slug": "upsc-capf-ac",
+    "title_en": "UPSC CAPF (Assistant Commandant)",
+    "title_hi": "UPSC CAPF (सहायक कमांडेंट)",
+    "short_code": "CAPF AC",
+    "category": "UPSC",
+    "conducting_body": "Union Public Service Commission",
+    "summary_en": "Group A officer recruitment as Assistant Commandant in BSF, CRPF, CISF, ITBP & SSB.",
+    "summary_hi": "BSF, CRPF, CISF, ITBP और SSB में असिस्टेंट कमांडेंट भर्ती।",
+    "eligibility_en": "Bachelor degree from a recognized university. Age 20–25 years.",
+    "eligibility_hi": "मान्यता प्राप्त विश्वविद्यालय से स्नातक। आयु 20–25 वर्ष।",
+    "official_url": "https://upsconline.nic.in/",
+    "preset_slug": "upsc-cse-photo",
+    "photo_preset_slug": "upsc-cse-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Recent photo with white background",
+        "notes_hi": "सफेद बैकग्राउंड पर हाल की फोटो"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Square JPG on white paper",
+        "notes_hi": "सफेद कागज़ पर वर्गाकार JPG"
+      }
+    ]
+  },
+  {
+    "slug": "upsc-ese",
+    "title_en": "UPSC ESE / IES (Engineering Services)",
+    "title_hi": "UPSC ESE / IES (इंजीनियरिंग सेवा)",
+    "short_code": "UPSC ESE",
+    "category": "UPSC",
+    "conducting_body": "Union Public Service Commission",
+    "summary_en": "Premier Group A engineering recruitment for Civil, Mechanical, Electrical & E&T branches.",
+    "summary_hi": "सिविल, मैकेनिकल, इलेक्ट्रिकल व इलेक्ट्रॉनिक्स इंजीनियरों के लिए ग्रुप A सेवा।",
+    "eligibility_en": "B.E. / B.Tech in relevant engineering branch. Age 21–30 years.",
+    "eligibility_hi": "संबंधित इंजीनियरिंग शाखा में B.E./B.Tech। आयु 21–30 वर्ष।",
+    "official_url": "https://upsconline.nic.in/",
+    "preset_slug": "upsc-cse-photo",
+    "photo_preset_slug": "upsc-cse-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Recent photo with white background",
+        "notes_hi": "सफेद बैकग्राउंड पर हाल की फोटो"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Square JPG on white paper",
+        "notes_hi": "सफेद कागज़ पर वर्गाकार JPG"
+      }
+    ]
+  },
+  {
+    "slug": "upsc-ifos",
+    "title_en": "UPSC IFoS (Indian Forest Service)",
+    "title_hi": "UPSC IFoS (भारतीय वन सेवा)",
+    "short_code": "UPSC IFoS",
+    "category": "UPSC",
+    "conducting_body": "Union Public Service Commission",
+    "summary_en": "All-India Service recruitment conducted jointly with Civil Services Preliminary Examination.",
+    "summary_hi": "सिविल सेवा प्रारंभिक परीक्षा के साथ आयोजित अखिल भारतीय वन सेवा परीक्षा।",
+    "eligibility_en": "Bachelor degree in Science, Agriculture, Forestry or Engineering.",
+    "eligibility_hi": "विज्ञान, कृषि, वानिकी या इंजीनियरिंग में स्नातक।",
+    "official_url": "https://upsconline.nic.in/",
+    "preset_slug": "upsc-cse-photo",
+    "photo_preset_slug": "upsc-cse-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Recent photo with white background",
+        "notes_hi": "सफेद बैकग्राउंड पर हाल की फोटो"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Square JPG on white paper",
+        "notes_hi": "सफेद कागज़ पर वर्गाकार JPG"
+      }
+    ]
+  },
+  {
+    "slug": "upsc-cms",
+    "title_en": "UPSC CMS (Combined Medical Services)",
+    "title_hi": "UPSC CMS (संयुक्त चिकित्सा सेवा)",
+    "short_code": "UPSC CMS",
+    "category": "UPSC",
+    "conducting_body": "Union Public Service Commission",
+    "summary_en": "Recruitment of Medical Officers in Railways, CHS, Municipal Corporations & ordnance hospitals.",
+    "summary_hi": "रेलवे, केंद्रीय स्वास्थ्य सेवा व नगर निगमों में मेडिकल ऑफिसर भर्ती।",
+    "eligibility_en": "MBBS passed or final-year appearing candidate. Age under 32 years.",
+    "eligibility_hi": "MBBS उत्तीर्ण या अंतिम वर्ष के अभ्यर्थी। आयु 32 वर्ष से कम।",
+    "official_url": "https://upsconline.nic.in/",
+    "preset_slug": "upsc-cse-photo",
+    "photo_preset_slug": "upsc-cse-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Recent photo with white background",
+        "notes_hi": "सफेद बैकग्राउंड पर हाल की फोटो"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Square JPG on white paper",
+        "notes_hi": "सफेद कागज़ पर वर्गाकार JPG"
+      }
+    ]
+  },
+  {
+    "slug": "upsc-epfo",
+    "title_en": "UPSC EPFO (EO/AO & APFC)",
+    "title_hi": "UPSC EPFO (EO/AO व APFC)",
+    "short_code": "UPSC EPFO",
+    "category": "UPSC",
+    "conducting_body": "Union Public Service Commission",
+    "summary_en": "Enforcement Officer / Accounts Officer and Assistant Provident Fund Commissioner recruitment.",
+    "summary_hi": "कर्मचारी भविष्य निधि संगठन में EO/AO व APFC पदों की भर्ती।",
+    "eligibility_en": "Bachelor degree in any discipline. Age up to 30/35 years.",
+    "eligibility_hi": "किसी भी विषय में स्नातक। आयु 30/35 वर्ष तक।",
+    "official_url": "https://upsconline.nic.in/",
+    "preset_slug": "upsc-cse-photo",
+    "photo_preset_slug": "upsc-cse-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Recent photo with white background",
+        "notes_hi": "सफेद बैकग्राउंड पर हाल की फोटो"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Square JPG on white paper",
+        "notes_hi": "सफेद कागज़ पर वर्गाकार JPG"
+      }
+    ]
+  },
+  {
+    "slug": "upsc-iss-ies",
+    "title_en": "UPSC IES / ISS (Economic & Statistical)",
+    "title_hi": "UPSC IES / ISS (आर्थिक व सांख्यिकी सेवा)",
+    "short_code": "IES/ISS",
+    "category": "UPSC",
+    "conducting_body": "Union Public Service Commission",
+    "summary_en": "Group A recruitment for Indian Economic Service and Indian Statistical Service officers.",
+    "summary_hi": "भारतीय आर्थिक सेवा और भारतीय सांख्यिकी सेवा में ग्रुप A अधिकारी भर्ती।",
+    "eligibility_en": "Post-graduate degree in Economics or Statistics (or related discipline).",
+    "eligibility_hi": "अर्थशास्त्र या सांख्यिकी में स्नातकोत्तर डिग्री।",
+    "official_url": "https://upsconline.nic.in/",
+    "preset_slug": "upsc-cse-photo",
+    "photo_preset_slug": "upsc-cse-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Recent photo with white background",
+        "notes_hi": "सफेद बैकग्राउंड पर हाल की फोटो"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "20–300 KB",
+        "dims": "350×350 to 1000×1000 px",
+        "notes_en": "Square JPG on white paper",
+        "notes_hi": "सफेद कागज़ पर वर्गाकार JPG"
+      }
+    ]
+  },
+  {
+    "slug": "rrb-alp",
+    "title_en": "RRB ALP (Assistant Loco Pilot)",
+    "title_hi": "RRB ALP (असिस्टेंट लोको पायलट)",
+    "short_code": "RRB ALP",
+    "category": "Railways",
+    "conducting_body": "Railway Recruitment Boards (RRB)",
+    "summary_en": "Indian Railways recruitment for Assistant Loco Pilot across all regional RRB zones.",
+    "summary_hi": "सभी RRB ज़ोन में असिस्टेंट लोको पायलट पदों के लिए भारतीय रेलवे भर्ती।",
+    "eligibility_en": "10th Pass + ITI or Engineering Diploma/Degree in relevant trade.",
+    "eligibility_hi": "10वीं पास + ITI या संबंधित ट्रेड में डिप्लोमा/डिग्री।",
+    "official_url": "https://www.rrbapply.gov.in/",
+    "preset_slug": "rrb-ntpc-photo",
+    "photo_preset_slug": "rrb-ntpc-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "30–70 KB",
+        "dims": "320 × 240 px (JPG)",
+        "notes_en": "Plain white background",
+        "notes_hi": "सादा सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "30–70 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black/blue ink, no block letters",
+        "notes_hi": "काली/नीली स्याही, ब्लॉक अक्षर नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "rrb-group-d",
+    "title_en": "RRB Group D (Level-1 Posts)",
+    "title_hi": "RRB ग्रुप D (लेवल-1 पद)",
+    "short_code": "RRB Group D",
+    "category": "Railways",
+    "conducting_body": "Railway Recruitment Boards (RRB)",
+    "summary_en": "Massive Indian Railways recruitment for Track Maintainer, Helper, Pointsman & Level-1 posts.",
+    "summary_hi": "ट्रैक मेंटेनर, हेल्पर व पॉइंट्समैन सहित रेलवे लेवल-1 पदों की भर्ती।",
+    "eligibility_en": "10th Pass or ITI from recognized board/NCVT/SCVT. Age 18–33/36 years.",
+    "eligibility_hi": "10वीं पास या ITI। आयु 18–33/36 वर्ष।",
+    "official_url": "https://www.rrbapply.gov.in/",
+    "preset_slug": "rrb-ntpc-photo",
+    "photo_preset_slug": "rrb-ntpc-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "30–70 KB",
+        "dims": "320 × 240 px (JPG)",
+        "notes_en": "Plain white background",
+        "notes_hi": "सादा सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "30–70 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black/blue ink, no block letters",
+        "notes_hi": "काली/नीली स्याही, ब्लॉक अक्षर नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "rrb-je",
+    "title_en": "RRB JE (Junior Engineer & DMS)",
+    "title_hi": "RRB JE (जूनियर इंजीनियर व DMS)",
+    "short_code": "RRB JE",
+    "category": "Railways",
+    "conducting_body": "Railway Recruitment Boards (RRB)",
+    "summary_en": "Technical recruitment for Junior Engineer, Depot Material Superintendent & CMA in Railways.",
+    "summary_hi": "भारतीय रेलवे में जूनियर इंजीनियर, DMS और CMA के तकनीकी पद।",
+    "eligibility_en": "Engineering Diploma or Degree in Civil, Mechanical, Electrical or IT.",
+    "eligibility_hi": "सिविल, मैकेनिकल, इलेक्ट्रिकल या IT में डिप्लोमा/डिग्री।",
+    "official_url": "https://www.rrbapply.gov.in/",
+    "preset_slug": "rrb-ntpc-photo",
+    "photo_preset_slug": "rrb-ntpc-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "30–70 KB",
+        "dims": "320 × 240 px (JPG)",
+        "notes_en": "Plain white background",
+        "notes_hi": "सादा सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "30–70 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black/blue ink, no block letters",
+        "notes_hi": "काली/नीली स्याही, ब्लॉक अक्षर नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "rrb-technician",
+    "title_en": "RRB Technician (Grade I & III)",
+    "title_hi": "RRB टेक्नीशियन (ग्रेड I व III)",
+    "short_code": "RRB Tech",
+    "category": "Railways",
+    "conducting_body": "Railway Recruitment Boards (RRB)",
+    "summary_en": "Indian Railways technical cadre recruitment across Signal, Workshop, Telecom & Electrical units.",
+    "summary_hi": "रेलवे सिग्नल, वर्कशॉप, टेलीकॉम व इलेक्ट्रिकल विभागों में टेक्नीशियन भर्ती।",
+    "eligibility_en": "10th + ITI (Grade III) or B.Sc/Diploma/B.E. (Grade I Signal).",
+    "eligibility_hi": "10वीं + ITI (ग्रेड III) या B.Sc/डिप्लोमा/B.E. (ग्रेड I)।",
+    "official_url": "https://www.rrbapply.gov.in/",
+    "preset_slug": "rrb-ntpc-photo",
+    "photo_preset_slug": "rrb-ntpc-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "30–70 KB",
+        "dims": "320 × 240 px (JPG)",
+        "notes_en": "Plain white background",
+        "notes_hi": "सादा सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "30–70 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black/blue ink, no block letters",
+        "notes_hi": "काली/नीली स्याही, ब्लॉक अक्षर नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "rpf-constable",
+    "title_en": "RPF Constable (Railway Protection Force)",
+    "title_hi": "RPF कांस्टेबल (रेलवे सुरक्षा बल)",
+    "short_code": "RPF Const",
+    "category": "Railways",
+    "conducting_body": "Railway Recruitment Boards (RRB)",
+    "summary_en": "Security force recruitment for Constable posts protecting railway property and passengers.",
+    "summary_hi": "रेलवे सुरक्षा बल (RPF) में कांस्टेबल पदों के लिए भर्ती।",
+    "eligibility_en": "10th Pass (Matriculation). Physical efficiency test required.",
+    "eligibility_hi": "10वीं पास। शारीरिक दक्षता परीक्षा अनिवार्य।",
+    "official_url": "https://www.rrbapply.gov.in/",
+    "preset_slug": "rrb-ntpc-photo",
+    "photo_preset_slug": "rrb-ntpc-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "30–70 KB",
+        "dims": "320 × 240 px (JPG)",
+        "notes_en": "Plain white background",
+        "notes_hi": "सादा सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "30–70 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black/blue ink, no block letters",
+        "notes_hi": "काली/नीली स्याही, ब्लॉक अक्षर नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "rpf-si",
+    "title_en": "RPF Sub-Inspector (SI)",
+    "title_hi": "RPF सब-इंस्पेक्टर (SI)",
+    "short_code": "RPF SI",
+    "category": "Railways",
+    "conducting_body": "Railway Recruitment Boards (RRB)",
+    "summary_en": "Officer-level recruitment for Sub-Inspector in Railway Protection Force & RPSF.",
+    "summary_hi": "रेलवे सुरक्षा बल (RPF व RPSF) में सब-इंस्पेक्टर भर्ती।",
+    "eligibility_en": "Graduation in any discipline from a recognized university. Age 20–28 years.",
+    "eligibility_hi": "किसी भी विषय में स्नातक। आयु 20–28 वर्ष।",
+    "official_url": "https://www.rrbapply.gov.in/",
+    "preset_slug": "rrb-ntpc-photo",
+    "photo_preset_slug": "rrb-ntpc-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "30–70 KB",
+        "dims": "320 × 240 px (JPG)",
+        "notes_en": "Plain white background",
+        "notes_hi": "सादा सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "30–70 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black/blue ink, no block letters",
+        "notes_hi": "काली/नीली स्याही, ब्लॉक अक्षर नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "ibps-clerk",
+    "title_en": "IBPS Clerk (Customer Service Associate)",
+    "title_hi": "IBPS क्लर्क (कस्टमर सर्विस एसोसिएट)",
+    "short_code": "IBPS Clerk",
+    "category": "Banking",
+    "conducting_body": "Institute of Banking Personnel Selection",
+    "summary_en": "National clerical recruitment across 11 public sector banks in India.",
+    "summary_hi": "भारत के 11 सरकारी बैंकों में क्लर्क पदों के लिए राष्ट्रीय परीक्षा।",
+    "eligibility_en": "Graduation in any discipline + local state language proficiency.",
+    "eligibility_hi": "स्नातक डिग्री व राज्य की क्षेत्रीय भाषा का ज्ञान।",
+    "official_url": "https://www.ibps.in/",
+    "preset_slug": "ibps-po-photo",
+    "photo_preset_slug": "ibps-po-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "200 × 230 px (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black ink only, no ALL CAPS",
+        "notes_hi": "केवल काली स्याही, कैपिटल नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "ibps-so",
+    "title_en": "IBPS SO (Specialist Officer)",
+    "title_hi": "IBPS SO (स्पेशलिस्ट ऑफिसर)",
+    "short_code": "IBPS SO",
+    "category": "Banking",
+    "conducting_body": "Institute of Banking Personnel Selection",
+    "summary_en": "Specialist Officer recruitment for IT, Agriculture, Law, HR, Marketing & Rajbhasha roles.",
+    "summary_hi": "IT, कृषि, विधि, HR, मार्केटिंग व राजभाषा विशेषज्ञ अधिकारी भर्ती।",
+    "eligibility_en": "Relevant professional degree (B.Tech / LLB / MBA / B.Sc Agri).",
+    "eligibility_hi": "संबंधित पेशेवर डिग्री (B.Tech / LLB / MBA / कृषि स्नातक)।",
+    "official_url": "https://www.ibps.in/",
+    "preset_slug": "ibps-po-photo",
+    "photo_preset_slug": "ibps-po-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "200 × 230 px (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black ink only, no ALL CAPS",
+        "notes_hi": "केवल काली स्याही, कैपिटल नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "ibps-rrb-po",
+    "title_en": "IBPS RRB PO (Officer Scale I)",
+    "title_hi": "IBPS RRB PO (ऑफिसर स्केल I)",
+    "short_code": "RRB PO",
+    "category": "Banking",
+    "conducting_body": "Institute of Banking Personnel Selection",
+    "summary_en": "Regional Rural Banks (Gramin Bank) recruitment for Officer Scale I, II & III.",
+    "summary_hi": "क्षेत्रीय ग्रामीण बैंकों में ऑफिसर स्केल I, II व III भर्ती।",
+    "eligibility_en": "Bachelor degree in any discipline + regional language knowledge.",
+    "eligibility_hi": "किसी भी विषय में स्नातक व क्षेत्रीय भाषा ज्ञान।",
+    "official_url": "https://www.ibps.in/",
+    "preset_slug": "ibps-po-photo",
+    "photo_preset_slug": "ibps-po-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "200 × 230 px (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black ink only, no ALL CAPS",
+        "notes_hi": "केवल काली स्याही, कैपिटल नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "ibps-rrb-clerk",
+    "title_en": "IBPS RRB Clerk (Office Assistant)",
+    "title_hi": "IBPS RRB क्लर्क (ऑफिस असिस्टेंट)",
+    "short_code": "RRB Clerk",
+    "category": "Banking",
+    "conducting_body": "Institute of Banking Personnel Selection",
+    "summary_en": "Regional Rural Banks recruitment for Office Assistant (Multipurpose) posts.",
+    "summary_hi": "क्षेत्रीय ग्रामीण बैंकों में ऑफिस असिस्टेंट (मल्टीपर्पस) भर्ती।",
+    "eligibility_en": "Bachelor degree in any discipline. Age 18–28 years.",
+    "eligibility_hi": "किसी भी विषय में स्नातक। आयु 18–28 वर्ष।",
+    "official_url": "https://www.ibps.in/",
+    "preset_slug": "ibps-po-photo",
+    "photo_preset_slug": "ibps-po-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "200 × 230 px (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black ink only, no ALL CAPS",
+        "notes_hi": "केवल काली स्याही, कैपिटल नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "sbi-po",
+    "title_en": "SBI PO (Probationary Officer)",
+    "title_hi": "SBI PO (प्रोबेशनरी ऑफिसर)",
+    "short_code": "SBI PO",
+    "category": "Banking",
+    "conducting_body": "State Bank of India (SBI)",
+    "summary_en": "Flagship officer recruitment for India’s largest public sector bank via Prelims, Mains & GD/PI.",
+    "summary_hi": "भारत के सबसे बड़े सरकारी बैंक में प्रोबेशनरी ऑफिसर भर्ती।",
+    "eligibility_en": "Graduation in any discipline. Age 21–30 years.",
+    "eligibility_hi": "किसी भी विषय में स्नातक। आयु 21–30 वर्ष।",
+    "official_url": "https://sbi.co.in/web/careers",
+    "preset_slug": "ibps-po-photo",
+    "photo_preset_slug": "ibps-po-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "200 × 230 px (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black ink only, no ALL CAPS",
+        "notes_hi": "केवल काली स्याही, कैपिटल नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "sbi-clerk",
+    "title_en": "SBI Clerk (Junior Associate)",
+    "title_hi": "SBI क्लर्क (जूनियर एसोसिएट)",
+    "short_code": "SBI Clerk",
+    "category": "Banking",
+    "conducting_body": "State Bank of India (SBI)",
+    "summary_en": "Customer Support & Sales clerical recruitment across SBI branches nationwide.",
+    "summary_hi": "देशभर की SBI शाखाओं में जूनियर एसोसिएट (क्लर्क) भर्ती।",
+    "eligibility_en": "Graduation in any discipline + local language test. Age 20–28 years.",
+    "eligibility_hi": "किसी भी विषय में स्नातक व स्थानीय भाषा परीक्षा। आयु 20–28 वर्ष।",
+    "official_url": "https://sbi.co.in/web/careers",
+    "preset_slug": "ibps-po-photo",
+    "photo_preset_slug": "ibps-po-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "200 × 230 px (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black ink only, no ALL CAPS",
+        "notes_hi": "केवल काली स्याही, कैपिटल नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "rbi-grade-b",
+    "title_en": "RBI Grade B Officer",
+    "title_hi": "RBI ग्रेड B ऑफिसर",
+    "short_code": "RBI Gr-B",
+    "category": "Banking",
+    "conducting_body": "Reserve Bank of India (RBI)",
+    "summary_en": "Premier central banking officer recruitment for General, DEPR & DSIM cadres.",
+    "summary_hi": "भारतीय रिजर्व बैंक में ग्रेड B अधिकारी (सामान्य, DEPR, DSIM) भर्ती।",
+    "eligibility_en": "Graduation with minimum 60% marks (50% SC/ST/PwBD). Age 21–30 years.",
+    "eligibility_hi": "न्यूनतम 60% अंकों के साथ स्नातक (SC/ST हेतु 50%)।",
+    "official_url": "https://opportunities.rbi.org.in/",
+    "preset_slug": "ibps-po-photo",
+    "photo_preset_slug": "ibps-po-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "200 × 230 px (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black ink only, no ALL CAPS",
+        "notes_hi": "केवल काली स्याही, कैपिटल नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "rbi-assistant",
+    "title_en": "RBI Assistant",
+    "title_hi": "RBI असिस्टेंट",
+    "short_code": "RBI Asst",
+    "category": "Banking",
+    "conducting_body": "Reserve Bank of India (RBI)",
+    "summary_en": "National clerical recruitment at Reserve Bank of India regional offices.",
+    "summary_hi": "भारतीय रिजर्व बैंक के क्षेत्रीय कार्यालयों में असिस्टेंट भर्ती।",
+    "eligibility_en": "Graduation with 50% aggregate marks + regional language proficiency.",
+    "eligibility_hi": "50% अंकों के साथ स्नातक व क्षेत्रीय भाषा ज्ञान।",
+    "official_url": "https://opportunities.rbi.org.in/",
+    "preset_slug": "ibps-po-photo",
+    "photo_preset_slug": "ibps-po-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "200 × 230 px (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "10–20 KB",
+        "dims": "140 × 60 px (JPG)",
+        "notes_en": "Black ink only, no ALL CAPS",
+        "notes_hi": "केवल काली स्याही, कैपिटल नहीं"
+      }
+    ]
+  },
+  {
+    "slug": "jee-main",
+    "title_en": "JEE Main (Engineering Entrance)",
+    "title_hi": "JEE Main (इंजीनियरिंग प्रवेश परीक्षा)",
+    "short_code": "JEE Main",
+    "category": "NTA",
+    "conducting_body": "National Testing Agency (NTA)",
+    "summary_en": "National entrance exam for NITs, IIITs, GFTIs and qualifying test for JEE Advanced (IITs).",
+    "summary_hi": "NIT, IIIT व GFTI में प्रवेश और JEE Advanced के लिए राष्ट्रीय परीक्षा।",
+    "eligibility_en": "12th passed/appearing with Physics, Mathematics & Chemistry/optional subject.",
+    "eligibility_hi": "भौतिकी, गणित व रसायन के साथ 12वीं उत्तीर्ण/अध्ययनरत।",
+    "official_url": "https://jeemain.nta.nic.in/",
+    "preset_slug": "neet-ug-photo",
+    "photo_preset_slug": "neet-ug-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Passport Photo",
+        "doc_hi": "पासपोर्ट फोटो",
+        "size": "10–200 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "80% face coverage, white background",
+        "notes_hi": "80% चेहरा, सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "4–30 KB",
+        "dims": "JPG",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "cuet-ug",
+    "title_en": "CUET UG (Central University Entrance)",
+    "title_hi": "CUET UG (केंद्रीय विश्वविद्यालय प्रवेश)",
+    "short_code": "CUET UG",
+    "category": "NTA",
+    "conducting_body": "National Testing Agency (NTA)",
+    "summary_en": "Common undergraduate admission test for Delhi University, BHU, JNU & 250+ universities.",
+    "summary_hi": "DU, BHU, JNU सहित 250+ विश्वविद्यालयों में स्नातक प्रवेश परीक्षा।",
+    "eligibility_en": "12th passed or appearing from a recognized board.",
+    "eligibility_hi": "मान्यता प्राप्त बोर्ड से 12वीं उत्तीर्ण या अध्ययनरत।",
+    "official_url": "https://cuet.nta.nic.in/",
+    "preset_slug": "neet-ug-photo",
+    "photo_preset_slug": "neet-ug-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Passport Photo",
+        "doc_hi": "पासपोर्ट फोटो",
+        "size": "10–200 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "80% face coverage, white background",
+        "notes_hi": "80% चेहरा, सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "4–30 KB",
+        "dims": "JPG",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "cuet-pg",
+    "title_en": "CUET PG (Postgraduate Entrance)",
+    "title_hi": "CUET PG (स्नातकोत्तर प्रवेश)",
+    "short_code": "CUET PG",
+    "category": "NTA",
+    "conducting_body": "National Testing Agency (NTA)",
+    "summary_en": "Single-window postgraduate entrance exam for Central, State & participating universities.",
+    "summary_hi": "केंद्रीय व राज्य विश्वविद्यालयों में PG प्रवेश के लिए एकल परीक्षा।",
+    "eligibility_en": "Bachelor degree passed or final-year appearing.",
+    "eligibility_hi": "स्नातक उत्तीर्ण या अंतिम वर्ष के छात्र।",
+    "official_url": "https://exams.nta.ac.in/",
+    "preset_slug": "neet-ug-photo",
+    "photo_preset_slug": "neet-ug-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Passport Photo",
+        "doc_hi": "पासपोर्ट फोटो",
+        "size": "10–200 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "80% face coverage, white background",
+        "notes_hi": "80% चेहरा, सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "4–30 KB",
+        "dims": "JPG",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "ugc-net",
+    "title_en": "UGC NET (JRF & Assistant Professor)",
+    "title_hi": "UGC NET (JRF व असिस्टेंट प्रोफेसर)",
+    "short_code": "UGC NET",
+    "category": "NTA",
+    "conducting_body": "National Testing Agency (NTA)",
+    "summary_en": "National eligibility test for Junior Research Fellowship, Assistant Professor & PhD admission.",
+    "summary_hi": "JRF, असिस्टेंट प्रोफेसर और PhD प्रवेश हेतु राष्ट्रीय पात्रता परीक्षा।",
+    "eligibility_en": "Master degree with 55% marks (50% reserved categories) or 4-year UG.",
+    "eligibility_hi": "55% अंकों सहित स्नातकोत्तर या 4-वर्षीय स्नातक।",
+    "official_url": "https://ugcnet.nta.nic.in/",
+    "preset_slug": "neet-ug-photo",
+    "photo_preset_slug": "neet-ug-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Passport Photo",
+        "doc_hi": "पासपोर्ट फोटो",
+        "size": "10–200 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "80% face coverage, white background",
+        "notes_hi": "80% चेहरा, सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "4–30 KB",
+        "dims": "JPG",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "csir-net",
+    "title_en": "CSIR UGC NET (Science & Research)",
+    "title_hi": "CSIR UGC NET (विज्ञान व अनुसंधान)",
+    "short_code": "CSIR NET",
+    "category": "NTA",
+    "conducting_body": "National Testing Agency (NTA)",
+    "summary_en": "National exam for JRF & Lectureship in Life, Chemical, Physical, Mathematical & Earth Sciences.",
+    "summary_hi": "विज्ञान विषयों में JRF और लेक्चररशिप के लिए राष्ट्रीय परीक्षा।",
+    "eligibility_en": "M.Sc / Integrated BS-MS / B.E. / B.Tech with 55% marks.",
+    "eligibility_hi": "55% अंकों सहित M.Sc / BS-MS / B.E. / B.Tech।",
+    "official_url": "https://csirnet.nta.ac.in/",
+    "preset_slug": "neet-ug-photo",
+    "photo_preset_slug": "neet-ug-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Passport Photo",
+        "doc_hi": "पासपोर्ट फोटो",
+        "size": "10–200 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "80% face coverage, white background",
+        "notes_hi": "80% चेहरा, सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "4–30 KB",
+        "dims": "JPG",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "ctet",
+    "title_en": "CTET (Central Teacher Eligibility Test)",
+    "title_hi": "CTET (केंद्रीय शिक्षक पात्रता परीक्षा)",
+    "short_code": "CTET",
+    "category": "NTA",
+    "conducting_body": "CBSE",
+    "summary_en": "National teacher eligibility exam for Primary (Classes 1–5) & Upper Primary (Classes 6–8).",
+    "summary_hi": "कक्षा 1–5 व 6–8 में शिक्षक बनने के लिए राष्ट्रीय पात्रता परीक्षा।",
+    "eligibility_en": "12th/Graduation + D.El.Ed / B.Ed as per NCTE norms.",
+    "eligibility_hi": "NCTE नियमों के अनुसार D.El.Ed / B.Ed सहित 12वीं/स्नातक।",
+    "official_url": "https://ctet.nic.in/",
+    "preset_slug": "neet-ug-photo",
+    "photo_preset_slug": "neet-ug-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Passport Photo",
+        "doc_hi": "पासपोर्ट फोटो",
+        "size": "10–200 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "80% face coverage, white background",
+        "notes_hi": "80% चेहरा, सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "4–30 KB",
+        "dims": "JPG",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "gate",
+    "title_en": "GATE (Graduate Aptitude Test in Engineering)",
+    "title_hi": "GATE (इंजीनियरिंग स्नातक अभिरुचि परीक्षा)",
+    "short_code": "GATE",
+    "category": "NTA",
+    "conducting_body": "IIT / IISc",
+    "summary_en": "National exam for M.Tech/PhD admissions and PSU officer recruitments (ONGC, IOCL, NTPC, BHEL).",
+    "summary_hi": "M.Tech/PhD प्रवेश और ONGC, IOCL, NTPC व BHEL जैसी PSU भर्ती हेतु परीक्षा।",
+    "eligibility_en": "3rd year or completed UG degree in Engineering/Technology/Science/Arts.",
+    "eligibility_hi": "इंजीनियरिंग/विज्ञान/कला स्नातक के तृतीय वर्ष या उत्तीर्ण छात्र।",
+    "official_url": "https://www.india.gov.in/",
+    "preset_slug": "neet-ug-photo",
+    "photo_preset_slug": "neet-ug-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Passport Photo",
+        "doc_hi": "पासपोर्ट फोटो",
+        "size": "10–200 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "80% face coverage, white background",
+        "notes_hi": "80% चेहरा, सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "4–30 KB",
+        "dims": "JPG",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "uppsc-pcs",
+    "title_en": "UPPSC PCS (UP Combined State Services)",
+    "title_hi": "UPPSC PCS (यूपी राज्य सेवा परीक्षा)",
+    "short_code": "UPPCS",
+    "category": "State",
+    "conducting_body": "Uttar Pradesh Public Service Commission",
+    "summary_en": "Uttar Pradesh premier civil services exam for SDM, DSP, BDO & Group A/B officer posts.",
+    "summary_hi": "उत्तर प्रदेश में SDM, DSP व BDO जैसे वरिष्ठ प्रशासनिक पदों की भर्ती।",
+    "eligibility_en": "Bachelor degree in any discipline. Age 21–40 years.",
+    "eligibility_hi": "किसी भी विषय में स्नातक। आयु 21–40 वर्ष।",
+    "official_url": "https://uppsc.up.nic.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "5–20 KB",
+        "dims": "3.5 × 1.5 cm (JPG)",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "upsssc-pet",
+    "title_en": "UPSSSC PET (UP Preliminary Eligibility Test)",
+    "title_hi": "UPSSSC PET (यूपी प्रारंभिक पात्रता परीक्षा)",
+    "short_code": "UP PET",
+    "category": "State",
+    "conducting_body": "UPSSSC",
+    "summary_en": "Mandatory qualifying exam for UP Group C recruitments like Lekhpal, VDO & Junior Assistant.",
+    "summary_hi": "यूपी लेखपाल, VDO व जूनियर असिस्टेंट जैसी ग्रुप C भर्तियों हेतु अनिवार्य परीक्षा।",
+    "eligibility_en": "10th Pass (High School) or higher. Age 18–40 years.",
+    "eligibility_hi": "10वीं पास या उच्चतर। आयु 18–40 वर्ष।",
+    "official_url": "https://upsssc.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "5–20 KB",
+        "dims": "3.5 × 1.5 cm (JPG)",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "bpsc-cce",
+    "title_en": "BPSC CCE (Bihar Combined Competitive Exam)",
+    "title_hi": "BPSC CCE (बिहार संयुक्त प्रतियोगी परीक्षा)",
+    "short_code": "BPSC CCE",
+    "category": "State",
+    "conducting_body": "Bihar Public Service Commission",
+    "summary_en": "Bihar state civil services recruitment for SDM, DSP, Revenue Officer & Block Officers.",
+    "summary_hi": "बिहार में SDM, DSP और राजस्व अधिकारी पदों के लिए राज्य स्तरीय परीक्षा।",
+    "eligibility_en": "Graduation in any discipline. Age 20/21/22–37 years (general male).",
+    "eligibility_hi": "किसी भी विषय में स्नातक। आयु 20–37 वर्ष (सामान्य पुरुष)।",
+    "official_url": "https://www.bpsc.bih.nic.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "5–20 KB",
+        "dims": "3.5 × 1.5 cm (JPG)",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "bssc-inter-level",
+    "title_en": "BSSC Inter Level (12th Pass Bihar)",
+    "title_hi": "BSSC इंटर लेवल (बिहार 12वीं पास)",
+    "short_code": "BSSC Inter",
+    "category": "State",
+    "conducting_body": "Bihar Staff Selection Commission",
+    "summary_en": "Major Bihar recruitment for Revenue Employee, Panchayat Secretary & LDC clerk posts.",
+    "summary_hi": "बिहार में राजस्व कर्मचारी, पंचायत सचिव और क्लर्क पदों की भर्ती।",
+    "eligibility_en": "12th Pass (Intermediate) from a recognized board. Age 18–37 years.",
+    "eligibility_hi": "मान्यता प्राप्त बोर्ड से 12वीं पास। आयु 18–37 वर्ष।",
+    "official_url": "https://bssc.bihar.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "5–20 KB",
+        "dims": "3.5 × 1.5 cm (JPG)",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "mppsc-sse",
+    "title_en": "MPPSC State Service Exam (SSE)",
+    "title_hi": "MPPSC राज्य सेवा परीक्षा",
+    "short_code": "MPPSC SSE",
+    "category": "State",
+    "conducting_body": "Madhya Pradesh Public Service Commission",
+    "summary_en": "Madhya Pradesh recruitment for Deputy Collector, DSP & state administrative services.",
+    "summary_hi": "मध्य प्रदेश में डिप्टी कलेक्टर, DSP और प्रशासनिक पदों की भर्ती।",
+    "eligibility_en": "Bachelor degree in any discipline. Age 21–40 years.",
+    "eligibility_hi": "किसी भी विषय में स्नातक। आयु 21–40 वर्ष।",
+    "official_url": "https://mppsc.mp.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "5–20 KB",
+        "dims": "3.5 × 1.5 cm (JPG)",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "rpsc-ras",
+    "title_en": "RPSC RAS / RTS (Rajasthan State Services)",
+    "title_hi": "RPSC RAS / RTS (राजस्थान प्रशासनिक सेवा)",
+    "short_code": "RPSC RAS",
+    "category": "State",
+    "conducting_body": "Rajasthan Public Service Commission",
+    "summary_en": "Premier Rajasthan exam for RAS, RPS, Accounts & Tehsildar state services.",
+    "summary_hi": "राजस्थान में RAS, RPS व तहसीलदार सेवाओं के लिए सर्वोच्च राज्य परीक्षा।",
+    "eligibility_en": "Graduation in any discipline. Age 21–40 years.",
+    "eligibility_hi": "किसी भी विषय में स्नातक। आयु 21–40 वर्ष।",
+    "official_url": "https://rpsc.rajasthan.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "5–20 KB",
+        "dims": "3.5 × 1.5 cm (JPG)",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "mpsc-rajyaseva",
+    "title_en": "MPSC Rajyaseva (Maharashtra State Services)",
+    "title_hi": "MPSC राज्यसेवा (महाराष्ट्र राज्य सेवा)",
+    "short_code": "MPSC",
+    "category": "State",
+    "conducting_body": "Maharashtra Public Service Commission",
+    "summary_en": "Maharashtra civil services exam for Deputy Collector, DySP & Class I/II state officers.",
+    "summary_hi": "महाराष्ट्र में उपजिलाधिकारी, DySP व राज्य अधिकारी पदों की भर्ती।",
+    "eligibility_en": "Graduation + Marathi language proficiency. Age 19–38 years.",
+    "eligibility_hi": "स्नातक व मराठी भाषा ज्ञान। आयु 19–38 वर्ष।",
+    "official_url": "https://mpsc.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "5–20 KB",
+        "dims": "3.5 × 1.5 cm (JPG)",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "wbpsc-wbcs",
+    "title_en": "WBCS (West Bengal Civil Service)",
+    "title_hi": "WBCS (पश्चिम बंगाल सिविल सेवा)",
+    "short_code": "WBCS",
+    "category": "State",
+    "conducting_body": "West Bengal Public Service Commission",
+    "summary_en": "West Bengal state administrative exam across Group A, B, C & D executive services.",
+    "summary_hi": "पश्चिम बंगाल में ग्रुप A, B, C और D प्रशासनिक सेवा परीक्षा।",
+    "eligibility_en": "Graduation + Bengali/Nepali read, write & speak proficiency.",
+    "eligibility_hi": "स्नातक व बंगाली/नेपाली भाषा ज्ञान।",
+    "official_url": "https://psc.wb.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "5–20 KB",
+        "dims": "3.5 × 1.5 cm (JPG)",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "tnpsc-group-4",
+    "title_en": "TNPSC Group 4 (VAO, Typist, Junior Assistant)",
+    "title_hi": "TNPSC ग्रुप 4 (VAO, टाइपिस्ट, जूनियर असिस्टेंट)",
+    "short_code": "TNPSC G4",
+    "category": "State",
+    "conducting_body": "Tamil Nadu Public Service Commission",
+    "summary_en": "Large Tamil Nadu state recruitment for Village Administrative Officer & clerical posts.",
+    "summary_hi": "तमिलनाडु में VAO, टाइपिस्ट और जूनियर असिस्टेंट पदों की बड़ी भर्ती।",
+    "eligibility_en": "10th Pass (SSLC) + Tamil language knowledge.",
+    "eligibility_hi": "10वीं पास (SSLC) व तमिल भाषा ज्ञान।",
+    "official_url": "https://www.tnpsc.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "5–20 KB",
+        "dims": "3.5 × 1.5 cm (JPG)",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
+    ]
+  },
+  {
+    "slug": "hssc-cet",
+    "title_en": "HSSC CET (Haryana Common Eligibility Test)",
+    "title_hi": "HSSC CET (हरियाणा सामान्य पात्रता परीक्षा)",
+    "short_code": "HSSC CET",
+    "category": "State",
+    "conducting_body": "Haryana Staff Selection Commission",
+    "summary_en": "Unified qualifying test for Haryana Group C & Group D government vacancies.",
+    "summary_hi": "हरियाणा में ग्रुप C व ग्रुप D सरकारी भर्तियों के लिए एकीकृत परीक्षा।",
+    "eligibility_en": "10th (Group D) or 12th/Graduate (Group C). Age 18–42 years.",
+    "eligibility_hi": "10वीं (ग्रुप D) या 12वीं/स्नातक (ग्रुप C)। आयु 18–42 वर्ष।",
+    "official_url": "https://hssc.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      {
+        "doc_en": "Photograph",
+        "doc_hi": "फोटो",
+        "size": "20–50 KB",
+        "dims": "3.5 × 4.5 cm (JPG)",
+        "notes_en": "Light/white background",
+        "notes_hi": "हल्का/सफेद बैकग्राउंड"
+      },
+      {
+        "doc_en": "Signature",
+        "doc_hi": "हस्ताक्षर",
+        "size": "5–20 KB",
+        "dims": "3.5 × 1.5 cm (JPG)",
+        "notes_en": "Black ink on white paper",
+        "notes_hi": "सफेद कागज़ पर काली स्याही"
+      }
     ]
   }
 ]

@@ -22,8 +22,8 @@ export const HTTP_CONFIG = {
 };
 
 export const PIPELINE_LIMITS = {
-  maxNewJobsPerRun: 12,
-  maxTotalJobs: 50,
+  maxNewJobsPerRun: 60,
+  maxTotalJobs: 1500,
   closingSoonDays: 7,
   minValidTitleLength: 10,
 };

@@ -1,62 +1,98 @@
 {
-  "started_at": "2026-12-31T07:10:54.102Z",
-  "finished_at": "2026-12-31T07:11:43.020Z",
+  "started_at": "2026-12-31T07:28:34.330Z",
+  "finished_at": "2026-12-31T07:29:15.006Z",
   "overall_status": "partial",
   "dry_run": false,
   "pipelines": {
     "jobs": {
       "pipeline": "jobs",
-      "status": "partial",
+      "status": "ok",
       "sources_checked": 4,
-      "sources_failed": 1,
+      "sources_failed": 0,
       "fetched": 85,
-      "added": 12,
+      "added": 56,
       "updated": 0,
       "closed": 0,
       "skipped_invalid": 0,
-      "errors": [
-        "indgovtjobs-table: HTTP 429"
-      ],
-      "total": 32,
-      "duration_ms": 3582
+      "errors": [],
+      "total": 88,
+      "duration_ms": 7049
     },
     "exams": {
       "pipeline": "exams",
       "status": "partial",
-      "checked": 6,
-      "verified": 3,
-      "unreachable": 3,
+      "checked": 52,
+      "verified": 42,
+      "unreachable": 10,
       "updated": 0,
       "errors": [
-        "ssc-cgl (https://ssc.gov.in/): This operation was aborted",
-        "rrb-ntpc (https://www.rrbapply.gov.in/): HTTP 404",
-        "neet-ug (https://exams.nta.ac.in/NEET/): HTTP 404"
+        "neet-ug (https://exams.nta.ac.in/NEET/): HTTP 404",
+        "sbi-po (https://sbi.co.in/web/careers): HTTP 404",
+        "sbi-clerk (https://sbi.co.in/web/careers): HTTP 404",
+        "jee-main (https://jeemain.nta.nic.in/): HTTP 403",
+        "ugc-net (https://ugcnet.nta.nic.in/): HTTP 403",
+        "upsssc-pet (https://upsssc.gov.in/): fetch failed",
+        "bpsc-cce (https://www.bpsc.bih.nic.in/): This operation was aborted",
+        "bssc-inter-level (https://bssc.bihar.gov.in/): fetch failed",
+        "mppsc-sse (https://mppsc.mp.gov.in/): fetch failed",
+        "wbpsc-wbcs (https://psc.wb.gov.in/): fetch failed"
       ],
-      "total": 6,
-      "duration_ms": 30110
+      "signatures": {
+        "ibps-po": "s CRP-PO/MTs-XVI Posted on 24 Dec, 2026 Corrigendum dated 24 | -XVI CRP-SPL-XVI Posted on 24 Dec, 2026 Corrigendum dated 24 | V CRP-PO/MTs-XVI Posted on 01 Jul, 2026 Notification for Common Recruitment Process for CRP- PO/MTs-",
+        "state-police-psc": "Updates --> TOP NOTICES / शीर्ष सूचनाएं Notice/Release (17-12-2026) उत्तर प्रदेश पुलिस उपनिरीक्षक (ग | Notice/Release (17-12-2026) मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्ड | Notice/Release (17-12-2026) मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्ड",
+        "ibps-clerk": "s CRP-PO/MTs-XVI Posted on 24 Dec, 2026 Corrigendum dated 24 | -XVI CRP-SPL-XVI Posted on 24 Dec, 2026 Corrigendum dated 24 | V CRP-PO/MTs-XVI Posted on 01 Jul, 2026 Notification for Common Recruitment Process for CRP- PO/MTs-",
+        "ibps-so": "s CRP-PO/MTs-XVI Posted on 24 Dec, 2026 Corrigendum dated 24 | -XVI CRP-SPL-XVI Posted on 24 Dec, 2026 Corrigendum dated 24 | V CRP-PO/MTs-XVI Posted on 01 Jul, 2026 Notification for Common Recruitment Process for CRP- PO/MTs-",
+        "ibps-rrb-po": "s CRP-PO/MTs-XVI Posted on 24 Dec, 2026 Corrigendum dated 24 | -XVI CRP-SPL-XVI Posted on 24 Dec, 2026 Corrigendum dated 24 | V CRP-PO/MTs-XVI Posted on 01 Jul, 2026 Notification for Common Recruitment Process for CRP- PO/MTs-",
+        "ibps-rrb-clerk": "s CRP-PO/MTs-XVI Posted on 24 Dec, 2026 Corrigendum dated 24 | -XVI CRP-SPL-XVI Posted on 24 Dec, 2026 Corrigendum dated 24 | V CRP-PO/MTs-XVI Posted on 01 Jul, 2026 Notification for Common Recruitment Process for CRP- PO/MTs-",
+        "cuet-ug": "S Score Card for CUET(UG) – 2026 Public Notice News & Events Public Notice List of toppers of CUET ( | Activity Score Card for CUET(UG) – 2026 Admit Card for CUET(UG) – 2026 Confirmation Page for CUET (U",
+        "csir-net": "ard (Click Here) Click here to Download Admit Card Click here to City Intimation --> Joint CSIR-UGC  | e is live Joint CSIR-UGC NET JUNE-2025: Admit Card is live Joint CSIR-UGC NET JUNE-2025: City Intima | e --> Joint CSIR-UGC NET DECEMBER-2024: Admit Card is live --> Joint CSIR-UGC NET JUNE-2024: Certifi",
+        "ctet": "AQ Archive Contact Us Close LATEST NEWS Admit Card: CTET Dec-2026 (link2) Admit Card: CTET Dec-2026  | , 2026 PUBLIC NOTICE: Exam Dates for 22nd edition of CTET PUBLIC NOTICE: CTET SEP-2026 CORRECTION WI | 2026) Public Notice: re opening of Online Applications for the 22nd Edition of CTET PUBLIC NOTICE:",
+        "uppsc-pcs": "General Notice - Corrigendum Visible upto : 24/01/2027 2 | RESULT OF ADVT | NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT",
+        "tnpsc-group-4": "ces Examination-IV (Group IV Services) (Notification No | nglish version இணையவழியில் விண்ணப்பிக்க Apply online -->",
+        "hssc-cet": "Apply for CET Group D-05/2026 Apply for Advt no | s E-Citizen Right to Information Public Notice Citizen Charter Notifications FAQ’s Tenders Previous  | pply for CET Group D-05/2026 Apply for Advt no"
+      },
+      "total": 52,
+      "duration_ms": 28450
     },
     "schemes": {
       "pipeline": "schemes",
       "status": "partial",
-      "checked": 8,
-      "verified": 1,
-      "unreachable": 7,
+      "checked": 49,
+      "verified": 38,
+      "unreachable": 11,
       "updated": 0,
       "errors": [
-        "pmmy-mudra-loan (https://www.jansamarth.in/): HTTP 403",
         "pmegp-loan (https://www.kviconline.gov.in/pmegpeportal/): fetch failed",
-        "pm-vidyalaxmi-education-loan (https://pmvidyalaxmi.co.in/): This operation was aborted",
-        "pm-surya-ghar (https://pmsuryaghar.gov.in/): HTTP 403",
-        "ayushman-vay-vandana (https://beneficiary.nha.gov.in/): HTTP 403",
-        "nsp-scholarships (https://scholarships.gov.in/): HTTP 404",
-        "pm-vishwakarma (https://pmvishwakarma.gov.in/): This operation was aborted"
+        "pm-kisan (https://pmkisan.gov.in/): fetch failed",
+        "enam-mandi (https://www.enam.gov.in/): fetch failed",
+        "stand-up-india (https://www.standupmitra.in/): This operation was aborted",
+        "pm-apy-pension (https://www.npscra.nsdl.co.in/): fetch failed",
+        "pmjjby-life (https://jansuraksha.gov.in/): fetch failed",
+        "pmsby-accident (https://jansuraksha.gov.in/): fetch failed",
+        "aicte-pragati-girls (https://www.aicte-india.org/): fetch failed",
+        "aicte-saksham (https://www.aicte-india.org/): fetch failed",
+        "pmay-gramin (https://pmayg.nic.in/): fetch failed",
+        "svamitva-property-card (https://svamitva.nic.in/): fetch failed"
       ],
-      "total": 8,
-      "duration_ms": 48869
+      "signatures": {
+        "pm-vidyalaxmi-education-loan": "IMPORTANT NOTICE: Interest subvention claim submission window for FY 2025-26 for PM-USP-CSIS & P",
+        "pmay-u-2": "ikaar Angikaar National Report Angikaar guideline Presentation Flowchart National Training workshop  | ore &rarr; &lsaquo; &rsaquo; --> Public Notice (Click to View)",
+        "pm-vishwakarma": "; Scheme Objectives PM Vishwakarma is a new scheme and envisages to provide end-to-end holistic supp",
+        "pm-kmy-pension": "Home Bank Charges PM-SYM Indian Bank Circular PM-SYM Charges Process Flows Donate Process Flow Exit ",
+        "pm-svanidhi": "Click To View State Notification Check your Survey Status You can check your survey status whether y",
+        "cgtmse-guarantee": "अधिकतम सीमा बढ़ाकर ₹10 करोड़ की गई View circular: Ceiling of guarantee coverage increased to ₹10 cro | 37% प्रति वर्ष किया गया View circular: Reduced the guarantee fee to a minimum level of 0 | s महिला उद्यमियों के लिए विशेष लाभ View circular: Special Benefits to Women Entrepreneurs - परिपत्र ",
+        "sukanya-samriddhi": "ranch Post Offices (opens in a new tab) Guideline POSB CBS Manual, 2026 Part-II (opens in a new tab)",
+        "amrut-home-loan": "ikaar Angikaar National Report Angikaar guideline Presentation Flowchart National Training workshop  | ore &rarr; &lsaquo; &rsaquo; --> Public Notice (Click to View)",
+        "pm-matru-vandana": "2026 What’s New Download Mission Shakti Guideline Mobile App for Field Functionary (AWW/ASHA) is ava",
+        "fame-pm-edrive-ev": "cement (PM E-DRIVE) Scheme vide Gazette notification S | 11,900 crore vide Gazette Notification S",
+        "biogas-gobar-dhan": "Portal for Biogas Plants Home important-circular\">Important Circular --> About Us benefits\">Benefits | lkpackaged FOMLFOMPROM under MDA scheme New Scheme guidelines for development of pipeline infrastruc | allowed beyond March 2024 New Bulk Sale Notification Phase -II New Pipeline Connectivity Scheme - Mo"
+      },
+      "total": 49,
+      "duration_ms": 40571
     }
   },
   "build": {
-    "ran": true,
-    "ok": true
+    "ran": false,
+    "ok": null
   }
 }
