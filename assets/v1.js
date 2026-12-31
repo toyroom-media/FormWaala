@@ -165,11 +165,29 @@
     window.showToast(next === 'hi' ? 'भाषा हिंदी में बदल गई' : 'Switched to English');
   };
 
+  /* Lazy-load search-index.js (329 KB) only when user actually focuses search */
+  var _searchIndexLoading = null;
+  function ensureSearchIndex(cb) {
+    if (Array.isArray(window.FW_SEARCH_INDEX)) { cb(); return; }
+    if (_searchIndexLoading) { _searchIndexLoading.push(cb); return; }
+    _searchIndexLoading = [cb];
+    var s = document.createElement('script');
+    s.src = '/assets/search-index.js';
+    s.async = true;
+    s.onload = function () {
+      var queue = _searchIndexLoading || [];
+      _searchIndexLoading = null;
+      queue.forEach(function (fn) { fn(); });
+    };
+    s.onerror = function () { _searchIndexLoading = null; };
+    document.head.appendChild(s);
+  }
+
   /* Accessible Universal Search Combobox (Keyboard ArrowUp/Down/Enter/Escape) */
   function initGlobalSearch() {
     var input = document.getElementById('fw-global-search');
     var results = document.getElementById('fw-search-results');
-    if (!input || !results || !Array.isArray(window.FW_SEARCH_INDEX)) return;
+    if (!input || !results) return;
     var activeIdx = -1;
     var currentMatches = [];
 
@@ -221,8 +239,15 @@
       input.setAttribute('aria-expanded', 'true');
     }
 
-    input.addEventListener('input', function () { render(input.value); });
-    input.addEventListener('focus', function () { if (input.value.trim()) render(input.value); });
+    input.addEventListener('input', function () {
+      var val = input.value;
+      ensureSearchIndex(function () { render(val); });
+    });
+    input.addEventListener('focus', function () {
+      ensureSearchIndex(function () {
+        if (input.value.trim()) render(input.value);
+      });
+    });
     input.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { close(); return; }
       if (!currentMatches.length) return;

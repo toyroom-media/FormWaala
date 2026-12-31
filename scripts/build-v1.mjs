@@ -176,7 +176,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/styles.css?v=20261231f" />
+  <link rel="stylesheet" href="/assets/styles.css?v=20261231g" />
   <script>try{if(localStorage.getItem('fw-theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}</script>
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -278,9 +278,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   </dialog>
 
   <div id="toast" role="status" aria-live="polite" class="fixed bottom-20 md:bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-xl"></div>
-  <script src="/assets/data.js"></script>
-  <script src="/assets/search-index.js"></script>
-  <script src="/assets/v1.js?v=20261231f"></script>
+  <script src="/assets/data.js" defer></script>
+  <script src="/assets/v1.js?v=20261231g" defer></script>
   ${extraScripts}
 </body>
 </html>`;
@@ -730,16 +729,16 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     </section>
     <div class="fw-grid-3">
       ${EXAMS.map(
-        e => `<a href="/exams/${e.slug}/" data-filter-item data-fgroup="${esc(e.category)}" data-fselect="${esc(e.sub_category || e.category)}" data-fsearch="${esc(`${e.title_en} ${e.title_hi} ${e.short_code} ${e.category} ${e.sub_category || ''} ${e.state || ''} ${e.conducting_body}`)}" class="fw-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.75rem;">
-          <div style="display:flex;flex-direction:column;gap:0.45rem;">
-            <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
-              <span class="fw-badge fw-badge-blue" style="width:fit-content;">${esc(e.sub_category || e.category)}</span>
+        e => `<a href="/exams/${e.slug}/" data-filter-item data-fgroup="${esc(e.category)}" data-fselect="${esc(e.sub_category || e.category)}" data-fsearch="${esc(`${e.title_en} ${e.title_hi} ${e.short_code} ${e.category} ${e.sub_category || ''} ${e.state || ''} ${e.conducting_body}`)}" class="fw-card fw-card-hub">
+          <div class="fw-card-stack">
+            <div class="fw-meta-row">
+              <span class="fw-badge fw-badge-blue">${esc(e.sub_category || e.category)}</span>
               ${e.state && e.state !== 'All India' && e.state !== 'State' ? `<span class="fw-badge fw-badge-slate">${esc(e.state)}</span>` : ''}
             </div>
-            <h2 style="font-size:1rem;font-weight:700;color:#0f172a;line-height:1.35;" data-en="${esc(e.title_en)}" data-hi="${esc(e.title_hi)}">${esc(e.title_en)}</h2>
-            <p style="font-size:0.8125rem;color:#475569;" data-en="${esc(e.summary_en)}" data-hi="${esc(e.summary_hi)}">${esc(e.summary_en)}</p>
+            <h2 class="fw-card-title" data-en="${esc(e.title_en)}" data-hi="${esc(e.title_hi)}">${esc(e.title_en)}</h2>
+            <p class="fw-card-desc" data-en="${esc(e.summary_en)}" data-hi="${esc(e.summary_hi)}">${esc(e.summary_en)}</p>
           </div>
-          <span class="fw-link" style="font-size:0.8125rem;" data-en="Specs & Tool →" data-hi="नियम व टूल →">Specs &amp; Tool →</span>
+          <span class="fw-link" style="font-size:0.8125rem;">Specs &amp; Tool →</span>
         </a>`
       ).join('')}
     </div>
@@ -1217,19 +1216,19 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 
     <div class="fw-grid-2">
       ${SCHEMES.map(
-        sc => `<a href="/schemes/${sc.slug}/" data-filter-item data-fkind="${sc.kind}" data-fgroup="${esc(sc.sector)}" data-fselect="${esc(sc.state || 'All India')}" data-fsearch="${esc(`${sc.title_en} ${sc.title_hi} ${sc.sector} ${sc.state || ''} ${sc.level || ''} ${sc.category || ''} ${sc.kind} ${sc.summary_en}`)}" class="fw-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.75rem;">
-          <div style="display:flex;flex-direction:column;gap:0.45rem;">
-            <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
-              <span class="fw-badge ${sc.kind === 'loan' ? 'fw-badge-blue' : 'fw-badge-green'}" data-en="${sc.kind === 'loan' ? 'Govt Loan' : 'Scheme'}" data-hi="${sc.kind === 'loan' ? 'सरकारी लोन' : 'योजना'}">${sc.kind === 'loan' ? 'Govt Loan' : 'Scheme'}</span>
+        sc => `<a href="/schemes/${sc.slug}/" data-filter-item data-fkind="${sc.kind}" data-fgroup="${esc(sc.sector)}" data-fselect="${esc(sc.state || 'All India')}" data-fsearch="${esc(`${sc.title_en} ${sc.title_hi} ${sc.sector} ${sc.state || ''} ${sc.level || ''} ${sc.category || ''} ${sc.kind} ${sc.summary_en}`)}" class="fw-card fw-card-hub">
+          <div class="fw-card-stack">
+            <div class="fw-meta-row">
+              <span class="fw-badge ${sc.kind === 'loan' ? 'fw-badge-blue' : 'fw-badge-green'}">${sc.kind === 'loan' ? 'Govt Loan' : 'Scheme'}</span>
               <span class="fw-badge fw-badge-slate">${esc(sc.state && sc.state !== 'All India' ? sc.state : 'Central')}</span>
               ${sc.category ? `<span class="fw-badge fw-badge-slate">${esc(sc.category)}</span>` : ''}
             </div>
-            <h2 style="font-size:1.0625rem;font-weight:700;color:#0f172a;line-height:1.35;" data-en="${esc(sc.title_en)}" data-hi="${esc(sc.title_hi)}">${esc(sc.title_en)}</h2>
-            <p style="font-size:0.875rem;color:#475569;" data-en="${esc(sc.summary_en)}" data-hi="${esc(sc.summary_hi)}">${esc(sc.summary_en)}</p>
+            <h2 class="fw-card-title" data-en="${esc(sc.title_en)}" data-hi="${esc(sc.title_hi)}">${esc(sc.title_en)}</h2>
+            <p class="fw-card-desc" data-en="${esc(sc.summary_en)}" data-hi="${esc(sc.summary_hi)}">${esc(sc.summary_en)}</p>
           </div>
-          <div style="display:flex;align-items:center;justify-content:space-between;font-size:0.8125rem;padding-top:0.5rem;border-top:1px solid #f1f5f9;">
-            <span class="fw-link" data-en="Eligibility & Docs →" data-hi="पात्रता व दस्तावेज़ →">Eligibility &amp; Docs →</span>
-            <span style="color:#475569;"><span data-en="Verified:" data-hi="सत्यापित:">Verified:</span> ${esc(fmtDate(sc.last_verified))}</span>
+          <div class="fw-card-foot">
+            <span class="fw-link">Eligibility &amp; Docs →</span>
+            <span>${esc(fmtDate(sc.last_verified))}</span>
           </div>
         </a>`
       ).join('')}

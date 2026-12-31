@@ -437,10 +437,48 @@ html[lang="hi"] .fw-chip { padding-top: 0.625rem; padding-bottom: 0.625rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
-  }
+  .fw-search-wrap::before { animation: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* Reusable token-backed hub & card layout classes (replaces repeated inline hex styles) */
+.fw-card-hub {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.fw-card-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.fw-meta-row {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.fw-card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--fw-text-primary);
+  line-height: 1.35;
+}
+.fw-card-desc {
+  font-size: 0.875rem;
+  color: var(--fw-text-secondary);
+  line-height: 1.45;
+}
+.fw-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--fw-text-secondary);
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--fw-border);
 }
 
 /* Impeccable Harden: Overflow, Long Text, Focus Rings & Mobile Input Zoom Safety */
