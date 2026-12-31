@@ -3,7 +3,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const ROOT = process.cwd();
-const SITE_URL = (process.env.SITE_URL || 'https://formwaala.pages.dev').replace(/\/+$/, '');
+const SITE_URL = (process.env.SITE_URL || 'https://formwaala.com').replace(/\/+$/, '');
 const BRAND_SAME_AS = ['https://github.com/toyroom-media/FormWaala'];
 
 // Load typed JSON seed data from /src/data/
@@ -1448,7 +1448,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 
       <section id="contact" class="fw-card">
         <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="Contact & Corrections" data-hi="संपर्क व सुधार">Contact &amp; Corrections</h2>
-        <p style="font-size:0.9375rem;color:#334155;" data-en="Found an outdated date, broken official link, or exam spec change? Write to support@formwaala.pages.dev. FormWaala never asks users for fees, OTPs, or personal documents." data-hi="यदि कोई तिथि, आधिकारिक लिंक या परीक्षा नियम बदला हो, तो support@formwaala.pages.dev पर लिखें। FormWaala कभी भी शुल्क, OTP या व्यक्तिगत दस्तावेज़ नहीं मांगता।">Found an outdated date, broken official link, or exam spec change? Write to <a href="mailto:support@formwaala.pages.dev" class="fw-link">support@formwaala.pages.dev</a>. FormWaala never asks users for fees, OTPs, or personal documents.</p>
+        <p style="font-size:0.9375rem;color:#334155;" data-en="Found an outdated date, broken official link, or exam spec change? Write to support@formwaala.com. FormWaala never asks users for fees, OTPs, or personal documents." data-hi="यदि कोई तिथि, आधिकारिक लिंक या परीक्षा नियम बदला हो, तो support@formwaala.com पर लिखें। FormWaala कभी भी शुल्क, OTP या व्यक्तिगत दस्तावेज़ नहीं मांगता।">Found an outdated date, broken official link, or exam spec change? Write to <a href="mailto:support@formwaala.com" class="fw-link">support@formwaala.com</a>. FormWaala never asks users for fees, OTPs, or personal documents.</p>
       </section>
     </div>
   `;

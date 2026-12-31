@@ -272,7 +272,7 @@ export async function renderToolSsrResponse(
   if (!tool) return context.next();
 
   const { env, request } = context;
-  const siteUrl = (env.SITE_URL || 'https://formwaala.pages.dev').replace(/\/+$/, '');
+  const siteUrl = (env.SITE_URL || 'https://formwaala.com').replace(/\/+$/, '');
   const enUrl = `${siteUrl}/${tool.id}/`;
   const hiUrl = `${siteUrl}/hi/${tool.id}/`;
   const canonical = lang === 'hi' ? hiUrl : enUrl;
@@ -396,7 +396,7 @@ export async function renderToolSsrResponse(
     })
     .on('#active-tool-url', {
       element(el) {
-        el.setInnerContent(`formwaala.pages.dev/${lang === 'hi' ? 'hi/' : ''}${escAttr(tool.id)}/`);
+        el.setInnerContent(`formwaala.com/${lang === 'hi' ? 'hi/' : ''}${escAttr(tool.id)}/`);
       },
     })
     .transform(assetRes);

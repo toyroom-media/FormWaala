@@ -18,7 +18,7 @@ export const HTTP_CONFIG = {
   retries: 2,
   retryDelayMs: 800,
   userAgent:
-    'FormWaalaBot/1.0 (+https://formwaala.pages.dev/trust/; civic utility data sync)',
+    'FormWaalaBot/1.0 (+https://formwaala.com/trust/; civic utility data sync)',
 };
 
 export const PIPELINE_LIMITS = {

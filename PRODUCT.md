@@ -18,7 +18,7 @@ FormWaala gives Indian users 30 everyday form, document, PDF, and small-business
 
 ## Operating Context
 - High-urgency form-filling sessions on mobile data or slow networks where portal deadlines drive repeat usage.
-- Static client-side web delivery (`https://formwaala.pages.dev/`) using deferred/lazy-loaded browser engines (`jspdf`, `qrcodejs`, `pdf-lib`, `pdf.js`, `tesseract.js`, `jsQR`, `JsBarcode`).
+- Static client-side web delivery (`https://formwaala.com/`) using deferred/lazy-loaded browser engines (`jspdf`, `qrcodejs`, `pdf-lib`, `pdf.js`, `tesseract.js`, `jsQR`, `JsBarcode`).
 - Local browser persistence only (`localStorage`) for language, theme, recent exports history (last 20), plan state, tool switches, and feedback.
 - Monetization model: Free tier with banner/interstitial ads and contextual affiliate slots + ₹29 / 7-day Exam Pass + ₹299/yr Annual Pro + rewarded ad HD/no-watermark unlock.
 
@@ -26,11 +26,11 @@ FormWaala gives Indian users 30 everyday form, document, PDF, and small-business
 - 30 tools grouped evenly across 3 categories: Job Seekers (10), Students (10), Shopkeepers (10), each structured as a universal 3-step workspace with live preview, How-To guide, and 4 FAQs.
 - Template packs built in: 20 poster templates (1080×1080), 10 visiting card templates, and 5 ATS-friendly resume templates.
 - Client-only constraints: no server-side uploads, no user accounts, no auto-debit subscriptions; admin panel, push notifications, and plan activation currently run in local demo mode.
-- Known repository gaps: `assets/styles.css` and `manifest.json` are referenced in `index.html` but missing from the workspace; copy in `index.html` / `assets/` still uses `FormWala` and `formwala.in` in places instead of `FormWaala` / `formwaala.pages.dev`.
+- Known repository gaps: `assets/styles.css` and `manifest.json` are referenced in `index.html` but missing from the workspace; copy in `index.html` / `assets/` still uses `FormWala` and `formwala.in` in places instead of `FormWaala` / `formwaala.com`.
 
 ## Brand Commitments
 - **Canonical name**: FormWaala (binding — replaces `FormWala` in existing code/copy).
-- **Canonical domain**: `https://formwaala.pages.dev/` (binding — replaces `formwala.in`).
+- **Canonical domain**: `https://formwaala.com/` (binding — replaces `formwala.in`).
 - **Tagline**: 30 Tools • 1 Platform • 30 Seconds (Hindi default: `30 टूल्स • 1 प्लेटफॉर्म • 30 सेकंड`).
 - **Languages**: Bilingual English (`en`, default) and Hindi (`hi`) with one-tap switching.
 - **Default Theme**: Clean Light (`#F8FAFC` canvas, `#FFFFFF` cards, `#1D4ED8` civic blue accent) for maximum daylight readability.

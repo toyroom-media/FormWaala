@@ -10,4 +10,4 @@ database_id = "7ee1574b-5746-494c-bf0c-a12379fa4a2c"
 migrations_dir = "migrations"
 
 [vars]
-SITE_URL = "https://formwaala.pages.dev"
+SITE_URL = "https://formwaala.com"

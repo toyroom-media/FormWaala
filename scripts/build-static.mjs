@@ -3,7 +3,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const ROOT = process.cwd();
-const SITE_URL = 'https://formwaala.pages.dev';
+const SITE_URL = 'https://formwaala.com';
 
 // Load real FW_TOOLS, FW_ICON_PATHS, FW_CAT_COLORS, FW_I18N from assets/data.js
 const dataCode = fs.readFileSync(path.join(ROOT, 'assets/data.js'), 'utf8');

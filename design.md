@@ -2,7 +2,7 @@
 
 > **Document Status:** Authoritative V1.1 Specification (Documentation-Only Pass — zero application code modified)  
 > **Canonical Brand:** **FormWaala** (never `FormWala`)  
-> **Live Deployment:** `https://formwaala.pages.dev/` (target custom domain: `https://formwaala.com/`)  
+> **Live Deployment:** `https://formwaala.com/` (target custom domain: `https://formwaala.com/`)  
 > **Last Repository Audit:** 2026-12-31
 
 ---
@@ -226,12 +226,12 @@ html.dark .fw-wordmark-waala { color: #60a5fa; }
 <!-- Open Graph / WhatsApp / Telegram Preview -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="FormWaala" />
-<meta property="og:image" content="https://formwaala.pages.dev/og-default.png" />
+<meta property="og:image" content="https://formwaala.com/og-default.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="FormWaala — Indian Govt Jobs, Exams, Schemes & 30 Free On-Device Tools" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://formwaala.pages.dev/og-default.png" />
+<meta name="twitter:image" content="https://formwaala.com/og-default.png" />
 ```
 
 ---

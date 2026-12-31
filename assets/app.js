@@ -635,7 +635,7 @@ function renderToolHeaderAndSeo(toolId) {
   const d = FW_I18N[fwState.lang];
   document.getElementById('active-tool-title').textContent = tool[fwState.lang].title;
   document.getElementById('active-tool-desc').textContent = tool[fwState.lang].desc;
-  document.getElementById('active-tool-url').textContent = `${location.host || 'formwaala.pages.dev'}/${tool.id}/`;
+  document.getElementById('active-tool-url').textContent = `${location.host || 'formwaala.com'}/${tool.id}/`;
 
   // Affiliate Slot (Contextual CPA)
   const aff = document.getElementById('affiliate-slot');

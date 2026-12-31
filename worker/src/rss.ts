@@ -111,7 +111,7 @@ export async function fetchAndParseFeed(feedUrl: string, limit = 15, timeoutMs =
   try {
     const res = await fetch(feedUrl, {
       headers: {
-        'User-Agent': 'FormWaalaJobBot/1.0 (+https://formwaala.pages.dev/jobs)',
+        'User-Agent': 'FormWaalaJobBot/1.0 (+https://formwaala.com/jobs)',
         Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
       },
       signal: controller.signal,
