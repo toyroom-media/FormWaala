@@ -259,6 +259,104 @@ dialog::backdrop {
 .grid { display: grid; }
 .hidden { display: none !important; }
 
+/* V1 Launch Popup (<dialog>) */
+.fw-v1-dialog {
+  width: min(92vw, 440px);
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  background-color: #ffffff;
+  color: #0f172a;
+  padding: 1.5rem;
+  box-shadow: 0 24px 48px -12px rgba(15, 23, 42, 0.28);
+  margin: auto;
+}
+.fw-v1-dialog::backdrop {
+  background-color: rgba(15, 23, 42, 0.5);
+  backdrop-filter: blur(2px);
+}
+
+/* Dark theme overrides for FormWaala V1 civic shell */
+html.dark body.fw-v1 {
+  background-color: #0b1120;
+  color: #e2e8f0;
+}
+html.dark .fw-header,
+html.dark .fw-footer,
+html.dark .fw-mobile-nav {
+  background-color: #0f172a;
+  border-color: #1e293b;
+  color: #e2e8f0;
+}
+html.dark .fw-brand,
+html.dark .fw-h1,
+html.dark .fw-h2,
+html.dark .fw-card h2,
+html.dark .fw-card h3,
+html.dark .fw-table td strong {
+  color: #f8fafc !important;
+}
+html.dark .fw-sub,
+html.dark .fw-nav-link,
+html.dark .fw-mnav-link,
+html.dark .fw-breadcrumb,
+html.dark .fw-card p,
+html.dark .fw-card li,
+html.dark .fw-v1-dialog p {
+  color: #cbd5e1 !important;
+}
+html.dark .fw-card,
+html.dark .fw-table-wrap,
+html.dark .fw-search-input,
+html.dark .fw-search-results,
+html.dark .fw-v1-dialog,
+html.dark .fw-chip,
+html.dark .fw-btn-secondary,
+html.dark .fw-lang-btn,
+html.dark .fw-icon-btn {
+  background-color: #0f172a !important;
+  border-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+html.dark .fw-chip[aria-pressed="true"],
+html.dark .fw-seg-btn[aria-pressed="true"] {
+  background-color: #1d4ed8 !important;
+  border-color: #1d4ed8 !important;
+  color: #ffffff !important;
+}
+html.dark .fw-table th {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  border-color: #334155;
+}
+html.dark .fw-table td {
+  border-color: #1e293b;
+  color: #cbd5e1;
+}
+html.dark .fw-disclaimer-box {
+  background-color: #450a0a;
+  border-color: #7f1d1d;
+  color: #fecaca;
+}
+html.dark .fw-badge-slate {
+  background-color: #1e293b;
+  color: #cbd5e1;
+}
+html.dark .fw-badge-blue {
+  background-color: #1e3a8a;
+  color: #bfdbfe;
+}
+html.dark .fw-badge-green {
+  background-color: #064e3b;
+  color: #a7f3d0;
+}
+html.dark .fw-nav-link[aria-current="page"],
+html.dark .fw-mnav-link[aria-current="page"] {
+  color: #60a5fa !important;
+}
+html.dark .fw-link {
+  color: #60a5fa !important;
+}
+
 .relative { position: relative; }
 .absolute { position: absolute; }
 .fixed { position: fixed; }

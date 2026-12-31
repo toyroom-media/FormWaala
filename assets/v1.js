@@ -1,6 +1,52 @@
 /* FormWaala V1 — Unified Client Runtime (EN/HI Toggle, Accessible Search, Filters, Tool Helpers) */
 (function () {
   var LANG_KEY = 'fw-v1-lang';
+  var THEME_KEY = 'fw-theme';
+  var V1_POPUP_KEY = 'fw-v1-popup-seen';
+
+  function applyTheme(theme) {
+    var isDark = theme === 'dark';
+    document.documentElement.classList.toggle('dark', isDark);
+    document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+    var btn = document.getElementById('fw-theme-toggle');
+    if (btn) {
+      btn.setAttribute('aria-pressed', String(isDark));
+      btn.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+      btn.title = isDark ? 'Light mode' : 'Dark mode';
+    }
+  }
+
+  window.toggleFwTheme = function () {
+    var next = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+    try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+    applyTheme(next);
+  };
+
+  function initV1LaunchPopup() {
+    var dialog = document.getElementById('fw-v1-popup');
+    var closeBtn = document.getElementById('fw-v1-popup-close');
+    if (!dialog || typeof dialog.showModal !== 'function') return;
+    var seen = false;
+    try { seen = localStorage.getItem(V1_POPUP_KEY) === '1'; } catch (e) {}
+    if (seen) return;
+
+    function markSeenAndClose() {
+      try { localStorage.setItem(V1_POPUP_KEY, '1'); } catch (e) {}
+      if (dialog.open) dialog.close();
+    }
+
+    if (closeBtn) closeBtn.addEventListener('click', markSeenAndClose);
+    dialog.addEventListener('cancel', function () {
+      try { localStorage.setItem(V1_POPUP_KEY, '1'); } catch (e) {}
+    });
+    dialog.addEventListener('click', function (e) {
+      if (e.target === dialog) markSeenAndClose();
+    });
+
+    setTimeout(function () {
+      if (!dialog.open) dialog.showModal();
+    }, 300);
+  }
 
   function getLang() {
     try {
@@ -302,10 +348,12 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    applyTheme(document.documentElement.classList.contains('dark') ? 'dark' : 'light');
     applyLang(window.fwState.lang);
     initGlobalSearch();
     initHeaderSearchBtn();
     initHubFilters();
+    initV1LaunchPopup();
     if (window.fwState.activeToolId && typeof window.mountTool === 'function') {
       window.mountTool(window.fwState.activeToolId);
     }

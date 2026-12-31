@@ -1,3 +1,13 @@
+# 🚀 FormWaala V1 Is Live!
+
+![FormWaala V1 Live Banner](https://img.shields.io/badge/FormWaala-V1%20LIVE-1D4ED8?style=for-the-badge)
+![Live Site](https://img.shields.io/badge/Live-formwaala.pages.dev-0F766E?style=for-the-badge)
+![Catalog](https://img.shields.io/badge/88%20Jobs%20%7C%2052%20Exams%20%7C%2049%20Schemes%20%7C%2030%20Tools-0F172A?style=for-the-badge)
+
+> **FormWaala V1** is live at **[formwaala.pages.dev](https://formwaala.pages.dev)** — a clean, bilingual (**English / हिंदी**), light & dark theme Indian govt utility platform with **88+ Govt Jobs**, **52 Exams**, **49 Welfare Schemes & Loans**, and **30 free on-device tools**. Zero login, zero uploads, always linking to official `.gov.in` / `.nic.in` portals.
+
+---
+
 # FormWaala — Sarkari Job Board + 30 On-Device Tools
 
 Bilingual (**Hindi default + English**) utility platform on **`https://formwaala.pages.dev/`** pairing 30 instant client-side tools with an automated **Sarkari Job Board** powered by **Cloudflare Workers + D1 + Pages Functions + Gemini Flash-Lite**.
