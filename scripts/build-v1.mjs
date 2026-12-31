@@ -1638,6 +1638,58 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     );
     trackUrl(`/schemes/state/${stSlug}/`, '0.85', 'weekly', today, 'schemes');
   }
+
+  // Sector Scheme Hubs (/schemes/students/, /schemes/farmers/, /schemes/business/)
+  const sectorHubs = [
+    { slug: 'students', sector: 'Students', title: 'Student Scholarships & Education Loans', desc: 'Central & State scholarships, fee waivers, laptops, and education loans.' },
+    { slug: 'farmers', sector: 'Farmers', title: 'Farmer Subsidies, Insurance & Loans', desc: 'PM-KISAN, crop insurance, KCC, solar pumps & state agriculture schemes.' },
+    { slug: 'business', sector: 'Business / MSME', title: 'Business & MSME Govt Loans & Subsidies', desc: 'Mudra, PMEGP, Stand-Up India, Udyam & collateral-free MSME guarantees.' },
+  ];
+  for (const sh of sectorHubs) {
+    const items = SCHEMES.filter(s => s.sector === sh.sector);
+    const shBody = `
+      <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <a href="/schemes/">Schemes</a> <span>/</span> <strong>${esc(sh.sector)}</strong></nav>
+      <div style="margin-bottom:1.25rem;">
+        <h1 class="fw-h1">${esc(sh.title)}</h1>
+        <p class="fw-sub">${esc(sh.desc)}</p>
+      </div>
+      <div class="fw-pill-strip" style="margin-bottom:1.25rem;">
+        <a href="/schemes/" class="fw-chip">All Schemes</a>
+        ${sectorHubs.map(x => `<a href="/schemes/${x.slug}/" class="fw-chip"${x.slug === sh.slug ? ' aria-pressed="true"' : ''}>${esc(x.sector)}</a>`).join('')}
+      </div>
+      <div class="fw-grid-3">
+        ${items.map(sc => `<a href="/schemes/${sc.slug}/" class="fw-card fw-card-hub">
+          <div class="fw-card-stack">
+            <div class="fw-meta-row">
+              <span class="fw-badge ${sc.kind === 'loan' ? 'fw-badge-blue' : 'fw-badge-green'}">${sc.kind === 'loan' ? 'Loan' : 'Scheme'}</span>
+              <span class="fw-badge fw-badge-slate">${esc(sc.state || 'All India')}</span>
+            </div>
+            <h2 class="fw-card-title">${esc(sc.title_en)}</h2>
+            <p class="fw-card-desc fw-clamp-2">${esc(sc.summary_en)}</p>
+          </div>
+          <div class="fw-card-foot"><span class="fw-link">Open →</span></div>
+        </a>`).join('')}
+      </div>
+    `;
+    writeFile(
+      `schemes/${sh.slug}/index.html`,
+      pageShell({
+        route: `/schemes/${sh.slug}/`,
+        nav: 'schemes',
+        title: `${sh.title} | FormWaala`,
+        description: `${sh.desc} Official .gov.in links, eligibility & papers needed.`,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            breadcrumbLd([['Home', '/'], ['Schemes', '/schemes/'], [sh.sector, `/schemes/${sh.slug}/`]]),
+            { '@type': 'CollectionPage', name: sh.title, url: `${SITE_URL}/schemes/${sh.slug}/` },
+          ],
+        },
+        body: shBody,
+      })
+    );
+    trackUrl(`/schemes/${sh.slug}/`, '0.88', 'weekly', today, 'schemes');
+  }
 }
 
 /* =========================================================================

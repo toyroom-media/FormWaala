@@ -1714,6 +1714,342 @@
         ]
       ],
       "note": "50% slots are earmarked for female students; disbursed strictly through Aadhaar DBT."
+    },
+    "mh-majhi-ladki-bahin": {
+      "heading": "Ladki Bahin Monthly Benefit & Eligibility",
+      "headers": [
+        "Parameter",
+        "Maharashtra Rule"
+      ],
+      "rows": [
+        [
+          "Monthly Transfer",
+          "₹1,500 / month via Aadhaar DBT"
+        ],
+        [
+          "Age Window",
+          "21–65 years (women domiciled in Maharashtra)"
+        ],
+        [
+          "Family Income Cap",
+          "≤ ₹2.5 lakh / year (or Yellow/Orange ration card)"
+        ]
+      ],
+      "note": "Applications accepted through ladakibahin.maharashtra.gov.in and Nari Shakti Doot app."
+    },
+    "mh-namo-shetkari": {
+      "heading": "Namo Shetkari + PM-KISAN Combined Aid",
+      "headers": [
+        "Component",
+        "Annual Amount"
+      ],
+      "rows": [
+        [
+          "PM-KISAN (Central)",
+          "₹6,000 / year (3 × ₹2,000)"
+        ],
+        [
+          "Namo Shetkari (Maharashtra)",
+          "₹6,000 / year (3 × ₹2,000)"
+        ],
+        [
+          "Total Direct Aid",
+          "₹12,000 / year via DBT"
+        ]
+      ],
+      "note": "Farmer must already have approved PM-KISAN eKYC & Maharashtra land seeding."
+    },
+    "mh-mahadbt-scholarships": {
+      "heading": "MahaDBT Major Scholarship Tracks",
+      "headers": [
+        "Department",
+        "Target Students"
+      ],
+      "rows": [
+        [
+          "Social Justice & Special Asst",
+          "SC post-matric & tuition/exam fee reimbursement"
+        ],
+        [
+          "Tribal Development",
+          "ST residential & post-matric grants"
+        ],
+        [
+          "OBC / VJNT / SBC Welfare",
+          "Fee waiver & maintenance allowance"
+        ],
+        [
+          "Higher & Technical Ed",
+          "EBC Rajarshi Chhatrapati Shahu Maharaj fee aid"
+        ]
+      ],
+      "note": "Single registration portal at mahadbt.maharashtra.gov.in — Aadhaar seeding mandatory."
+    },
+    "up-kanya-sumangala": {
+      "heading": "6-Stage Kanya Sumangala Grant (₹25,000 Total)",
+      "headers": [
+        "Stage",
+        "Milestone",
+        "DBT Grant"
+      ],
+      "rows": [
+        [
+          "1 & 2",
+          "Birth + 1st-year vaccination complete",
+          "₹5,000 + ₹2,000"
+        ],
+        [
+          "3 & 4",
+          "Class 1 admission + Class 6 admission",
+          "₹3,000 + ₹3,000"
+        ],
+        [
+          "5 & 6",
+          "Class 9 admission + Degree/Diploma after 12th",
+          "₹5,000 + ₹7,000"
+        ]
+      ],
+      "note": "Family income ceiling ₹3 lakh/year; max 2 girl children per family in UP (mksy.up.gov.in)."
+    },
+    "up-scholarship-portal": {
+      "heading": "UP Scholarship Categories (scholarship.up.gov.in)",
+      "headers": [
+        "Category",
+        "Annual Income Cap",
+        "Renewal Rule"
+      ],
+      "rows": [
+        [
+          "Pre-Matric (Classes 9–10)",
+          "₹2 lakh (General/OBC/Min) · ₹2.5 lakh (SC/ST)",
+          "Annual online renewal"
+        ],
+        [
+          "Post-Matric (11–12 & UG/PG)",
+          "₹2 lakh (Gen/OBC/Min) · ₹2.5 lakh (SC/ST)",
+          "75% attendance + passing marks"
+        ]
+      ],
+      "note": "NPCI-mapped bank account is mandatory so DBT does not fail at treasury stage."
+    },
+    "up-odop-margin": {
+      "heading": "UP ODOP Margin Money Subsidy",
+      "headers": [
+        "Project Cost Slab",
+        "Subsidy Share",
+        "Cap"
+      ],
+      "rows": [
+        [
+          "Up to ₹25 lakh",
+          "25% of project cost",
+          "₹6.25 lakh max"
+        ],
+        [
+          "₹25 lakh – ₹50 lakh",
+          "₹6.25 lakh or 20%",
+          "Whichever higher"
+        ],
+        [
+          "₹50 lakh – ₹1.5 crore",
+          "₹10 lakh or 10%",
+          "Whichever higher"
+        ]
+      ],
+      "note": "Available through diupmsme.upsdc.gov.in for all 75 district-specific products."
+    },
+    "br-student-credit-card": {
+      "heading": "Bihar Student Credit Card (MNSSBY)",
+      "headers": [
+        "Parameter",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Max Loan Limit",
+          "Up to ₹4 lakh (covers tuition, hostel, books, laptop)"
+        ],
+        [
+          "Interest Rate",
+          "4% general male · 1% female / PwD / transgender"
+        ],
+        [
+          "Repayment",
+          "Starts 1 year after course completion or 6 mo after job"
+        ]
+      ],
+      "note": "Apply via 7nishchay-yuvaupmission.bihar.gov.in with 12th marksheet & admission offer letter."
+    },
+    "br-mukhyamantri-yuva-udyami": {
+      "heading": "Bihar Mukhyamantri Udyami Yojana",
+      "headers": [
+        "Component",
+        "Amount / Term"
+      ],
+      "rows": [
+        [
+          "Max Project Support",
+          "₹10 lakh total"
+        ],
+        [
+          "Grant (Subsidy)",
+          "50% (up to ₹5 lakh — non-repayable)"
+        ],
+        [
+          "Loan Portion",
+          "₹5 lakh (repayable in 84 monthly EMIs)"
+        ]
+      ],
+      "note": "Separate windows run for SC/ST, EBC, Women, Youth & Minority entrepreneurs."
+    },
+    "ka-gruha-lakshmi": {
+      "heading": "Karnataka Gruha Lakshmi Scheme",
+      "headers": [
+        "Parameter",
+        "Rule"
+      ],
+      "rows": [
+        [
+          "Monthly Transfer",
+          "₹2,000 / month via DBT"
+        ],
+        [
+          "Beneficiary",
+          "Woman head of family on BPL / APL / Antyodaya card"
+        ],
+        [
+          "Exclusions",
+          "Income-tax or GST payers (self or spouse)"
+        ]
+      ],
+      "note": "Verify status at sevasindhugs.karnataka.gov.in or GramaOne / BangaloreOne centres."
+    },
+    "ka-gruha-jyothi": {
+      "heading": "Karnataka Gruha Jyothi Free Electricity",
+      "headers": [
+        "Feature",
+        "Rule"
+      ],
+      "rows": [
+        [
+          "Free Cap",
+          "Up to 200 units / month (residential meters)"
+        ],
+        [
+          "Entitlement Formula",
+          "12-mo average use + 10% buffer (capped at 200 units)"
+        ],
+        [
+          "Tenant Support",
+          "Eligible using rental agreement + Aadhaar"
+        ]
+      ],
+      "note": "One meter ID per household via Seva Sindhu portal."
+    },
+    "tn-magalir-urimai": {
+      "heading": "Kalaignar Magalir Urimai Thittam",
+      "headers": [
+        "Detail",
+        "Tamil Nadu Rule"
+      ],
+      "rows": [
+        [
+          "Monthly Assistance",
+          "₹1,000 / month (DBT)"
+        ],
+        [
+          "Annual Income Cap",
+          "Under ₹2.5 lakh / year"
+        ],
+        [
+          "Power Limit",
+          "Under 3,600 units/year domestic consumption"
+        ]
+      ],
+      "note": "Women aged 21+ holding eligible Tamil Nadu family ration card."
+    },
+    "ts-gruha-jyothi": {
+      "heading": "Telangana Gruha Jyothi (200 Units Free)",
+      "headers": [
+        "Feature",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Monthly Free Units",
+          "Zero bill up to 200 units for domestic meters"
+        ],
+        [
+          "Requirement",
+          "White Ration Card + Praja Palana application"
+        ],
+        [
+          "DISCOMs Covered",
+          "TGSPDCL & TGNPDCL"
+        ]
+      ],
+      "note": "Ensure Aadhaar & electricity meter USCNO are mapped accurately during verification."
+    },
+    "wb-lakshmir-bhandar": {
+      "heading": "West Bengal Lakshmir Bhandar DBT",
+      "headers": [
+        "Category",
+        "Monthly Aid"
+      ],
+      "rows": [
+        [
+          "General / OBC Women (25–60 yrs)",
+          "₹1,000 / month"
+        ],
+        [
+          "SC / ST Women (25–60 yrs)",
+          "₹1,200 / month"
+        ]
+      ],
+      "note": "Requires Swasthya Sathi card, Aadhaar & active single savings bank account."
+    },
+    "wb-kanyashree-prakalpa": {
+      "heading": "Kanyashree Prakalpa Tiers (K1 & K2)",
+      "headers": [
+        "Grant",
+        "Age & Condition",
+        "Amount"
+      ],
+      "rows": [
+        [
+          "K1 (Annual)",
+          "Unmarried girl aged 13–18 enrolled in school",
+          "₹1,000 / year"
+        ],
+        [
+          "K2 (One-Time)",
+          "Unmarried at age 18–19 continuing education",
+          "₹25,000 lump sum"
+        ]
+      ],
+      "note": "Processed directly through schools/colleges on wbkanyashree.gov.in."
+    },
+    "wb-student-credit-card": {
+      "heading": "West Bengal Student Credit Card",
+      "headers": [
+        "Feature",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Loan Ceiling",
+          "Up to ₹10 lakh (India or abroad)"
+        ],
+        [
+          "Simple Interest Rate",
+          "4% p.a. (rebate on timely payment)"
+        ],
+        [
+          "Repayment Window",
+          "Up to 15 years (includes moratorium)"
+        ]
+      ],
+      "note": "Requires 10-year WB residency; apply at wbscc.wb.gov.in."
     }
   }
 }
