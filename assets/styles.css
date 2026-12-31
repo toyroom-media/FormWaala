@@ -1191,23 +1191,60 @@ a.fw-card:hover {
 }
 .fw-btn-secondary:hover { background-color: #f8fafc; border-color: #94a3b8; }
 
-.fw-search-wrap { position: relative; width: 100%; }
-.fw-search-input {
+.fw-search-wrap {
+  position: relative;
   width: 100%;
-  min-height: 48px;
-  padding: 0.75rem 1rem 0.75rem 2.75rem;
-  border-radius: 12px;
+  border-radius: 16px;
+}
+.fw-search-wrap::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 18px;
+  background: linear-gradient(90deg, #4f46e5, #2563eb, #6366f1, #0ea5e9, #4f46e5);
+  background-size: 300% 100%;
+  opacity: 0.45;
+  filter: blur(8px);
+  z-index: 0;
+  pointer-events: none;
+  animation: fw-search-glow 6s linear infinite;
+  transition: opacity 0.25s ease, filter 0.25s ease;
+}
+.fw-search-wrap:hover::before,
+.fw-search-wrap:focus-within::before {
+  opacity: 0.85;
+  filter: blur(11px);
+}
+@keyframes fw-search-glow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
+.fw-search-wrap > svg {
+  z-index: 2;
+}
+.fw-search-input {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: 52px;
+  padding: 0.8rem 1rem 0.8rem 2.75rem;
+  border-radius: 14px;
   background-color: #ffffff;
-  border: 1px solid #cbd5e1;
+  border: 1.5px solid rgba(99, 102, 241, 0.45);
   color: #0f172a;
   font-size: 0.9375rem;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 4px 16px -4px rgba(79, 70, 241, 0.16);
   transition: border-color 150ms ease, box-shadow 150ms ease;
 }
 .fw-search-input:focus {
   outline: none;
-  border-color: #1d4ed8;
-  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.14);
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 241, 0.2), 0 8px 24px -6px rgba(37, 99, 235, 0.22);
+}
+html.dark .fw-search-wrap::before { opacity: 0.55; }
+html.dark .fw-search-wrap:focus-within::before { opacity: 0.95; }
+@media (prefers-reduced-motion: reduce) {
+  .fw-search-wrap::before { animation: none; }
 }
 .fw-search-results {
   position: absolute;

@@ -366,6 +366,114 @@
     }
   });
 
+  function initRotatingPlaceholder() {
+    var input = document.getElementById('fw-global-search');
+    if (!input) return;
+
+    var phrasesEn = [
+      'Search SSC CGL, 20KB signature...',
+      'Search PM Mudra Loan, PMEGP...',
+      'Search UPSC CSE photo specs...',
+      'Search Compress PDF, Passport 4×6...',
+      'Search Majhi Ladki Bahin, Ladli Behna...',
+      'Search RRB NTPC, IBPS PO, NEET UG...',
+    ];
+    var phrasesHi = [
+      'खोजें: SSC CGL, 20KB सिग्नेचर...',
+      'खोजें: पीएम मुद्रा लोन, PMEGP...',
+      'खोजें: UPSC फोटो साइज नियम...',
+      'खोजें: PDF कंप्रेस, पासपोर्ट शीट...',
+      'खोजें: माझी लाडकी बहीण, लाड़ली बहना...',
+      'खोजें: RRB NTPC, IBPS PO, NEET UG...',
+    ];
+
+    var motionQuery = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+    var pIdx = 0;
+    var charIdx = 0;
+    var deleting = false;
+    var timer = null;
+    var running = false;
+
+    function currentList() {
+      return window.fwState && window.fwState.lang === 'hi' ? phrasesHi : phrasesEn;
+    }
+    function clearTimer() {
+      if (timer) { clearTimeout(timer); timer = null; }
+    }
+    function setStatic() {
+      input.setAttribute('placeholder', currentList()[0]);
+    }
+    function stop() {
+      clearTimer();
+      running = false;
+      setStatic();
+    }
+    function tick() {
+      if (!running || document.hidden || document.activeElement === input || input.value.length > 0) {
+        running = false;
+        return;
+      }
+      var list = currentList();
+      var phrase = list[pIdx % list.length];
+      if (!deleting) {
+        charIdx++;
+        input.setAttribute('placeholder', phrase.slice(0, charIdx));
+        if (charIdx >= phrase.length) {
+          deleting = true;
+          timer = setTimeout(tick, 1800);
+          return;
+        }
+        timer = setTimeout(tick, 48);
+      } else {
+        charIdx--;
+        input.setAttribute('placeholder', phrase.slice(0, charIdx));
+        if (charIdx <= 0) {
+          deleting = false;
+          pIdx = (pIdx + 1) % list.length;
+          timer = setTimeout(tick, 320);
+          return;
+        }
+        timer = setTimeout(tick, 24);
+      }
+    }
+    function start() {
+      if (motionQuery && motionQuery.matches) { setStatic(); return; }
+      if (running || document.hidden || document.activeElement === input || input.value.length > 0) return;
+      running = true;
+      tick();
+    }
+
+    input.addEventListener('focus', stop);
+    input.addEventListener('blur', function () {
+      if (!input.value.trim()) { charIdx = 0; deleting = false; start(); }
+      else { setStatic(); }
+    });
+    input.addEventListener('input', function () {
+      if (input.value.length > 0) stop();
+      else if (document.activeElement !== input) start();
+    });
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) { clearTimer(); running = false; }
+      else if (document.activeElement !== input && !input.value.trim()) { start(); }
+    });
+    document.addEventListener('fw:langchange', function () {
+      charIdx = 0;
+      deleting = false;
+      clearTimer();
+      running = false;
+      if (document.activeElement !== input && !input.value.trim()) start();
+      else setStatic();
+    });
+    if (motionQuery && motionQuery.addEventListener) {
+      motionQuery.addEventListener('change', function () {
+        if (motionQuery.matches) stop();
+        else if (document.activeElement !== input && !input.value.trim()) start();
+      });
+    }
+
+    start();
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     applyTheme(document.documentElement.classList.contains('dark') ? 'dark' : 'light');
     applyLang(window.fwState.lang);
@@ -373,6 +481,7 @@
     initHeaderSearchBtn();
     initHubFilters();
     initV1LaunchPopup();
+    initRotatingPlaceholder();
     if (window.fwState.activeToolId && typeof window.mountTool === 'function') {
       window.mountTool(window.fwState.activeToolId);
     }
