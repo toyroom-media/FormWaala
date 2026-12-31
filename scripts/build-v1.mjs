@@ -3,7 +3,8 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const ROOT = process.cwd();
-const SITE_URL = 'https://formwaala.pages.dev';
+const SITE_URL = (process.env.SITE_URL || 'https://formwaala.pages.dev').replace(/\/+$/, '');
+const BRAND_SAME_AS = ['https://github.com/toyroom-media/FormWaala'];
 
 // Load typed JSON seed data from /src/data/
 const readJson = name => JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data', name), 'utf8'));
@@ -78,8 +79,19 @@ const bi = (en, hi, tag = 'span', extra = '') =>
   `<${tag}${extra ? ' ' + extra : ''} data-en="${esc(en)}" data-hi="${esc(hi)}">${esc(en)}</${tag}>`;
 
 const SITEMAP_URLS = [];
-const trackUrl = (routePath, priority = '0.8', freq = 'weekly') => {
-  SITEMAP_URLS.push({ loc: `${SITE_URL}${routePath}`, priority, freq });
+const today = new Date().toISOString().slice(0, 10);
+const isoOrToday = d => (d && /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : today);
+const breadcrumbLd = items => ({
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map(([name, route], idx) => ({
+    '@type': 'ListItem',
+    position: idx + 1,
+    name,
+    item: `${SITE_URL}${route}`,
+  })),
+});
+const trackUrl = (routePath, priority = '0.8', freq = 'weekly', lastmod = today, bucket = 'core') => {
+  SITEMAP_URLS.push({ loc: `${SITE_URL}${routePath}`, priority, freq, lastmod: isoOrToday(lastmod), bucket });
 };
 
 // Build universal search index across ALL 4 pillars
@@ -401,7 +413,29 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       nav: 'home',
       title: 'FormWaala — Govt Jobs, Exams, Schemes & Form Tools',
       description: 'Simple civic utility hub for Indian Govt Jobs, Exam Upload Specs, 30 private on-device Photo/PDF/Shop tools, Welfare Schemes & Govt Loans.',
-      jsonLd: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'FormWaala', url: SITE_URL },
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Organization',
+            name: 'FormWaala',
+            alternateName: 'Formwaala',
+            url: SITE_URL,
+            logo: `${SITE_URL}/icon-512.png`,
+            sameAs: BRAND_SAME_AS,
+          },
+          {
+            '@type': 'WebSite',
+            name: 'FormWaala',
+            url: SITE_URL,
+            potentialAction: {
+              '@type': 'SearchAction',
+              target: `${SITE_URL}/?q={search_term_string}`,
+              'query-input': 'required name=search_term_string',
+            },
+          },
+        ],
+      },
       body,
     })
   );
@@ -641,14 +675,25 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
-            { '@type': 'WebPage', name: j.title_en, url: `${SITE_URL}/jobs/${j.slug}/`, description: j.summary_en },
+            breadcrumbLd([['Home', '/'], ['Jobs', '/jobs/'], [j.board, `/jobs/${j.slug}/`]]),
+            {
+              '@type': 'JobPosting',
+              title: j.title_en,
+              description: j.summary_en,
+              datePosted: isoOrToday(j.dates?.start || j.last_verified),
+              ...(j.dates?.last && /^\d{4}-\d{2}-\d{2}$/.test(j.dates.last) ? { validThrough: `${j.dates.last}T23:59:59+05:30` } : {}),
+              employmentType: 'FULL_TIME',
+              hiringOrganization: { '@type': 'Organization', name: j.board, sameAs: j.official_url },
+              jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressCountry: 'IN' } },
+              url: `${SITE_URL}/jobs/${j.slug}/`,
+            },
             { '@type': 'FAQPage', mainEntity: jobFaqs.map(f => ({ '@type': 'Question', name: f.q_en, acceptedAnswer: { '@type': 'Answer', text: f.a_en } })) },
           ],
         },
         body: detailBody,
       })
     );
-    trackUrl(`/jobs/${j.slug}/`, j.status === 'closed' ? '0.4' : '0.9', 'daily');
+    trackUrl(`/jobs/${j.slug}/`, j.status === 'closed' ? '0.4' : '0.9', 'daily', j.last_verified, 'jobs');
   }
 }
 
@@ -882,14 +927,15 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
-            { '@type': 'WebPage', name: e.title_en, url: `${SITE_URL}/exams/${e.slug}/` },
+            breadcrumbLd([['Home', '/'], ['Exams', '/exams/'], [e.short_code, `/exams/${e.slug}/`]]),
+            { '@type': 'WebPage', name: e.title_en, url: `${SITE_URL}/exams/${e.slug}/`, description: e.summary_en },
             { '@type': 'FAQPage', mainEntity: examFaqs.map(f => ({ '@type': 'Question', name: f.q_en, acceptedAnswer: { '@type': 'Answer', text: f.a_en } })) },
           ],
         },
         body: detailBody,
       })
     );
-    trackUrl(`/exams/${e.slug}/`, '0.9', 'weekly');
+    trackUrl(`/exams/${e.slug}/`, '0.9', 'weekly', e.last_verified, 'exams');
   }
 }
 
@@ -988,19 +1034,24 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         description: t.en.desc,
         jsonLd: {
           '@context': 'https://schema.org',
-          '@type': 'WebApplication',
-          name: `${t.en.title} — FormWaala`,
-          url: `${SITE_URL}/tools/${t.id}/`,
-          applicationCategory: 'UtilitiesApplication',
-          operatingSystem: 'Web, Android',
-          offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+          '@graph': [
+            breadcrumbLd([['Home', '/'], ['Tools', '/tools/'], [t.en.title, `/tools/${t.id}/`]]),
+            {
+              '@type': 'WebApplication',
+              name: `${t.en.title} — FormWaala`,
+              url: `${SITE_URL}/tools/${t.id}/`,
+              applicationCategory: 'UtilitiesApplication',
+              operatingSystem: 'All',
+              offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+            },
+          ],
         },
         body: toolBody,
         extraScripts,
         dataTool: t.id,
       })
     );
-    trackUrl(`/tools/${t.id}/`, '0.85', 'monthly');
+    trackUrl(`/tools/${t.id}/`, '0.85', 'monthly', today, 'tools');
   }
 
   // All 8 Preset Pages (/tools/presets/{slug}/)
@@ -1088,7 +1139,15 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
-            { '@type': 'WebApplication', name: p.title_en, url: `${SITE_URL}/tools/presets/${p.slug}/`, applicationCategory: 'UtilitiesApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' } },
+            breadcrumbLd([['Home', '/'], ['Tools', '/tools/'], [p.short_en, `/tools/presets/${p.slug}/`]]),
+            {
+              '@type': 'WebApplication',
+              name: p.title_en,
+              url: `${SITE_URL}/tools/presets/${p.slug}/`,
+              applicationCategory: 'UtilitiesApplication',
+              operatingSystem: 'All',
+              offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+            },
             { '@type': 'FAQPage', mainEntity: p.faqs.map(f => ({ '@type': 'Question', name: f.q_en, acceptedAnswer: { '@type': 'Answer', text: f.a_en } })) },
           ],
         },
@@ -1099,7 +1158,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         dataTool: isPassportSheet ? 'passport-photo-maker' : '',
       })
     );
-    trackUrl(`/tools/presets/${p.slug}/`, '0.92', 'monthly');
+    trackUrl(`/tools/presets/${p.slug}/`, '0.92', 'monthly', p.last_verified, 'tools');
   }
 }
 
@@ -1299,14 +1358,23 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
-            { '@type': 'WebPage', name: sc.title_en, url: `${SITE_URL}/schemes/${sc.slug}/` },
+            breadcrumbLd([['Home', '/'], ['Schemes & Loans', '/schemes/'], [sc.title_en, `/schemes/${sc.slug}/`]]),
+            {
+              '@type': 'GovernmentService',
+              name: sc.title_en,
+              description: sc.summary_en,
+              serviceType: sc.kind === 'loan' ? 'Government Loan' : 'Welfare Scheme',
+              areaServed: { '@type': 'Country', name: sc.state && sc.state !== 'All India' ? `${sc.state}, India` : 'India' },
+              provider: { '@type': 'GovernmentOrganization', name: sc.state && sc.state !== 'All India' ? `Government of ${sc.state}` : 'Government of India', url: sc.official_url },
+              url: `${SITE_URL}/schemes/${sc.slug}/`,
+            },
             { '@type': 'FAQPage', mainEntity: schemeFaqs.map(f => ({ '@type': 'Question', name: f.q_en, acceptedAnswer: { '@type': 'Answer', text: f.a_en } })) },
           ],
         },
         body: detailBody,
       })
     );
-    trackUrl(`/schemes/${sc.slug}/`, '0.9', 'weekly');
+    trackUrl(`/schemes/${sc.slug}/`, '0.9', 'weekly', sc.last_verified, 'schemes');
   }
 }
 
@@ -1400,18 +1468,30 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 }
 
 /* =========================================================================
-   7. robots.txt, sitemap.xml & _redirects
+   7. robots.txt, Split Sitemaps + sitemap-index.xml + sitemap.xml & _redirects
    ========================================================================= */
 writeFile(
   'robots.txt',
-  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`
+  `User-agent: *\nAllow: /\nDisallow: /*?q=*\nDisallow: /*?search=*\n\nSitemap: ${SITE_URL}/sitemap-index.xml\nSitemap: ${SITE_URL}/sitemap.xml\n`
 );
 
-const today = new Date().toISOString().slice(0, 10);
-const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${SITEMAP_URLS.map(
-  u => `  <url><loc>${esc(u.loc)}</loc><lastmod>${today}</lastmod><changefreq>${u.freq}</changefreq><priority>${u.priority}</priority></url>`
-).join('\n')}\n</urlset>\n`;
-writeFile('sitemap.xml', sitemapXml);
+const buildUrlset = urls =>
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+    .map(u => `  <url><loc>${esc(u.loc)}</loc><lastmod>${u.lastmod}</lastmod><changefreq>${u.freq}</changefreq><priority>${u.priority}</priority></url>`)
+    .join('\n')}\n</urlset>\n`;
+
+// Combined sitemap.xml (backwards compatible)
+writeFile('sitemap.xml', buildUrlset(SITEMAP_URLS));
+
+// Split sitemaps + sitemap-index.xml (since total URLs > 100)
+const buckets = ['core', 'jobs', 'exams', 'tools', 'schemes'];
+for (const b of buckets) {
+  writeFile(`sitemap-${b}.xml`, buildUrlset(SITEMAP_URLS.filter(u => u.bucket === b)));
+}
+const sitemapIndexXml = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${buckets
+  .map(b => `  <sitemap><loc>${SITE_URL}/sitemap-${b}.xml</loc><lastmod>${today}</lastmod></sitemap>`)
+  .join('\n')}\n</sitemapindex>\n`;
+writeFile('sitemap-index.xml', sitemapIndexXml);
 
 // Keep legacy /{tool}/ redirects clean for Cloudflare Pages
 const redirects = [];
