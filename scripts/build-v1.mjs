@@ -12,6 +12,10 @@ const JOBS = readJson('jobs.json');
 const EXAMS = readJson('exams.json');
 const PRESETS = readJson('presets.json');
 const SCHEMES = readJson('schemes.json');
+const SYNC_META = fs.existsSync(path.join(ROOT, 'src/data/sync-meta.json')) ? readJson('sync-meta.json') : {};
+const EN = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/i18n/en.json'), 'utf8'));
+const HI = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/i18n/hi.json'), 'utf8'));
+const UPDATED_DATE = (SYNC_META.finished_at || new Date().toISOString()).slice(0, 10);
 
 // Load preserved 30 existing tools catalog from assets/data.js
 const dataCode = fs.readFileSync(path.join(ROOT, 'assets/data.js'), 'utf8');
@@ -172,7 +176,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/styles.css?v=20261231d" />
+  <link rel="stylesheet" href="/assets/styles.css?v=20261231e" />
   <script>try{if(localStorage.getItem('fw-theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}</script>
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -219,20 +223,21 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <footer class="fw-footer">
     <div class="fw-container" style="display:flex;flex-direction:column;gap:0.875rem;">
       <div class="fw-disclaimer-box">
-        <strong data-en="Non-Government Disclaimer:" data-hi="गैर-सरकारी अस्वीकरण:">Non-Government Disclaimer:</strong>
-        <span data-en=" Independent platform — always apply only on official .gov.in / .nic.in portals." data-hi=" स्वतंत्र प्लेटफॉर्म — हमेशा केवल आधिकारिक .gov.in / .nic.in पोर्टल पर ही आवेदन करें।"> Independent platform — always apply only on official .gov.in / .nic.in portals.</span>
+        <strong data-en="${esc(EN.chrome.disclaimer_title)}" data-hi="${esc(HI.chrome.disclaimer_title)}">${esc(EN.chrome.disclaimer_title)}</strong>
+        <span data-en="${esc(EN.chrome.disclaimer_body)}" data-hi="${esc(HI.chrome.disclaimer_body)}">${esc(EN.chrome.disclaimer_body)}</span>
       </div>
       <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;">
         <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.75rem;">
           <span>© 2026 <strong>FormWaala</strong></span>
-          <span class="fw-trust-pill" data-en="100% On-Device Privacy" data-hi="100% ऑन-डिवाइस प्राइवेसी">100% On-Device Privacy</span>
+          <span class="fw-trust-pill" data-en="${esc(EN.chrome.privacy_badge)}" data-hi="${esc(HI.chrome.privacy_badge)}">${esc(EN.chrome.privacy_badge)}</span>
+          <span style="font-size:0.75rem;color:#475569;"><span data-en="${esc(EN.chrome.updated_label)}" data-hi="${esc(HI.chrome.updated_label)}">${esc(EN.chrome.updated_label)}</span> ${esc(fmtDate(UPDATED_DATE))}</span>
         </div>
         <div style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem;font-weight:600;">
-          <a href="/jobs/" class="hover:underline" data-en="Jobs" data-hi="नौकरियाँ">Jobs</a>
-          <a href="/exams/" class="hover:underline" data-en="Exams" data-hi="परीक्षाएं">Exams</a>
-          <a href="/tools/" class="hover:underline" data-en="Tools" data-hi="टूल्स">Tools</a>
-          <a href="/schemes/" class="hover:underline" data-en="Schemes" data-hi="योजनाएं">Schemes</a>
-          <a href="/trust/" class="fw-link" data-en="Trust & Privacy" data-hi="ट्रस्ट व प्राइवेसी">Trust &amp; Privacy</a>
+          <a href="/jobs/" class="hover:underline" data-en="${esc(EN.nav.jobs)}" data-hi="${esc(HI.nav.jobs)}">${esc(EN.nav.jobs)}</a>
+          <a href="/exams/" class="hover:underline" data-en="${esc(EN.nav.exams)}" data-hi="${esc(HI.nav.exams)}">${esc(EN.nav.exams)}</a>
+          <a href="/tools/" class="hover:underline" data-en="${esc(EN.nav.tools)}" data-hi="${esc(HI.nav.tools)}">${esc(EN.nav.tools)}</a>
+          <a href="/schemes/" class="hover:underline" data-en="${esc(EN.nav.schemes_short)}" data-hi="${esc(HI.nav.schemes_short)}">${esc(EN.nav.schemes_short)}</a>
+          <a href="/trust/" class="fw-link" data-en="${esc(EN.chrome.trust_link)}" data-hi="${esc(HI.chrome.trust_link)}">${esc(EN.chrome.trust_link)}</a>
         </div>
       </div>
     </div>
@@ -275,7 +280,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <div id="toast" role="status" aria-live="polite" class="fixed bottom-20 md:bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-xl"></div>
   <script src="/assets/data.js"></script>
   <script src="/assets/search-index.js"></script>
-  <script src="/assets/v1.js?v=20261231d"></script>
+  <script src="/assets/v1.js?v=20261231e"></script>
   ${extraScripts}
 </body>
 </html>`;
@@ -303,14 +308,14 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     <section class="fw-section-tight" style="border-bottom:1px solid #e2e8f0;padding-bottom:1.75rem;">
       <div style="max-width:720px;display:flex;flex-direction:column;gap:0.875rem;">
         <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
-          <span class="fw-trust-pill" data-en="Files stay on your device • Zero login" data-hi="फाइलें आपके डिवाइस पर सुरक्षित • बिना लॉगिन">Files stay on your device • Zero login</span>
+          <span class="fw-trust-pill" data-en="${esc(EN.home.tag)}" data-hi="${esc(HI.home.tag)}">${esc(EN.home.tag)}</span>
         </div>
-        <h1 class="fw-h1" data-en="Simple Indian Govt Jobs, Exams, Schemes & Free Form Tools" data-hi="सरकारी नौकरी, परीक्षाएं, योजनाएं और फ्री फॉर्म टूल्स — एक जगह">Simple Indian Govt Jobs, Exams, Schemes &amp; Free Form Tools</h1>
-        <p class="fw-sub" data-en="Search active jobs, official upload rules, welfare schemes, loans, and private browser tools — no login needed." data-hi="सरकारी नौकरी, परीक्षा अपलोड नियम, योजनाएं, लोन और प्राइवेट ब्राउज़र टूल्स तुरंत खोजें — बिना लॉगिन।">Search active jobs, official upload rules, welfare schemes, loans, and private browser tools — no login needed.</p>
+        <h1 class="fw-h1" data-en="${esc(EN.home.h1)}" data-hi="${esc(HI.home.h1)}">${esc(EN.home.h1)}</h1>
+        <p class="fw-sub" data-en="${esc(EN.home.sub)}" data-hi="${esc(HI.home.sub)}">${esc(EN.home.sub)}</p>
         <div class="fw-search-wrap" style="margin-top:0.25rem;">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;left:14px;top:50%;transform:translateY(-50%);pointer-events:none;" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           <label for="fw-global-search" class="sr-only">Search jobs, exams, tools, schemes and loans</label>
-          <input id="fw-global-search" type="search" role="combobox" aria-controls="fw-search-results" aria-expanded="false" aria-autocomplete="list" class="fw-search-input" placeholder="Search SSC, 20KB photo, Mudra..." data-ph-en="Search SSC, 20KB photo, Mudra..." data-ph-hi="खोजें: SSC, 20KB फोटो, मुद्रा..." autocomplete="off" />
+          <input id="fw-global-search" type="search" role="combobox" aria-controls="fw-search-results" aria-expanded="false" aria-autocomplete="list" class="fw-search-input" placeholder="${esc(EN.chrome.search_ph)}" data-ph-en="${esc(EN.chrome.search_ph)}" data-ph-hi="${esc(HI.chrome.search_ph)}" autocomplete="off" />
           <div id="fw-search-results" class="fw-search-results hidden" role="listbox" aria-label="Search suggestions"></div>
         </div>
       </div>
@@ -321,23 +326,23 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <div class="fw-grid-4">
         <a href="/jobs/" class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
           <span class="fw-badge fw-badge-green" style="width:fit-content;">${JOBS.length} <span data-en="Jobs" data-hi="भर्तियाँ">Jobs</span></span>
-          <h2 class="fw-h2" data-en="Govt Jobs" data-hi="सरकारी नौकरियाँ">Govt Jobs</h2>
-          <p style="font-size:0.875rem;color:#475569;" data-en="Latest vacancies, admit cards, results & form prep kits." data-hi="ताज़ा भर्तियाँ, एडमिट कार्ड, परिणाम व फॉर्म किट।">Latest vacancies, admit cards, results &amp; form prep kits.</p>
+          <h2 class="fw-h2" data-en="${esc(EN.home.pillars.jobs_title)}" data-hi="${esc(HI.home.pillars.jobs_title)}">${esc(EN.home.pillars.jobs_title)}</h2>
+          <p style="font-size:0.875rem;color:#475569;" data-en="${esc(EN.home.pillars.jobs_desc)}" data-hi="${esc(HI.home.pillars.jobs_desc)}">${esc(EN.home.pillars.jobs_desc)}</p>
         </a>
         <a href="/exams/" class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
           <span class="fw-badge fw-badge-blue" style="width:fit-content;">${EXAMS.length} <span data-en="Exams" data-hi="परीक्षाएं">Exams</span></span>
-          <h2 class="fw-h2" data-en="Govt Exams" data-hi="सरकारी परीक्षाएं">Govt Exams</h2>
-          <p style="font-size:0.875rem;color:#475569;" data-en="Official eligibility & photo/signature KB upload specs." data-hi="पात्रता और आधिकारिक फोटो/हस्ताक्षर KB नियम।">Official eligibility &amp; photo/signature KB upload specs.</p>
+          <h2 class="fw-h2" data-en="${esc(EN.home.pillars.exams_title)}" data-hi="${esc(HI.home.pillars.exams_title)}">${esc(EN.home.pillars.exams_title)}</h2>
+          <p style="font-size:0.875rem;color:#475569;" data-en="${esc(EN.home.pillars.exams_desc)}" data-hi="${esc(HI.home.pillars.exams_desc)}">${esc(EN.home.pillars.exams_desc)}</p>
         </a>
         <a href="/tools/" class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
           <span class="fw-badge fw-badge-slate" style="width:fit-content;">${FW_TOOLS.length} <span data-en="Free Tools" data-hi="फ्री टूल्स">Free Tools</span></span>
-          <h2 class="fw-h2" data-en="Free Tools" data-hi="फ्री टूल्स">Free Tools</h2>
-          <p style="font-size:0.875rem;color:#475569;" data-en="Photo, signature, PDF, OCR, QR & shop utilities." data-hi="फोटो, साइन, PDF, OCR, QR व दुकान टूल्स।">Photo, signature, PDF, OCR, QR &amp; shop utilities.</p>
+          <h2 class="fw-h2" data-en="${esc(EN.home.pillars.tools_title)}" data-hi="${esc(HI.home.pillars.tools_title)}">${esc(EN.home.pillars.tools_title)}</h2>
+          <p style="font-size:0.875rem;color:#475569;" data-en="${esc(EN.home.pillars.tools_desc)}" data-hi="${esc(HI.home.pillars.tools_desc)}">${esc(EN.home.pillars.tools_desc)}</p>
         </a>
         <a href="/schemes/" class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
           <span class="fw-badge fw-badge-amber" style="width:fit-content;">${SCHEMES.length} <span data-en="Schemes & Loans" data-hi="योजनाएं व लोन">Schemes &amp; Loans</span></span>
-          <h2 class="fw-h2" data-en="Schemes & Loans" data-hi="योजनाएं व लोन">Schemes &amp; Loans</h2>
-          <p style="font-size:0.875rem;color:#475569;" data-en="Welfare schemes, Mudra loans, housing & scholarships." data-hi="कल्याण योजनाएं, मुद्रा लोन, आवास व छात्रवृत्ति।">Welfare schemes, Mudra loans, housing &amp; scholarships.</p>
+          <h2 class="fw-h2" data-en="${esc(EN.home.pillars.schemes_title)}" data-hi="${esc(HI.home.pillars.schemes_title)}">${esc(EN.home.pillars.schemes_title)}</h2>
+          <p style="font-size:0.875rem;color:#475569;" data-en="${esc(EN.home.pillars.schemes_desc)}" data-hi="${esc(HI.home.pillars.schemes_desc)}">${esc(EN.home.pillars.schemes_desc)}</p>
         </a>
       </div>
     </section>
@@ -345,8 +350,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     <!-- Section 3: Active Jobs Strip -->
     <section class="fw-section" style="border-top:1px solid #e2e8f0;">
       <div class="fw-section-head">
-        <h2 class="fw-h2" data-en="Active Govt Jobs" data-hi="सक्रिय सरकारी नौकरियाँ">Active Govt Jobs</h2>
-        <a href="/jobs/" class="fw-link" style="font-size:0.875rem;" data-en="View all jobs →" data-hi="सभी नौकरियाँ देखें →">View all jobs →</a>
+        <h2 class="fw-h2" data-en="${esc(EN.home.jobs_strip_title)}" data-hi="${esc(HI.home.jobs_strip_title)}">${esc(EN.home.jobs_strip_title)}</h2>
+        <a href="/jobs/" class="fw-link" style="font-size:0.875rem;" data-en="${esc(EN.home.jobs_strip_link)}" data-hi="${esc(HI.home.jobs_strip_link)}">${esc(EN.home.jobs_strip_link)}</a>
       </div>
       <div class="fw-grid-3">
         ${topJobs
@@ -372,8 +377,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     <!-- Section 4: Quick-Launch Tools -->
     <section class="fw-section" style="border-top:1px solid #e2e8f0;">
       <div class="fw-section-head">
-        <h2 class="fw-h2" data-en="Quick-Launch Form Tools" data-hi="तुरंत खोलें: फॉर्म टूल्स">Quick-Launch Form Tools</h2>
-        <a href="/tools/" class="fw-link" style="font-size:0.875rem;" data-en="All 30 tools →" data-hi="सभी 30 टूल्स →">All 30 tools →</a>
+        <h2 class="fw-h2" data-en="${esc(EN.home.tools_strip_title)}" data-hi="${esc(HI.home.tools_strip_title)}">${esc(EN.home.tools_strip_title)}</h2>
+        <a href="/tools/" class="fw-link" style="font-size:0.875rem;" data-en="${esc(EN.home.tools_strip_link)}" data-hi="${esc(HI.home.tools_strip_link)}">${esc(EN.home.tools_strip_link)}</a>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:0.625rem;">
         ${quickChips.map(c => `<a href="${c.href}" class="fw-chip" data-en="${esc(c.en)}" data-hi="${esc(c.hi)}">${esc(c.en)}</a>`).join('')}
@@ -383,8 +388,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     <!-- Section 5: Popular Schemes & Govt Loans -->
     <section class="fw-section" style="border-top:1px solid #e2e8f0;">
       <div class="fw-section-head">
-        <h2 class="fw-h2" data-en="Popular Schemes & Govt Loans" data-hi="प्रमुख योजनाएं व सरकारी लोन">Popular Schemes &amp; Govt Loans</h2>
-        <a href="/schemes/" class="fw-link" style="font-size:0.875rem;" data-en="View all →" data-hi="सभी देखें →">View all →</a>
+        <h2 class="fw-h2" data-en="${esc(EN.home.schemes_strip_title)}" data-hi="${esc(HI.home.schemes_strip_title)}">${esc(EN.home.schemes_strip_title)}</h2>
+        <a href="/schemes/" class="fw-link" style="font-size:0.875rem;" data-en="${esc(EN.home.schemes_strip_link)}" data-hi="${esc(HI.home.schemes_strip_link)}">${esc(EN.home.schemes_strip_link)}</a>
       </div>
       <div class="fw-grid-3">
         ${topSchemes
@@ -411,8 +416,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     pageShell({
       route: '/',
       nav: 'home',
-      title: 'FormWaala — Govt Jobs, Exams, Schemes & Form Tools',
-      description: 'Simple civic utility hub for Indian Govt Jobs, Exam Upload Specs, 30 private on-device Photo/PDF/Shop tools, Welfare Schemes & Govt Loans.',
+      title: 'FormWaala — Govt Jobs, Exams, Schemes & Free Photo/PDF Tools',
+      description: 'Check latest govt jobs, exam dates, and schemes. Resize photos, signatures, and PDFs to exact exam sizes free on your phone—no login.',
       jsonLd: {
         '@context': 'https://schema.org',
         '@graph': [
@@ -451,8 +456,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <strong data-en="Govt Jobs" data-hi="सरकारी नौकरियाँ">Govt Jobs</strong></nav>
       <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;">
         <div>
-          <h1 class="fw-h1" data-en="Govt Jobs Hub" data-hi="सरकारी नौकरी केंद्र">Govt Jobs Hub</h1>
-          <p class="fw-sub" data-en="Verified recruitment links with key dates, eligibility, and pre-set photo/signature prep kits." data-hi="तिथियाँ, पात्रता व तैयार फोटो/हस्ताक्षर किट सहित सरकारी भर्तियाँ।">Verified recruitment links with key dates, eligibility, and pre-set photo/signature prep kits.</p>
+          <h1 class="fw-h1" data-en="${esc(EN.jobs.h1)}" data-hi="${esc(HI.jobs.h1)}">${esc(EN.jobs.h1)}</h1>
+          <p class="fw-sub" data-en="${esc(EN.jobs.sub)}" data-hi="${esc(HI.jobs.sub)}">${esc(EN.jobs.sub)}</p>
         </div>
         <span id="fw-filter-count" class="fw-badge fw-badge-slate">${JOBS.length} shown</span>
       </div>
@@ -493,7 +498,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       ).join('')}
     </div>
     <div id="fw-filter-empty" class="hidden" style="text-align:center;padding:2rem 0;color:#475569;display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
-      <p data-en="No jobs match the selected filter." data-hi="इस फ़िल्टर से कोई नौकरी मेल नहीं खाती।">No jobs match the selected filter.</p>
+      <p data-en="${esc(EN.jobs.empty)}" data-hi="${esc(HI.jobs.empty)}">${esc(EN.jobs.empty)}</p>
       <button type="button" data-clear-filters class="fw-btn-secondary" data-en="Clear filters" data-hi="फ़िल्टर साफ करें">Clear filters</button>
     </div>
   `;
@@ -516,7 +521,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     const relatedJobs = JOBS.filter(x => x.slug !== j.slug && (x.exam_slug === j.exam_slug || x.qualification === j.qualification)).slice(0, 4);
     const closedBanner =
       j.status === 'closed'
-        ? `<div class="fw-disclaimer-box" style="margin-bottom:1.25rem;"><strong data-en="Applications Closed:" data-hi="आवेदन बंद:">Applications Closed:</strong> <span data-en=" This recruitment cycle has ended. Kept live as a reference for eligibility and photo/signature sizing." data-hi=" इस भर्ती की आवेदन तिथि समाप्त हो चुकी है। जानकारी के लिए यह पेज सुरक्षित है।">This recruitment cycle has ended. Kept live as a reference for eligibility and photo/signature sizing.</span></div>`
+        ? `<div class="fw-disclaimer-box" style="margin-bottom:1.25rem;"><strong data-en="${esc(EN.jobs.closed_title)}" data-hi="${esc(HI.jobs.closed_title)}">${esc(EN.jobs.closed_title)}</strong> <span data-en="${esc(EN.jobs.closed_body)}" data-hi="${esc(HI.jobs.closed_body)}">${esc(EN.jobs.closed_body)}</span></div>`
         : '';
 
     const jobFaqs = [
@@ -588,7 +593,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           </table>
         </div>
         <div id="eligibility" class="fw-card" style="display:flex;flex-direction:column;gap:0.75rem;">
-          <h2 class="fw-h2" data-en="Eligibility, Age Limit & Fee" data-hi="पात्रता, आयु सीमा व शुल्क">Eligibility, Age Limit &amp; Fee</h2>
+          <h2 class="fw-h2" data-en="${esc(EN.jobs.eligibility_heading)}" data-hi="${esc(HI.jobs.eligibility_heading)}">${esc(EN.jobs.eligibility_heading)}</h2>
           <p style="font-size:0.9375rem;color:#334155;" data-en="${esc(j.eligibility_en)}" data-hi="${esc(j.eligibility_hi)}">${esc(j.eligibility_en)}</p>
           <p style="font-size:0.875rem;color:#475569;"><strong data-en="Application Fee:" data-hi="आवेदन शुल्क:">Application Fee:</strong> <span data-en="${esc(j.fee_en)}" data-hi="${esc(j.fee_hi)}">${esc(j.fee_en)}</span></p>
           <p style="font-size:0.875rem;color:#475569;"><strong data-en="Payment Mode:" data-hi="भुगतान माध्यम:">Payment Mode:</strong> <span data-en="Online via UPI, Debit/Credit Card, Net Banking (verify in official notice)." data-hi="ऑनलाइन: UPI, डेबिट/क्रेडिट कार्ड, नेट बैंकिंग (आधिकारिक सूचना में पुष्टि करें)।">Online via UPI, Debit/Credit Card, Net Banking (verify in official notice).</span></p>
@@ -644,7 +649,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       </section>
 
       <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
-        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले सवाल">Frequently Asked Questions</h2>
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="${esc(EN.jobs.faqs_heading)}" data-hi="${esc(HI.jobs.faqs_heading)}">${esc(EN.jobs.faqs_heading)}</h2>
         <div style="display:flex;flex-direction:column;gap:0.75rem;">
           ${jobFaqs.map(f => `<div style="border-bottom:1px solid #f1f5f9;padding-bottom:0.625rem;">
             <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;margin-bottom:0.2rem;" data-en="${esc(f.q_en)}" data-hi="${esc(f.q_hi)}">${esc(f.q_en)}</h3>
@@ -707,8 +712,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <strong data-en="Govt Exams" data-hi="सरकारी परीक्षाएं">Govt Exams</strong></nav>
       <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;">
         <div>
-          <h1 class="fw-h1" data-en="Govt Exams Guide" data-hi="सरकारी परीक्षा मार्गदर्शिका">Govt Exams Guide</h1>
-          <p class="fw-sub" data-en="Official eligibility, upload KB/pixel specifications, exam pattern, and direct resizers for major Indian exams." data-hi="प्रमुख भारतीय परीक्षाओं की पात्रता, फोटो/हस्ताक्षर KB नियम, पैटर्न व सीधे टूल्स।">Official eligibility, upload KB/pixel specifications, exam pattern, and direct resizers for major Indian exams.</p>
+          <h1 class="fw-h1" data-en="${esc(EN.exams.h1)}" data-hi="${esc(HI.exams.h1)}">${esc(EN.exams.h1)}</h1>
+          <p class="fw-sub" data-en="${esc(EN.exams.sub)}" data-hi="${esc(HI.exams.sub)}">${esc(EN.exams.sub)}</p>
         </div>
         <span id="fw-filter-count" class="fw-badge fw-badge-slate">${EXAMS.length} shown</span>
       </div>
@@ -837,7 +842,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           </table>
         </div>
         <div class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
-          <h2 class="fw-h2" data-en="Eligibility Criteria" data-hi="पात्रता मानदंड">Eligibility Criteria</h2>
+          <h2 class="fw-h2" data-en="${esc(EN.exams.eligibility_heading)}" data-hi="${esc(HI.exams.eligibility_heading)}">${esc(EN.exams.eligibility_heading)}</h2>
           <p style="font-size:0.9375rem;color:#334155;" data-en="${esc(e.eligibility_en)}" data-hi="${esc(e.eligibility_hi)}">${esc(e.eligibility_en)}</p>
           <p style="font-size:0.8125rem;color:#475569;" data-en="Check the current cycle notification on the official portal for exact age cut-off dates and category relaxations." data-hi="सटीक आयु तिथि व वर्ग छूट के लिए आधिकारिक पोर्टल पर नवीनतम सूचना देखें।">Check the current cycle notification on the official portal for exact age cut-off dates and category relaxations.</p>
         </div>
@@ -887,7 +892,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       </section>
 
       <section id="tips" class="fw-card" style="margin-bottom:1.25rem;background:#eff6ff;border-color:#bfdbfe;">
-        <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="Top Form Rejection Prevention Tips" data-hi="फॉर्म रिजेक्ट होने से कैसे बचें">Top Form Rejection Prevention Tips</h2>
+        <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="${esc(EN.exams.tips_heading)}" data-hi="${esc(HI.exams.tips_heading)}">${esc(EN.exams.tips_heading)}</h2>
         <ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.35rem;font-size:0.875rem;color:#334155;">
           <li data-en="Use a plain white or light background with both ears visible and no caps, masks, or dark glasses." data-hi="सादे सफेद/हल्के बैकग्राउंड पर दोनों कान दिखने वाली साफ फोटो लगाएं (बिना टोपी/चश्मा)।">Use a plain white or light background with both ears visible and no caps, masks, or dark glasses.</li>
           <li data-en="Sign in running hand on plain white paper with black/blue ink — avoid ALL CAPS block letters." data-hi="सादे सफेद कागज़ पर रनिंग हैंड में हस्ताक्षर करें — कैपिटल अक्षरों से बचें।">Sign in running hand on plain white paper with black/blue ink — avoid ALL CAPS block letters.</li>
@@ -896,7 +901,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       </section>
 
       <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
-        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले सवाल">Frequently Asked Questions</h2>
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="${esc(EN.jobs.faqs_heading)}" data-hi="${esc(HI.jobs.faqs_heading)}">${esc(EN.jobs.faqs_heading)}</h2>
         <div style="display:flex;flex-direction:column;gap:0.75rem;">
           ${examFaqs.map(f => `<div style="border-bottom:1px solid #f1f5f9;padding-bottom:0.625rem;">
             <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;margin-bottom:0.2rem;" data-en="${esc(f.q_en)}" data-hi="${esc(f.q_hi)}">${esc(f.q_en)}</h3>
@@ -959,10 +964,10 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <strong data-en="Tools" data-hi="टूल्स">Tools</strong></nav>
       <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;">
         <div>
-          <h1 class="fw-h1" data-en="Free On-Device Tools" data-hi="फ्री ऑन-डिवाइस टूल्स">Free On-Device Tools</h1>
-          <p class="fw-sub" data-en="All 30 tools run 100% inside your browser. Zero login, zero server upload." data-hi="सभी 30 टूल्स सीधे आपके ब्राउज़र में चलते हैं — बिना लॉगिन, बिना अपलोड।">All 30 tools run 100% inside your browser. Zero login, zero server upload.</p>
+          <h1 class="fw-h1" data-en="${esc(EN.tools.h1)}" data-hi="${esc(HI.tools.h1)}">${esc(EN.tools.h1)}</h1>
+          <p class="fw-sub" data-en="${esc(EN.tools.sub)}" data-hi="${esc(HI.tools.sub)}">${esc(EN.tools.sub)}</p>
         </div>
-        <span class="fw-trust-pill" data-en="Files stay on your device" data-hi="फाइलें आपके डिवाइस पर रहती हैं">Files stay on your device</span>
+        <span class="fw-trust-pill" data-en="${esc(EN.chrome.privacy_short)}" data-hi="${esc(HI.chrome.privacy_short)}">${esc(EN.chrome.privacy_short)}</span>
       </div>
     </section>
 
@@ -1017,7 +1022,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           <h1 class="fw-h1" data-en="${esc(t.en.title)}" data-hi="${esc(t.hi.title)}">${esc(t.en.title)}</h1>
           <p class="fw-sub" data-en="${esc(t.en.desc)}" data-hi="${esc(t.hi.desc)}">${esc(t.en.desc)}</p>
         </div>
-        <span class="fw-trust-pill" data-en="Files stay on your device" data-hi="फाइलें आपके डिवाइस पर रहती हैं">Files stay on your device</span>
+        <span class="fw-trust-pill" data-en="${esc(EN.chrome.privacy_short)}" data-hi="${esc(HI.chrome.privacy_short)}">${esc(EN.chrome.privacy_short)}</span>
       </div>
 
       <!-- Interactive tool immediately above the fold -->
@@ -1106,7 +1111,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           <h1 class="fw-h1" data-en="${esc(p.title_en)}" data-hi="${esc(p.title_hi)}">${esc(p.title_en)}</h1>
           <p class="fw-sub" data-en="${esc(p.summary_en)}" data-hi="${esc(p.summary_hi)}">${esc(p.summary_en)}</p>
         </div>
-        <span class="fw-trust-pill" data-en="Files stay on your device" data-hi="फाइलें आपके डिवाइस पर रहती हैं">Files stay on your device</span>
+        <span class="fw-trust-pill" data-en="${esc(EN.chrome.privacy_short)}" data-hi="${esc(HI.chrome.privacy_short)}">${esc(EN.chrome.privacy_short)}</span>
       </div>
 
       ${interactiveBlock}
@@ -1133,7 +1138,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       </div>
 
       <section class="fw-card">
-        <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले सवाल">Frequently Asked Questions</h2>
+        <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="${esc(EN.jobs.faqs_heading)}" data-hi="${esc(HI.jobs.faqs_heading)}">${esc(EN.jobs.faqs_heading)}</h2>
         <div class="divide-y divide-slate-200">
           ${p.faqs.map(f => `<details style="padding:0.75rem 0;"><summary style="font-weight:700;cursor:pointer;font-size:0.9375rem;" data-en="${esc(f.q_en)}" data-hi="${esc(f.q_hi)}">${esc(f.q_en)}</summary><p style="margin-top:0.4rem;font-size:0.875rem;color:#475569;" data-en="${esc(f.a_en)}" data-hi="${esc(f.a_hi)}">${esc(f.a_en)}</p></details>`).join('')}
         </div>
@@ -1186,8 +1191,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <strong data-en="Schemes & Loans" data-hi="योजनाएं व लोन">Schemes &amp; Loans</strong></nav>
       <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;">
         <div>
-          <h1 class="fw-h1" data-en="Govt Schemes & Loans" data-hi="सरकारी योजनाएं व लोन">Govt Schemes &amp; Loans</h1>
-          <p class="fw-sub" data-en="Plain-language guides for Central & State welfare schemes, subsidies, education loans & MSME credit — always linking to official portals." data-hi="केंद्र व राज्य कल्याण योजनाओं, सब्सिडी, शिक्षा ऋण व बिजनेस लोन की सरल जानकारी और आधिकारिक लिंक।">Plain-language guides for Central &amp; State welfare schemes, subsidies, education loans &amp; MSME credit — always linking to official portals.</p>
+          <h1 class="fw-h1" data-en="${esc(EN.schemes.h1)}" data-hi="${esc(HI.schemes.h1)}">${esc(EN.schemes.h1)}</h1>
+          <p class="fw-sub" data-en="${esc(EN.schemes.sub)}" data-hi="${esc(HI.schemes.sub)}">${esc(EN.schemes.sub)}</p>
         </div>
         <span id="fw-filter-count" class="fw-badge fw-badge-slate">${SCHEMES.length} shown</span>
       </div>
@@ -1293,13 +1298,13 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 
       <div id="benefits" class="fw-grid-2" style="margin-bottom:1.25rem;">
         <div class="fw-card">
-          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Key Benefits" data-hi="मुख्य लाभ">Key Benefits</h2>
+          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="${esc(EN.schemes.benefits_heading)}" data-hi="${esc(HI.schemes.benefits_heading)}">${esc(EN.schemes.benefits_heading)}</h2>
           <ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.45rem;font-size:0.9375rem;color:#334155;">
             ${sc.benefits_en.map((b, i) => `<li data-en="${esc(b)}" data-hi="${esc(sc.benefits_hi[i] || b)}">${esc(b)}</li>`).join('')}
           </ul>
         </div>
         <div id="eligibility" class="fw-card">
-          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Who Can Apply (Eligibility)" data-hi="कौन आवेदन कर सकता है">Who Can Apply (Eligibility)</h2>
+          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="${esc(EN.schemes.eligibility_heading)}" data-hi="${esc(HI.schemes.eligibility_heading)}">${esc(EN.schemes.eligibility_heading)}</h2>
           <ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.45rem;font-size:0.9375rem;color:#334155;">
             ${sc.eligibility_en.map((el, i) => `<li data-en="${esc(el)}" data-hi="${esc(sc.eligibility_hi[i] || el)}">${esc(el)}</li>`).join('')}
           </ul>
@@ -1309,13 +1314,13 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 
       <div id="documents" class="fw-grid-2" style="margin-bottom:1.25rem;">
         <div class="fw-card">
-          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Documents Required" data-hi="आवश्यक दस्तावेज़">Documents Required</h2>
+          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="${esc(EN.schemes.docs_heading)}" data-hi="${esc(HI.schemes.docs_heading)}">${esc(EN.schemes.docs_heading)}</h2>
           <ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.375rem;font-size:0.9375rem;color:#334155;">
             ${sc.docs_en.map((d, i) => `<li data-en="${esc(d)}" data-hi="${esc(sc.docs_hi[i] || d)}">${esc(d)}</li>`).join('')}
           </ul>
         </div>
         <div class="fw-card" style="background-color:#eff6ff;border-color:#bfdbfe;display:flex;flex-direction:column;gap:0.625rem;">
-          <h2 class="fw-h2" data-en="Prep Documents Free" data-hi="दस्तावेज़ फ्री तैयार करें">Prep Documents Free</h2>
+          <h2 class="fw-h2" data-en="${esc(EN.schemes.prep_heading)}" data-hi="${esc(HI.schemes.prep_heading)}">${esc(EN.schemes.prep_heading)}</h2>
           <p style="font-size:0.875rem;color:#334155;" data-en="Use FormWaala on-device tools to resize or merge files privately before uploading." data-hi="अपलोड से पहले ऑन-डिवाइस टूल्स से दस्तावेज़ तैयार करें।">Use FormWaala on-device tools to resize or merge files privately before uploading.</p>
           <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
             ${sc.prep_tools.map(pt => `<a href="/tools/${pt.slug}/" class="fw-btn-secondary" data-en="${esc(pt.en)} →" data-hi="${esc(pt.hi)} →">${esc(pt.en)} →</a>`).join('')}
@@ -1334,12 +1339,12 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       </section>
 
       <div class="fw-disclaimer-box" style="margin-bottom:1.25rem;">
-        <strong data-en="OTP & Scam Safety Reminder:" data-hi="OTP व ठगी से सुरक्षा चेतावनी:">OTP &amp; Scam Safety Reminder:</strong>
-        <span data-en=" Never share your bank OTP, Aadhaar OTP, or pay any agent for government schemes. Always apply directly on the official .gov.in portal above." data-hi=" किसी भी अनजान व्यक्ति को बैंक/आधार OTP न बताएं और न ही किसी एजेंट को पैसे दें। हमेशा ऊपर दिए आधिकारिक सरकारी पोर्टल से ही आवेदन करें।"> Never share your bank OTP, Aadhaar OTP, or pay any agent for government schemes. Always apply directly on the official .gov.in portal above.</span>
+        <strong data-en="${esc(EN.schemes.safety_title)}" data-hi="${esc(HI.schemes.safety_title)}">${esc(EN.schemes.safety_title)}</strong>
+        <span data-en="${esc(EN.schemes.safety_body)}" data-hi="${esc(HI.schemes.safety_body)}">${esc(EN.schemes.safety_body)}</span>
       </div>
 
       <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
-        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले सवाल">Frequently Asked Questions</h2>
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="${esc(EN.jobs.faqs_heading)}" data-hi="${esc(HI.jobs.faqs_heading)}">${esc(EN.jobs.faqs_heading)}</h2>
         <div style="display:flex;flex-direction:column;gap:0.75rem;">
           ${schemeFaqs.map(f => `<div style="border-bottom:1px solid #f1f5f9;padding-bottom:0.625rem;">
             <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;margin-bottom:0.2rem;" data-en="${esc(f.q_en)}" data-hi="${esc(f.q_hi)}">${esc(f.q_en)}</h3>
@@ -1427,8 +1432,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 
     <div style="display:flex;flex-direction:column;gap:1.25rem;">
       <section id="about" class="fw-card">
-        <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="About FormWaala" data-hi="FormWaala के बारे में">About FormWaala</h2>
-        <p style="font-size:0.9375rem;color:#334155;" data-en="FormWaala is a simple, free civic utility platform built for Indian job seekers, students, families, and small shopkeepers. It brings together official exam/job pointers, welfare scheme guides, and 30 fast browser-based document tools in one clean interface." data-hi="FormWaala भारतीय नौकरी खोजने वालों, छात्रों, परिवारों और छोटे दुकानदारों के लिए बनाया गया एक सरल, नि:शुल्क प्लेटफॉर्म है। यहाँ आधिकारिक परीक्षा/नौकरी लिंक, सरकारी योजनाएं और 30 तेज ब्राउज़र-आधारित टूल एक ही जगह उपलब्ध हैं।">FormWaala is a simple, free civic utility platform built for Indian job seekers, students, families, and small shopkeepers. It brings together official exam/job pointers, welfare scheme guides, and 30 fast browser-based document tools in one clean interface.</p>
+        <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="${esc(EN.trust.about_h2)}" data-hi="${esc(HI.trust.about_h2)}">${esc(EN.trust.about_h2)}</h2>
+        <p style="font-size:0.9375rem;color:#334155;" data-en="${esc(EN.trust.about_p)}" data-hi="${esc(HI.trust.about_p)}">${esc(EN.trust.about_p)}</p>
       </section>
 
       <section id="disclaimer" class="fw-card" style="border-color:#fecaca;background-color:#fef2f2;">
