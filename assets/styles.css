@@ -1453,6 +1453,72 @@ html.dark .fw-search-wrap:focus-within::before { opacity: 0.95; }
 }
 .fw-mnav-link[aria-current="page"] { color: #1d4ed8; font-weight: 700; }
 
+/* Visual 2x2 mobile / 4-col desktop pillar cards */
+.fw-pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.875rem;
+}
+@media (min-width: 1024px) {
+  .fw-pillar-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+}
+.fw-pillar-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding: 1.125rem;
+  border-radius: 16px;
+}
+@media (min-width: 640px) {
+  .fw-pillar-card { padding: 1.375rem; }
+}
+.fw-pillar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.fw-pillar-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.fw-pillar-icon-green { background: #ecfdf5; color: #059669; }
+.fw-pillar-icon-blue { background: #eff6ff; color: #2563eb; }
+.fw-pillar-icon-slate { background: #f1f5f9; color: #334155; }
+.fw-pillar-icon-amber { background: #fffbeb; color: #b45309; }
+html.dark .fw-pillar-icon-green { background: #064e3b; color: #6ee7b7; }
+html.dark .fw-pillar-icon-blue { background: #1e3a8a; color: #93c5fd; }
+html.dark .fw-pillar-icon-slate { background: #1e293b; color: #cbd5e1; }
+html.dark .fw-pillar-icon-amber { background: #451a03; color: #fcd34d; }
+.fw-pillar-num {
+  font-family: var(--fw-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.375rem;
+  font-weight: 800;
+  color: var(--fw-text-primary);
+  line-height: 1;
+}
+html.dark .fw-pillar-num { color: #f8fafc; }
+.fw-pillar-title {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--fw-text-primary);
+}
+html.dark .fw-pillar-title { color: #f8fafc; }
+.fw-pillar-meta {
+  font-size: 0.78125rem;
+  font-weight: 600;
+  color: var(--fw-text-muted);
+  line-height: 1.35;
+}
+html.dark .fw-pillar-meta { color: #94a3b8; }
+
 .fw-footer {
   background-color: #ffffff;
   border-top: 1px solid var(--fw-border);

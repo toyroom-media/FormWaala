@@ -208,7 +208,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/styles.css?v=20261231h" />
+  <link rel="stylesheet" href="/assets/styles.css?v=20261231i" />
   <script>try{if(localStorage.getItem('fw-theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}</script>
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -302,7 +302,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     <div style="display:flex;flex-direction:column;gap:0.75rem;">
       <span class="fw-badge fw-badge-blue" style="width:fit-content;" data-en="FormWaala V1 Live" data-hi="FormWaala V1 लाइव">FormWaala V1 Live</span>
       <h2 id="fw-v1-popup-title" class="fw-h2" data-en="Welcome to FormWaala V1" data-hi="FormWaala V1 में स्वागत है">Welcome to FormWaala V1</h2>
-      <p style="font-size:0.9375rem;line-height:1.5;color:#334155;" data-en="India’s free, bilingual guide for govt jobs, exams, welfare schemes & loans — plus private on-device photo, signature & PDF tools linked to official portals." data-hi="सरकारी नौकरी, परीक्षा, कल्याण योजनाओं और लोन की सरल जानकारी — साथ ही मुफ्त ऑन-डिवाइस फोटो, साइन व PDF टूल्स। बिना लॉगिन, सीधे आधिकारिक पोर्टल लिंक के साथ।">India’s free, bilingual guide for govt jobs, exams, welfare schemes &amp; loans — plus private on-device photo, signature &amp; PDF tools linked to official portals.</p>
+      <p style="font-size:0.9375rem;line-height:1.5;color:#334155;" data-en="Jobs, exams, schemes & 30 private on-device tools — free, no login, official .gov.in links." data-hi="नौकरी, परीक्षा, योजना व 30 फ्री ऑन-डिवाइस टूल्स — बिना लॉगिन, आधिकारिक लिंक।">Jobs, exams, schemes &amp; 30 private on-device tools — free, no login, official .gov.in links.</p>
       <div style="display:flex;justify-content:flex-end;gap:0.5rem;margin-top:0.25rem;">
         <button type="button" id="fw-v1-popup-close" class="fw-btn-primary" data-en="Got it" data-hi="समझ गया">Got it</button>
       </div>
@@ -311,7 +311,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 
   <div id="toast" role="status" aria-live="polite" class="fixed bottom-20 md:bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-xl"></div>
   <script src="/assets/data.js" defer></script>
-  <script src="/assets/v1.js?v=20261231h" defer></script>
+  <script src="/assets/v1.js?v=20261231i" defer></script>
   ${extraScripts}
 </body>
 </html>`;
@@ -352,28 +352,40 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       </div>
     </section>
 
-    <!-- Section 2: 4 Pillar Cards -->
+    <!-- Section 2: 4 Visual Pillar Cards (2×2 on mobile, 4-col on desktop) -->
     <section class="fw-section">
-      <div class="fw-grid-4">
-        <a href="/jobs/" class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
-          <span class="fw-badge fw-badge-green" style="width:fit-content;">${JOBS.length} <span data-en="Jobs" data-hi="भर्तियाँ">Jobs</span></span>
-          <h2 class="fw-h2" data-en="${esc(EN.home.pillars.jobs_title)}" data-hi="${esc(HI.home.pillars.jobs_title)}">${esc(EN.home.pillars.jobs_title)}</h2>
-          <p style="font-size:0.875rem;color:#475569;" data-en="${esc(EN.home.pillars.jobs_desc)}" data-hi="${esc(HI.home.pillars.jobs_desc)}">${esc(EN.home.pillars.jobs_desc)}</p>
+      <div class="fw-pillar-grid">
+        <a href="/jobs/" class="fw-card fw-pillar-card">
+          <div class="fw-pillar-top">
+            <span class="fw-pillar-icon fw-pillar-icon-green" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+            <span class="fw-pillar-num">${JOBS.length}</span>
+          </div>
+          <h2 class="fw-pillar-title" data-en="${esc(EN.home.pillars.jobs_title)}" data-hi="${esc(HI.home.pillars.jobs_title)}">${esc(EN.home.pillars.jobs_title)}</h2>
+          <span class="fw-pillar-meta" data-en="${esc(EN.home.pillars.jobs_desc)}" data-hi="${esc(HI.home.pillars.jobs_desc)}">${esc(EN.home.pillars.jobs_desc)}</span>
         </a>
-        <a href="/exams/" class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
-          <span class="fw-badge fw-badge-blue" style="width:fit-content;">${EXAMS.length} <span data-en="Exams" data-hi="परीक्षाएं">Exams</span></span>
-          <h2 class="fw-h2" data-en="${esc(EN.home.pillars.exams_title)}" data-hi="${esc(HI.home.pillars.exams_title)}">${esc(EN.home.pillars.exams_title)}</h2>
-          <p style="font-size:0.875rem;color:#475569;" data-en="${esc(EN.home.pillars.exams_desc)}" data-hi="${esc(HI.home.pillars.exams_desc)}">${esc(EN.home.pillars.exams_desc)}</p>
+        <a href="/exams/" class="fw-card fw-pillar-card">
+          <div class="fw-pillar-top">
+            <span class="fw-pillar-icon fw-pillar-icon-blue" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+            <span class="fw-pillar-num">${EXAMS.length}</span>
+          </div>
+          <h2 class="fw-pillar-title" data-en="${esc(EN.home.pillars.exams_title)}" data-hi="${esc(HI.home.pillars.exams_title)}">${esc(EN.home.pillars.exams_title)}</h2>
+          <span class="fw-pillar-meta" data-en="${esc(EN.home.pillars.exams_desc)}" data-hi="${esc(HI.home.pillars.exams_desc)}">${esc(EN.home.pillars.exams_desc)}</span>
         </a>
-        <a href="/tools/" class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
-          <span class="fw-badge fw-badge-slate" style="width:fit-content;">${FW_TOOLS.length} <span data-en="Free Tools" data-hi="फ्री टूल्स">Free Tools</span></span>
-          <h2 class="fw-h2" data-en="${esc(EN.home.pillars.tools_title)}" data-hi="${esc(HI.home.pillars.tools_title)}">${esc(EN.home.pillars.tools_title)}</h2>
-          <p style="font-size:0.875rem;color:#475569;" data-en="${esc(EN.home.pillars.tools_desc)}" data-hi="${esc(HI.home.pillars.tools_desc)}">${esc(EN.home.pillars.tools_desc)}</p>
+        <a href="/tools/" class="fw-card fw-pillar-card">
+          <div class="fw-pillar-top">
+            <span class="fw-pillar-icon fw-pillar-icon-slate" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></span>
+            <span class="fw-pillar-num">${FW_TOOLS.length}</span>
+          </div>
+          <h2 class="fw-pillar-title" data-en="${esc(EN.home.pillars.tools_title)}" data-hi="${esc(HI.home.pillars.tools_title)}">${esc(EN.home.pillars.tools_title)}</h2>
+          <span class="fw-pillar-meta" data-en="${esc(EN.home.pillars.tools_desc)}" data-hi="${esc(HI.home.pillars.tools_desc)}">${esc(EN.home.pillars.tools_desc)}</span>
         </a>
-        <a href="/schemes/" class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
-          <span class="fw-badge fw-badge-amber" style="width:fit-content;">${SCHEMES.length} <span data-en="Schemes & Loans" data-hi="योजनाएं व लोन">Schemes &amp; Loans</span></span>
-          <h2 class="fw-h2" data-en="${esc(EN.home.pillars.schemes_title)}" data-hi="${esc(HI.home.pillars.schemes_title)}">${esc(EN.home.pillars.schemes_title)}</h2>
-          <p style="font-size:0.875rem;color:#475569;" data-en="${esc(EN.home.pillars.schemes_desc)}" data-hi="${esc(HI.home.pillars.schemes_desc)}">${esc(EN.home.pillars.schemes_desc)}</p>
+        <a href="/schemes/" class="fw-card fw-pillar-card">
+          <div class="fw-pillar-top">
+            <span class="fw-pillar-icon fw-pillar-icon-amber" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg></span>
+            <span class="fw-pillar-num">${SCHEMES.length}</span>
+          </div>
+          <h2 class="fw-pillar-title" data-en="${esc(EN.home.pillars.schemes_title)}" data-hi="${esc(HI.home.pillars.schemes_title)}">${esc(EN.home.pillars.schemes_title)}</h2>
+          <span class="fw-pillar-meta" data-en="${esc(EN.home.pillars.schemes_desc)}" data-hi="${esc(HI.home.pillars.schemes_desc)}">${esc(EN.home.pillars.schemes_desc)}</span>
         </a>
       </div>
     </section>
