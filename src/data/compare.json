@@ -1,0 +1,133 @@
+[
+  {
+    "slug": "ilovepdf-alternative-on-device",
+    "type": "Alternatives",
+    "title": "Free On-Device iLovePDF & Smallpdf Alternatives (2026)",
+    "summary": "Compare privacy-first browser PDF tools that never upload Aadhaar, PAN, or marksheets to cloud servers.",
+    "updated": "2026-12-31",
+    "verdict": "Choose FormWaala when privacy matters most (Aadhaar, PAN, marksheets, salary slips) or when you want zero task limits on phone. Cloud suites like iLovePDF/Smallpdf remain strong for heavy desktop Office-to-PDF batch workflows.",
+    "disclosure": "Published by FormWaala (independent utility platform). Competitor strengths are noted fairly as of Dec 2026.",
+    "matrix": {
+      "caption": "On-Device Browser Tools vs Cloud PDF Suites",
+      "headers": ["Feature", "FormWaala", "iLovePDF / Smallpdf (Free Tier)"],
+      "rows": [
+        ["Files stay on device (zero upload)", "Yes — 100% local", "No — uploaded to servers"],
+        ["Free without login", "Yes — all 30 tools", "Partial — daily task/size limits"],
+        ["Watermark on output", "Never", "Varies by tool/plan"],
+        ["Exam photo & signature presets", "Yes — built in", "No (PDF focus)"],
+        ["Heavy Office → PDF conversion", "Basic image/PDF tools", "Strong cloud engines"],
+        ["Price", "₹0 (Free)", "Free tier + paid Pro plans"]
+      ]
+    },
+    "items": [
+      { "name": "FormWaala PDF Suite", "best_for": "Aadhaar, PAN, marksheets & exam uploads", "note": "Merge, split, compress, scan, lock, watermark & convert inside your browser with zero uploads.", "url": "/tools/pdf-compressor/" },
+      { "name": "iLovePDF", "best_for": "Desktop Office conversions & cloud sync", "note": "Mature multi-tool cloud suite with strong Word/Excel/PPT conversion and desktop apps.", "url": "https://www.ilovepdf.com/" },
+      { "name": "Smallpdf", "best_for": "Teams needing e-sign & Drive workflows", "note": "Polished UI with cloud integrations; free tier has strict daily limits.", "url": "https://smallpdf.com/" }
+    ],
+    "ctas": [
+      { "label": "Open PDF Compressor →", "href": "/tools/pdf-compressor/", "primary": true },
+      { "label": "All 30 Free Tools", "href": "/tools/" }
+    ],
+    "faqs": [
+      { "q": "Why avoid uploading Aadhaar or PAN to random PDF sites?", "a": "Cloud PDF sites temporarily store uploaded files on remote servers. Local on-device tools like FormWaala process everything directly inside your browser tab." },
+      { "q": "Are FormWaala PDF tools really free with no daily cap?", "a": "Yes — compress, merge, split, scan, watermark, and password-protect PDFs as many times as you need without logging in." }
+    ]
+  },
+  {
+    "slug": "sarkari-result-alternative",
+    "type": "Alternatives",
+    "title": "Clean Sarkari Result Alternatives (EN/HI + Built-In Tools)",
+    "summary": "Compare modern, ad-light Indian govt job portals with official .gov.in links, bilingual support, and built-in photo/PDF resizers.",
+    "updated": "2026-12-31",
+    "verdict": "FormWaala fits users who want a clean, mobile-friendly Material Design 3.0 interface, Hindi/English toggle, dark mode, 443 govt schemes, and 30 document tools right next to job updates. Legacy portals like SarkariResult and FreeJobAlert remain popular for their long-standing brand history and rapid manual alerts.",
+    "disclosure": "Published by FormWaala. We respect legacy job portals and verify every FormWaala listing links directly to official .gov.in / .nic.in portals.",
+    "matrix": {
+      "caption": "FormWaala vs Traditional Sarkari Job Portals",
+      "headers": ["Feature", "FormWaala", "Traditional Link-Farm Portals"],
+      "rows": [
+        ["Clean mobile-first M3 design", "Yes — airy & dark mode", "Dense multi-column tables"],
+        ["English / Hindi instant toggle", "Yes — built in", "Mostly single-language"],
+        ["Built-in photo, sign & PDF tools", "Yes — 30 on-device tools", "Usually external links"],
+        ["Govt welfare schemes & loans", "Yes — 443 Central & State", "Rarely covered"],
+        ["Official .gov.in / .nic.in links", "Yes — verified on every page", "Yes"],
+        ["Years online / legacy traffic", "New (V1 launch)", "Very high (10+ years)"]
+      ]
+    },
+    "items": [
+      { "name": "FormWaala", "best_for": "One clean app for Jobs, Exams, Schemes & 30 Form Tools", "note": "Pairs 168 jobs, 208 exams & 443 schemes with instant local photo/signature/PDF resizers.", "url": "/jobs/" },
+      { "name": "Official .gov.in Portals", "best_for": "Final verification & fee payment", "note": "Always apply and pay fees solely on ssc.gov.in, upsc.gov.in, rrbapply.gov.in, ibps.in, or state PSC sites.", "url": "/trust/" }
+    ],
+    "ctas": [
+      { "label": "Browse Latest Govt Jobs →", "href": "/jobs/", "primary": true },
+      { "label": "View Official Portal Directory", "href": "/trust/" }
+    ],
+    "faqs": [
+      { "q": "Is FormWaala a government website?", "a": "No — FormWaala is an independent helper platform. Always submit forms and pay fees on the official .gov.in or .nic.in site." },
+      { "q": "Does FormWaala stay live for Admit Cards and Results after a form closes?", "a": "Yes — closed job pages remain live with a clear status banner instead of returning a 404 error." }
+    ]
+  },
+  {
+    "slug": "best-govt-exam-photo-resizers-india",
+    "type": "Roundup",
+    "title": "Best Free Govt Exam Photo & Signature Resizers (India 2026)",
+    "summary": "Ranked overview of browser tools for resizing SSC, UPSC, RRB, IBPS, NEET, and PAN photos & signatures without blur or login.",
+    "updated": "2026-12-31",
+    "verdict": "For exact Indian exam KB limits, zero uploads, and 4×6 print sheets in one place, FormWaala gives the fastest mobile workflow. Desktop power users may still keep local editors like GIMP or Photoshop for complex retouching.",
+    "disclosure": "Published by FormWaala. Ranked strictly on privacy, India exam presets, mobile usability, and zero-login speed.",
+    "matrix": {
+      "caption": "Criteria Comparison (Dec 2026)",
+      "headers": ["Tool", "India Exam Presets", "On-Device Privacy", "4×6 Print Sheet", "Cost"],
+      "rows": [
+        ["FormWaala Presets", "Yes (SSC/UPSC/RRB/IBPS/NEET/PAN)", "Yes — zero upload", "Yes (8 photos)", "Free"],
+        ["Passport Photo Maker", "Yes (3.5×4.5 cm, PAN, Visa)", "Yes — zero upload", "Yes", "Free"],
+        ["Signature Resizer", "Yes (10–20 KB running hand)", "Yes — zero upload", "N/A", "Free"],
+        ["Desktop Editors (GIMP)", "Manual setup", "Yes (offline app)", "Manual layout", "Free"]
+      ]
+    },
+    "items": [
+      { "name": "FormWaala Photo Resizer (20–200 KB)", "best_for": "Quick mobile KB targeting", "note": "Hit exact 20 KB, 50 KB, 100 KB, or 200 KB targets in seconds on any phone.", "url": "/tools/photo-resizer-200kb/" },
+      { "name": "FormWaala Signature Resizer", "best_for": "SSC / IBPS 10–20 KB signatures", "note": "Crop margins tightly and keep pen strokes sharp without server uploads.", "url": "/tools/signature-resizer/" },
+      { "name": "FormWaala Passport Photo Maker", "best_for": "Cyber cafés & home printing", "note": "Generates ready-to-print 4×6 inch sheets with 8 photos and cut guides.", "url": "/tools/passport-photo-maker/" }
+    ],
+    "ctas": [
+      { "label": "Open Photo Resizer →", "href": "/tools/photo-resizer-200kb/", "primary": true },
+      { "label": "Exam Photo Size Chart", "href": "/blog/govt-exam-photo-signature-size-chart/" }
+    ],
+    "faqs": [
+      { "q": "Which photo resizer works best for SSC & IBPS?", "a": "Use a tool with exact 10–20 KB signature and 20–50 KB photo controls and live preview — like FormWaala's dedicated presets." },
+      { "q": "Can I resize photos directly on an Android phone?", "a": "Yes — FormWaala runs inside Chrome on Android with no app installation needed." }
+    ]
+  },
+  {
+    "slug": "free-pdf-compressor-comparison",
+    "type": "Comparison",
+    "title": "Compress PDF Below 200KB: Local vs Cloud Tools Compared",
+    "summary": "Side-by-side comparison of browser-based local PDF compression vs server-upload PDF compressors for govt forms and KYC docs.",
+    "updated": "2026-12-31",
+    "verdict": "Use local browser compression for Aadhaar, PAN, income certificates, caste certificates, and bank statements. Use cloud compressors only for non-sensitive large marketing decks when device RAM is limited.",
+    "disclosure": "Published by FormWaala. All feature notes reflect public behavior as of Dec 2026.",
+    "matrix": {
+      "caption": "Local Browser vs Cloud Server PDF Compression",
+      "headers": ["Factor", "Local (FormWaala)", "Cloud Upload Compressor"],
+      "rows": [
+        ["Document leaves your device?", "Never", "Yes — uploaded over internet"],
+        ["Data usage on 4G mobile", "Minimal (page JS only)", "Uploads full multi-MB PDF + downloads result"],
+        ["Speed for 1–5 page govt forms", "Instant", "Depends on upload bandwidth"],
+        ["Login / daily cap", "None", "Often 2 free tasks/day"],
+        ["Multi-hundred-page ebooks", "Limited by phone RAM", "Better on cloud servers"]
+      ]
+    },
+    "items": [
+      { "name": "FormWaala PDF Compressor", "best_for": "Sensitive KYC, marksheets & scholarship PDFs", "note": "Compresses scans cleanly under 100–500 KB directly in your browser.", "url": "/tools/pdf-compressor/" },
+      { "name": "FormWaala PDF Scanner", "best_for": "Turning phone photos into neat PDFs", "note": "Capture, crop, and combine pages cleanly before compressing.", "url": "/tools/pdf-scanner/" }
+    ],
+    "ctas": [
+      { "label": "Compress PDF Now →", "href": "/tools/pdf-compressor/", "primary": true },
+      { "label": "200KB PDF Guide", "href": "/blog/compress-pdf-below-200kb-without-blur/" }
+    ],
+    "faqs": [
+      { "q": "Does local PDF compression work on slow mobile data?", "a": "Yes — because the PDF is never uploaded to a server, compression runs fast even on weak 4G." },
+      { "q": "How do I keep text readable under 200 KB?", "a": "Scan in bright daylight, crop dark desk edges, and choose grayscale/balanced mode." }
+    ]
+  }
+]

@@ -15,6 +15,7 @@ const SCHEMES = readJson('schemes.json');
 const BLOG = fs.existsSync(path.join(ROOT, 'src/data/blog.json')) ? readJson('blog.json') : [];
 const TOOL_SEO = fs.existsSync(path.join(ROOT, 'src/data/tool-seo.json')) ? readJson('tool-seo.json') : {};
 const DEEP = fs.existsSync(path.join(ROOT, 'src/data/deep-details.json')) ? readJson('deep-details.json') : { jobs: {}, exams: {}, schemes: {} };
+const COMPARE = fs.existsSync(path.join(ROOT, 'src/data/compare.json')) ? readJson('compare.json') : [];
 const renderDeepTable = d => {
   if (!d || !d.rows || !d.rows.length) return '';
   return `<section class="fw-card" style="margin-bottom:1.25rem;">
@@ -165,6 +166,10 @@ const SEARCH_INDEX = [
     t: post.title_en, th: post.title_hi, b: 'Guide', bh: 'गाइड', u: `/blog/${post.slug}/`,
     s: `${post.title_en} ${post.title_hi} ${post.category} ${post.summary_en}`.toLowerCase(),
   })),
+  ...COMPARE.map(c => ({
+    t: c.title, th: c.title, b: 'Compare', bh: 'तुलना', u: `/compare/${c.slug}/`,
+    s: `${c.title} ${c.type} ${c.summary}`.toLowerCase(),
+  })),
 ];
 writeFile('assets/search-index.js', `window.FW_SEARCH_INDEX = ${JSON.stringify(SEARCH_INDEX)};\n`);
 
@@ -312,6 +317,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           <a href="/tools/" class="hover:underline" data-en="${esc(EN.nav.tools)}" data-hi="${esc(HI.nav.tools)}">${esc(EN.nav.tools)}</a>
           <a href="/schemes/" class="hover:underline" data-en="${esc(EN.nav.schemes_short)}" data-hi="${esc(HI.nav.schemes_short)}">${esc(EN.nav.schemes_short)}</a>
           <a href="/blog/" class="hover:underline" data-en="Guides" data-hi="गाइड">Guides</a>
+          <a href="/compare/" class="hover:underline" data-en="Compare" data-hi="तुलना">Compare</a>
           <a href="/trust/" class="fw-link" data-en="${esc(EN.chrome.trust_link)}" data-hi="${esc(HI.chrome.trust_link)}">${esc(EN.chrome.trust_link)}</a>
         </div>
       </div>
@@ -1805,6 +1811,145 @@ if (BLOG.length > 0) {
 }
 
 /* =========================================================================
+   6c. COMPETITOR COMPARISONS (/compare/ & /compare/{slug}/)
+   ========================================================================= */
+if (COMPARE.length > 0) {
+  const cmpHubBody = `
+    <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <strong>Compare</strong></nav>
+    <div style="margin-bottom:1.25rem;">
+      <h1 class="fw-h1">Comparisons &amp; Alternatives</h1>
+      <p class="fw-sub">Fair, side-by-side reviews of privacy-first tools &amp; govt job portals.</p>
+    </div>
+    <div class="fw-grid-2">
+      ${COMPARE.map(c => `<a href="/compare/${c.slug}/" class="fw-card fw-card-hub">
+        <div class="fw-card-stack">
+          <div class="fw-meta-row">
+            <span class="fw-badge fw-badge-blue">${esc(c.type)}</span>
+            <span class="fw-badge fw-badge-slate">Updated ${esc(fmtDate(c.updated))}</span>
+          </div>
+          <h2 class="fw-card-title">${esc(c.title)}</h2>
+          <p class="fw-card-desc">${esc(c.summary)}</p>
+        </div>
+        <div class="fw-card-foot">
+          <span class="fw-link">Compare →</span>
+        </div>
+      </a>`).join('')}
+    </div>
+  `;
+  writeFile(
+    'compare/index.html',
+    pageShell({
+      route: '/compare/',
+      nav: 'compare',
+      title: 'Comparisons & Alternatives | FormWaala',
+      description: 'Compare on-device PDF & photo tools vs cloud suites and modern govt job portals vs legacy link farms.',
+      jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'FormWaala Comparisons', url: `${SITE_URL}/compare/` },
+      body: cmpHubBody,
+    })
+  );
+  trackUrl('/compare/', '0.85', 'monthly', today, 'compare');
+
+  for (const c of COMPARE) {
+    const others = COMPARE.filter(x => x.slug !== c.slug);
+    const cmpBody = `
+      <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <a href="/compare/">Compare</a> <span>/</span> <strong>${esc(c.type)}</strong></nav>
+      <header style="margin-bottom:1.25rem;">
+        <div class="fw-meta-row" style="margin-bottom:0.5rem;">
+          <span class="fw-badge fw-badge-blue">${esc(c.type)}</span>
+          <span class="fw-badge fw-badge-green">Updated ${esc(fmtDate(c.updated))}</span>
+        </div>
+        <h1 class="fw-h1">${esc(c.title)}</h1>
+        <p class="fw-sub">${esc(c.summary)}</p>
+      </header>
+
+      <div style="display:flex;flex-wrap:wrap;gap:0.625rem;margin-bottom:1.25rem;">
+        ${(c.ctas || []).map(l => `<a href="${esc(l.href)}" class="${l.primary ? 'fw-btn-primary' : 'fw-btn-secondary'}">${esc(l.label)}</a>`).join('')}
+      </div>
+
+      <section class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.5rem;">Verdict</h2>
+        <p>${esc(c.verdict)}</p>
+        <p style="margin-top:0.5rem;font-size:0.8125rem;"><em>${esc(c.disclosure)}</em></p>
+      </section>
+
+      <section class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;">${esc(c.matrix.caption)}</h2>
+        <div class="fw-table-wrap">
+          <table class="fw-table">
+            <thead><tr>${c.matrix.headers.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+            <tbody>${c.matrix.rows.map(r => `<tr>${r.map((cell, ci) => `<td>${ci === 0 ? `<strong>${esc(cell)}</strong>` : esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="fw-grid-3" style="margin-bottom:1.25rem;">
+        ${(c.items || []).map(it => `<div class="fw-card fw-card-hub">
+          <div class="fw-card-stack">
+            <h3 class="fw-card-title">${esc(it.name)}</h3>
+            <span class="fw-badge fw-badge-slate" style="width:fit-content;">${esc(it.best_for)}</span>
+            <p class="fw-card-desc">${esc(it.note)}</p>
+          </div>
+          <a href="${esc(it.url)}"${/^https?:/.test(it.url) ? ' target="_blank" rel="noopener noreferrer"' : ''} class="fw-link">Open ${/^https?:/.test(it.url) ? '↗' : '→'}</a>
+        </div>`).join('')}
+      </section>
+
+      <section class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;">FAQs</h2>
+        <div style="display:grid;gap:0.5rem;">
+          ${(c.faqs || []).map(f => `<details style="border:1px solid #e2e8f0;border-radius:10px;padding:0.75rem 1rem;"><summary style="font-weight:700;cursor:pointer;">${esc(f.q)}</summary><p style="margin-top:0.45rem;">${esc(f.a)}</p></details>`).join('')}
+        </div>
+      </section>
+
+      <section>
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;">More Comparisons</h2>
+        <div class="fw-grid-3">
+          ${others.map(o => `<a href="/compare/${o.slug}/" class="fw-card fw-card-hub">
+            <h3 class="fw-card-title">${esc(o.title)}</h3>
+            <span class="fw-link">Compare →</span>
+          </a>`).join('')}
+        </div>
+      </section>
+    `;
+    writeFile(
+      `compare/${c.slug}/index.html`,
+      pageShell({
+        route: `/compare/${c.slug}/`,
+        nav: 'compare',
+        title: `${c.title} | FormWaala`,
+        description: c.summary,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            breadcrumbLd([['Home', '/'], ['Compare', '/compare/'], [c.title, `/compare/${c.slug}/`]]),
+            {
+              '@type': 'ItemList',
+              name: c.title,
+              numberOfItems: (c.items || []).length,
+              itemListElement: (c.items || []).map((it, idx) => ({
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: it.name,
+                url: /^https?:/.test(it.url) ? it.url : `${SITE_URL}${it.url}`,
+              })),
+            },
+            {
+              '@type': 'FAQPage',
+              mainEntity: (c.faqs || []).map(f => ({
+                '@type': 'Question',
+                name: f.q,
+                acceptedAnswer: { '@type': 'Answer', text: f.a },
+              })),
+            },
+          ],
+        },
+        body: cmpBody,
+      })
+    );
+    trackUrl(`/compare/${c.slug}/`, '0.8', 'monthly', c.updated, 'compare');
+  }
+}
+
+/* =========================================================================
    7. robots.txt, Split Sitemaps + sitemap-index.xml + sitemap.xml & _redirects
    ========================================================================= */
 writeFile(
@@ -1821,7 +1966,7 @@ const buildUrlset = urls =>
 writeFile('sitemap.xml', buildUrlset(SITEMAP_URLS));
 
 // Split sitemaps + sitemap-index.xml (since total URLs > 100)
-const buckets = ['core', 'jobs', 'exams', 'tools', 'schemes', 'blog'];
+const buckets = ['core', 'jobs', 'exams', 'tools', 'schemes', 'blog', 'compare'];
 for (const b of buckets) {
   writeFile(`sitemap-${b}.xml`, buildUrlset(SITEMAP_URLS.filter(u => u.bucket === b)));
 }
