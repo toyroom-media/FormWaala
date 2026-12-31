@@ -1517,6 +1517,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <a href="#disclaimer" class="fw-chip" data-en="Disclaimer" data-hi="अस्वीकरण">Disclaimer</a>
       <a href="#portals" class="fw-chip" data-en="Official Portals" data-hi="आधिकारिक पोर्टल">Official Portals</a>
       <a href="#privacy" class="fw-chip" data-en="Privacy Policy" data-hi="प्राइवेसी नीति">Privacy Policy</a>
+      <a href="#cookies-ads" class="fw-chip" data-en="Cookies &amp; Ads" data-hi="कुकीज़ व विज्ञापन">Cookies &amp; Ads</a>
+      <a href="#terms" class="fw-chip" data-en="Terms" data-hi="शर्तें">Terms</a>
       <a href="#contact" class="fw-chip" data-en="Contact" data-hi="संपर्क">Contact</a>
     </div>
 
@@ -1550,6 +1552,21 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           <li data-en="No files are ever uploaded to FormWaala servers." data-hi="कोई भी फाइल FormWaala के सर्वर पर अपलोड नहीं होती।">No files are ever uploaded to FormWaala servers.</li>
           <li data-en="No login, signup, phone number, or OTP is required to use any tool." data-hi="किसी भी टूल का उपयोग करने के लिए लॉगिन, फोन नंबर या OTP की ज़रूरत नहीं है।">No login, signup, phone number, or OTP is required to use any tool.</li>
         </ul>
+      </section>
+
+      <section id="cookies-ads" class="fw-card">
+        <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="Cookies, Analytics &amp; Third-Party Advertising" data-hi="कुकीज़, एनालिटिक्स व विज्ञापन नीति">Cookies, Analytics &amp; Third-Party Advertising</h2>
+        <ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.4rem;font-size:0.9375rem;color:#334155;">
+          <li data-en="FormWaala uses Google Tag Manager / Analytics to understand aggregate page traffic and improve site speed." data-hi="FormWaala ट्रैफिक समझने और वेबसाइट की गति सुधारने के लिए Google Tag Manager / Analytics का उपयोग करता है।">FormWaala uses Google Tag Manager / Analytics to understand aggregate page traffic and improve site speed.</li>
+          <li data-en="Third-party vendors, including Google (AdSense), may use cookies to serve ads based on a user’s prior visits to this website or other websites." data-hi="तीसरे पक्ष के विक्रेता, जिनमें Google (AdSense) शामिल है, पिछली विज़िट के आधार पर विज्ञापन दिखाने हेतु कुकीज़ का उपयोग कर सकते हैं।">Third-party vendors, including Google (AdSense), may use cookies to serve ads based on a user’s prior visits to this website or other websites.</li>
+          <li>Google’s use of advertising cookies enables it and its partners to serve ads based on your visit to FormWaala and/or other sites on the Internet. You may opt out of personalized advertising by visiting <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer" class="fw-link">Google Ads Settings ↗</a> or review <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" class="fw-link">How Google uses information ↗</a>.</li>
+          <li data-en="Advertising and analytics cookies never have access to photos, signatures, or PDFs processed inside our local browser tools." data-hi="विज्ञापन या एनालिटिक्स कुकीज़ की पहुंच आपके स्थानीय ब्राउज़र टूल्स में प्रोसेस हुई किसी भी फोटो या PDF तक नहीं होती।">Advertising and analytics cookies never have access to photos, signatures, or PDFs processed inside our local browser tools.</li>
+        </ul>
+      </section>
+
+      <section id="terms" class="fw-card">
+        <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="Terms of Use" data-hi="उपयोग की शर्तें">Terms of Use</h2>
+        <p style="font-size:0.9375rem;color:#334155;" data-en="FormWaala is provided free as an informational and document-utility aid. Dates, vacancies, fees, and scheme rules can change at any time by the issuing authority — always verify final details on the linked official .gov.in or .nic.in portal before submitting an application or making a payment." data-hi="FormWaala सूचना और दस्तावेज़ सहायता के रूप में निःशुल्क उपलब्ध है। तिथियाँ, रिक्तियाँ, शुल्क और योजना नियम कभी भी बदल सकते हैं — आवेदन या भुगतान से पहले हमेशा आधिकारिक .gov.in या .nic.in पोर्टल पर अंतिम पुष्टि करें।">FormWaala is provided free as an informational and document-utility aid. Dates, vacancies, fees, and scheme rules can change at any time by the issuing authority — always verify final details on the linked official <code>.gov.in</code> or <code>.nic.in</code> portal before submitting an application or making a payment.</p>
       </section>
 
       <section id="contact" class="fw-card">
