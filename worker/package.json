@@ -1,0 +1,12 @@
+{
+  "name": "formwaala-jobs-cron",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --test-scheduled",
+    "deploy": "wrangler deploy",
+    "dry-run": "node scripts/dry-run.mjs",
+    "typecheck": "tsc --noEmit"
+  }
+}

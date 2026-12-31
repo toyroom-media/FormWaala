@@ -1,0 +1,267 @@
+[
+  {
+    "slug": "pmmy-mudra-loan",
+    "kind": "loan",
+    "sector": "Business / MSME",
+    "title_en": "PMMY Mudra Loan (Shishu, Kishore, Tarun)",
+    "title_hi": "PMMY मुद्रा लोन (शिशु, किशोर, तरुण)",
+    "summary_en": "Collateral-free business loans up to ₹10–20 lakh for micro enterprises, shopkeepers, and self-employed citizens.",
+    "summary_hi": "दुकानदारों, छोटे व्यापारियों व स्व-रोजगार के लिए बिना गारंटी ₹10–20 लाख तक का बिजनेस लोन।",
+    "benefits_en": [
+      "Shishu: loans up to ₹50,000 for starting a new business.",
+      "Kishore: loans from ₹50,001 to ₹5 lakh for growing businesses.",
+      "Tarun / Tarun Plus: ₹5 lakh to ₹10–20 lakh for established micro units with clean repayment."
+    ],
+    "benefits_hi": [
+      "शिशु: नया व्यवसाय शुरू करने के लिए ₹50,000 तक का लोन।",
+      "किशोर: व्यवसाय बढ़ाने के लिए ₹50,001 से ₹5 लाख तक।",
+      "तरुण / तरुण प्लस: सफल भुगतान वाले व्यवसायों के लिए ₹5 लाख से ₹10–20 लाख।"
+    ],
+    "eligibility_en": [
+      "Indian citizen aged 18+ with a viable non-farm income-generating business plan.",
+      "No prior default record with any bank or financial institution."
+    ],
+    "eligibility_hi": [
+      "18+ भारतीय नागरिक जिसके पास गैर-कृषि व्यवसाय की योजना हो।",
+      "किसी भी बैंक में पिछला डिफ़ॉल्ट रिकॉर्ड न हो।"
+    ],
+    "docs_en": ["Aadhaar Card & PAN Card", "Passport-size Photograph", "Business proof / quotation of equipment", "Last 6 months bank statement"],
+    "docs_hi": ["आधार कार्ड व PAN कार्ड", "पासपोर्ट साइज फोटो", "व्यवसाय प्रमाण / कोटेशन", "पिछले 6 माह का बैंक स्टेटमेंट"],
+    "prep_tools": [
+      { "slug": "photo-resizer-200kb", "en": "Resize Applicant Photo", "hi": "फोटो रिसाइज़ करें" },
+      { "slug": "pdf-merge", "en": "Merge KYC PDF", "hi": "KYC PDF जोड़ें" }
+    ],
+    "official_url": "https://www.jansamarth.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pmegp-loan",
+    "kind": "loan",
+    "sector": "Business / MSME",
+    "title_en": "PMEGP Employment Generation Subsidy Loan",
+    "title_hi": "PMEGP रोजगार सृजन सब्सिडी लोन",
+    "summary_en": "Credit-linked subsidy scheme offering 15%–35% margin money subsidy for setting up new micro manufacturing or service units.",
+    "summary_hi": "नए लघु उद्योग या सेवा इकाई लगाने के लिए 15% से 35% तक सरकारी सब्सिडी वाला लोन।",
+    "benefits_en": [
+      "Project cost up to ₹50 lakh (manufacturing) and ₹20 lakh (service).",
+      "Subsidy up to 25% (urban) and 35% (rural) for special categories."
+    ],
+    "benefits_hi": [
+      "मैन्युफैक्चरिंग के लिए ₹50 लाख व सेवा क्षेत्र के लिए ₹20 लाख तक प्रोजेक्ट।",
+      "विशेष वर्गों के लिए शहरी क्षेत्र में 25% व ग्रामीण में 35% तक सब्सिडी।"
+    ],
+    "eligibility_en": [
+      "Any individual above 18 years of age.",
+      "Minimum 8th pass required for projects above ₹10 lakh (manufacturing) or ₹5 lakh (service)."
+    ],
+    "eligibility_hi": [
+      "18 वर्ष से अधिक आयु का कोई भी भारतीय नागरिक।",
+      "₹10 लाख से ऊपर (निर्माण) या ₹5 लाख (सेवा) हेतु न्यूनतम 8वीं पास।"
+    ],
+    "docs_en": ["Aadhaar & PAN", "Detailed Project Report (PDF)", "Caste / Category Certificate (if applicable)", "Passport Photo"],
+    "docs_hi": ["आधार व PAN", "प्रोजेक्ट रिपोर्ट (PDF)", "जाति प्रमाण पत्र (यदि लागू हो)", "पासपोर्ट फोटो"],
+    "prep_tools": [
+      { "slug": "pdf-compressor", "en": "Compress Project PDF", "hi": "प्रोजेक्ट PDF कंप्रेस करें" },
+      { "slug": "passport-photo-maker", "en": "Passport Photo Sheet", "hi": "पासपोर्ट फोटो शीट" }
+    ],
+    "official_url": "https://www.kviconline.gov.in/pmegpeportal/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-vidyalaxmi-education-loan",
+    "kind": "loan",
+    "sector": "Students",
+    "title_en": "PM-Vidyalaxmi Education Loan",
+    "title_hi": "PM-विद्यालक्ष्मी एजुकेशन लोन",
+    "summary_en": "Collateral-free, guarantor-free education loans and interest subvention for meritorious students admitted to top QHEIs.",
+    "summary_hi": "शीर्ष उच्च शिक्षण संस्थानों में प्रवेश पाने वाले छात्रों के लिए बिना गारंटी शिक्षा ऋण व ब्याज सब्सिडी।",
+    "benefits_en": [
+      "Up to ₹7.5 lakh backed by 75% government credit guarantee.",
+      "3% interest subvention for families with annual income up to ₹8 lakh."
+    ],
+    "benefits_hi": [
+      "₹7.5 लाख तक 75% सरकारी क्रेडिट गारंटी।",
+      "₹8 लाख तक की वार्षिक आय वाले परिवारों के लिए 3% ब्याज छूट।"
+    ],
+    "eligibility_en": [
+      "Meritorious Indian students securing admission on merit in eligible Quality Higher Educational Institutions (QHEIs).",
+      "Not availing any other central scholarship or interest subvention."
+    ],
+    "eligibility_hi": [
+      "पात्र शीर्ष उच्च शिक्षण संस्थानों में मेरिट के आधार पर प्रवेश।",
+      "किसी अन्य केंद्रीय छात्रवृत्ति या ब्याज सब्सिडी का लाभ न ले रहा हो।"
+    ],
+    "docs_en": ["Admission Letter (PDF)", "10th & 12th Marksheets", "Family Income Certificate", "Aadhaar & Student Photo"],
+    "docs_hi": ["एडमिशन लेटर (PDF)", "10वीं व 12वीं मार्कशीट", "आय प्रमाण पत्र", "आधार व छात्र फोटो"],
+    "prep_tools": [
+      { "slug": "pdf-scanner", "en": "Scan Marksheets to PDF", "hi": "मार्कशीट स्कैन करें" },
+      { "slug": "pdf-merge", "en": "Combine Documents PDF", "hi": "दस्तावेज़ PDF जोड़ें" }
+    ],
+    "official_url": "https://pmvidyalaxmi.co.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pmay-u-2",
+    "kind": "scheme",
+    "sector": "Housing",
+    "title_en": "PM Awas Yojana – Urban 2.0 (PMAY-U 2.0)",
+    "title_hi": "पीएम आवास योजना – शहरी 2.0 (PMAY-U 2.0)",
+    "summary_en": "Financial assistance and interest subsidy for eligible urban EWS, LIG, and MIG families to build, buy, or rent affordable homes.",
+    "summary_hi": "शहरी EWS, LIG और MIG परिवारों को पक्का घर बनाने या खरीदने के लिए वित्तीय सहायता व ब्याज सब्सिडी।",
+    "benefits_en": [
+      "Up to ₹2.5 lakh central assistance under BLC / AHP verticals.",
+      "4% interest subsidy on home loans up to ₹8 lakh under ISS."
+    ],
+    "benefits_hi": [
+      "BLC / AHP के तहत ₹2.5 लाख तक केंद्रीय सहायता।",
+      "ISS के तहत ₹8 लाख तक होम लोन पर 4% ब्याज सब्सिडी।"
+    ],
+    "eligibility_en": [
+      "Family must not own a pucca house anywhere in India.",
+      "EWS (up to ₹3L/yr), LIG (₹3L–₹6L/yr), or MIG (₹6L–₹9L/yr) annual income."
+    ],
+    "eligibility_hi": [
+      "परिवार के पास भारत में कहीं भी पक्का घर न हो।",
+      "EWS (₹3 लाख तक), LIG (₹3–6 लाख) या MIG (₹6–9 लाख) वार्षिक आय।"
+    ],
+    "docs_en": ["Aadhaar of Family Members", "Income Certificate", "Bank Account Passbook", "Land / Address Proof"],
+    "docs_hi": ["परिवार के आधार कार्ड", "आय प्रमाण पत्र", "बैंक पासबुक", "भूमि / पता प्रमाण"],
+    "prep_tools": [
+      { "slug": "pdf-compressor", "en": "Compress Income PDF", "hi": "आय PDF कंप्रेस करें" },
+      { "slug": "photo-resizer-200kb", "en": "Resize Family Photo", "hi": "फोटो रिसाइज़ करें" }
+    ],
+    "official_url": "https://pmay-urban.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-surya-ghar",
+    "kind": "scheme",
+    "sector": "Solar",
+    "title_en": "PM Surya Ghar: Muft Bijli Yojana",
+    "title_hi": "पीएम सूर्य घर: मुफ्त बिजली योजना",
+    "summary_en": "Rooftop solar subsidy up to ₹78,000 directly into your bank account plus up to 300 units free monthly electricity.",
+    "summary_hi": "छत पर सोलर पैनल लगाने पर सीधे बैंक खाते में ₹78,000 तक सब्सिडी व हर माह 300 यूनिट तक मुफ्त बिजली।",
+    "benefits_en": [
+      "₹30,000 subsidy for 1 kW • ₹60,000 for 2 kW • ₹78,000 for 3 kW or above.",
+      "Collateral-free low-interest solar loans available through JanSamarth."
+    ],
+    "benefits_hi": [
+      "1 kW पर ₹30,000 • 2 kW पर ₹60,000 • 3 kW या अधिक पर ₹78,000 सब्सिडी।",
+      "जनसमर्थ के माध्यम से कम ब्याज पर सोलर लोन उपलब्ध।"
+    ],
+    "eligibility_en": [
+      "Indian homeowner with a suitable rooftop and valid electricity connection.",
+      "Must not have availed any other rooftop solar subsidy."
+    ],
+    "eligibility_hi": [
+      "उपयुक्त छत व वैध बिजली कनेक्शन वाला भारतीय गृहस्वामी।",
+      "पहले कोई अन्य रूफटॉप सोलर सब्सिडी न ली हो।"
+    ],
+    "docs_en": ["Latest Electricity Bill (PDF/JPG)", "Bank Account / Cancelled Cheque", "Roof Photograph"],
+    "docs_hi": ["ताज़ा बिजली बिल (PDF/JPG)", "बैंक पासबुक / कैंसल्ड चेक", "छत की फोटो"],
+    "prep_tools": [
+      { "slug": "file-converter", "en": "Convert Bill to PDF/JPG", "hi": "बिल को PDF/JPG में बदलें" },
+      { "slug": "photo-resizer-200kb", "en": "Resize Roof Photo", "hi": "फोटो रिसाइज़ करें" }
+    ],
+    "official_url": "https://pmsuryaghar.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "ayushman-vay-vandana",
+    "kind": "scheme",
+    "sector": "Health",
+    "title_en": "Ayushman Bharat Vay Vandana Card (70+)",
+    "title_hi": "आयुष्मान भारत वय वंदना कार्ड (70+ वरिष्ठ नागरिक)",
+    "summary_en": "Free ₹5 lakh annual health cover for every senior citizen aged 70 and above — regardless of income.",
+    "summary_hi": "70 वर्ष या उससे अधिक आयु के सभी वरिष्ठ नागरिकों के लिए आय की परवाह किए बिना ₹5 लाख का मुफ्त स्वास्थ्य बीमा।",
+    "benefits_en": [
+      "₹5 lakh cashless hospitalization cover per year across empanelled hospitals.",
+      "Available to all 70+ citizens irrespective of socio-economic status."
+    ],
+    "benefits_hi": [
+      "सूचीबद्ध अस्पतालों में प्रति वर्ष ₹5 लाख तक कैशलेस इलाज।",
+      "बिना किसी आय सीमा के सभी 70+ नागरिकों के लिए उपलब्ध।"
+    ],
+    "eligibility_en": [
+      "Indian citizen aged 70 years or older (verified via Aadhaar DOB).",
+      "Complete simple e-KYC on beneficiary.nha.gov.in."
+    ],
+    "eligibility_hi": [
+      "70 वर्ष या अधिक आयु का भारतीय नागरिक (आधार जन्म तिथि से)।",
+      "beneficiary.nha.gov.in पर आसान e-KYC पूरा करें।"
+    ],
+    "docs_en": ["Aadhaar Card (with active mobile OTP)", "Recent Photo (optional for card print)"],
+    "docs_hi": ["आधार कार्ड (सक्रिय मोबाइल OTP सहित)", "हाल की फोटो"],
+    "prep_tools": [
+      { "slug": "photo-resizer-200kb", "en": "Resize Senior Photo", "hi": "फोटो रिसाइज़ करें" }
+    ],
+    "official_url": "https://beneficiary.nha.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "nsp-scholarships",
+    "kind": "scheme",
+    "sector": "Students",
+    "title_en": "National Scholarship Portal (NSP)",
+    "title_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP)",
+    "summary_en": "Single government gateway for Pre-Matric, Post-Matric, Merit-cum-Means & Central Sector student scholarships.",
+    "summary_hi": "प्री-मैट्रिक, पोस्ट-मैट्रिक व केंद्रीय छात्रवृत्ति के लिए एक ही सरकारी पोर्टल।",
+    "benefits_en": [
+      "Direct Benefit Transfer (DBT) straight into the student's Aadhaar-seeded bank account.",
+      "Covers Central, UGC, AICTE, and multiple State scholarship schemes."
+    ],
+    "benefits_hi": [
+      "सीधे छात्र के आधार-लिंक्ड बैंक खाते में DBT भुगतान।",
+      "केंद्रीय, UGC, AICTE और राज्य स्तर की अनेक छात्रवृत्तियाँ शामिल।"
+    ],
+    "eligibility_en": [
+      "Students enrolled in recognized schools/colleges meeting scheme income & marks criteria.",
+      "Valid One-Time Registration (OTR) ID on NSP."
+    ],
+    "eligibility_hi": [
+      "मान्यता प्राप्त स्कूल/कॉलेज में अध्ययनरत व आय/अंक मानदंड पूरे करने वाले छात्र।",
+      "NSP पर वैध One-Time Registration (OTR)।"
+    ],
+    "docs_en": ["Bonafide Student Certificate", "Previous Year Marksheet", "Income & Caste Certificate", "Aadhaar & Bank Passbook"],
+    "docs_hi": ["बोनाफाइड प्रमाण पत्र", "पिछले वर्ष की मार्कशीट", "आय व जाति प्रमाण पत्र", "आधार व बैंक पासबुक"],
+    "prep_tools": [
+      { "slug": "pdf-compressor", "en": "Compress Certificates PDF", "hi": "प्रमाण पत्र PDF कंप्रेस करें" },
+      { "slug": "pdf-scanner", "en": "Scan Bonafide Form", "hi": "फॉर्म स्कैन करें" }
+    ],
+    "official_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-vishwakarma",
+    "kind": "scheme",
+    "sector": "Farmers",
+    "title_en": "PM Vishwakarma Scheme (Artisans & Rural Crafts)",
+    "title_hi": "पीएम विश्वकर्मा योजना (कारीगर व शिल्पकार)",
+    "summary_en": "Collateral-free credit up to ₹3 lakh at 5% interest, ₹15,000 toolkit e-voucher, and skill stipend for 18 traditional trades.",
+    "summary_hi": "18 पारंपरिक व्यवसायों के कारीगरों को 5% ब्याज पर ₹3 लाख तक लोन, ₹15,000 टूलकिट व प्रशिक्षण भत्ता।",
+    "benefits_en": [
+      "₹15,000 e-voucher toolkit incentive after basic verification.",
+      "₹1 lakh (first tranche) + ₹2 lakh (second tranche) loan at concessional 5% interest."
+    ],
+    "benefits_hi": [
+      "बुनियादी सत्यापन के बाद ₹15,000 टूलकिट ई-वाउचर।",
+      "5% रियायती ब्याज दर पर ₹1 लाख व ₹2 लाख का लोन।"
+    ],
+    "eligibility_en": [
+      "Artisans/craftspeople aged 18+ working with hands in 18 notified trades (carpenter, tailor, potter, blacksmith, etc.).",
+      "Only one member per family is eligible."
+    ],
+    "eligibility_hi": [
+      "18 अधिसूचित पारंपरिक व्यवसायों (बढ़ई, दर्जी, कुम्हार, लोहार आदि) में काम करने वाले 18+ कारीगर।",
+      "प्रति परिवार केवल एक सदस्य पात्र।"
+    ],
+    "docs_en": ["Aadhaar Card", "Bank Account Passbook", "Mobile Number linked to Aadhaar", "Ration Card (optional)"],
+    "docs_hi": ["आधार कार्ड", "बैंक पासबुक", "आधार से लिंक मोबाइल नंबर", "राशन कार्ड (वैकल्पिक)"],
+    "prep_tools": [
+      { "slug": "photo-resizer-200kb", "en": "Resize Applicant Photo", "hi": "फोटो रिसाइज़ करें" },
+      { "slug": "pdf-merge", "en": "Merge Verification Docs", "hi": "दस्तावेज़ PDF जोड़ें" }
+    ],
+    "official_url": "https://pmvishwakarma.gov.in/",
+    "last_verified": "2026-12-31"
+  }
+]

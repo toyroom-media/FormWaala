@@ -1,0 +1,124 @@
+[
+  {
+    "slug": "ssc-cgl",
+    "title_en": "SSC CGL (Combined Graduate Level)",
+    "title_hi": "SSC CGL (संयुक्त स्नातक स्तरीय परीक्षा)",
+    "short_code": "SSC CGL",
+    "category": "SSC",
+    "conducting_body": "Staff Selection Commission (SSC)",
+    "summary_en": "National exam for Group B & C officer posts across central government ministries, Income Tax, GST, CBI & CAG.",
+    "summary_hi": "केंद्र सरकार के मंत्रालयों, आयकर, GST, CBI व CAG में ग्रुप B व C पदों के लिए राष्ट्रीय परीक्षा।",
+    "eligibility_en": "Bachelor's degree in any discipline from a recognized university. Age limit typically 18–32 years (varies by post, with category relaxation).",
+    "eligibility_hi": "किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक डिग्री। आयु सीमा सामान्यतः 18–32 वर्ष (पद के अनुसार)।",
+    "official_url": "https://ssc.gov.in/",
+    "preset_slug": "ssc-cgl-signature",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      { "doc_en": "Photograph", "doc_hi": "फोटो", "size": "20–50 KB", "dims": "3.5 × 4.5 cm (JPG)", "notes_en": "No cap/spectacles; live webcam on OTR", "notes_hi": "बिना टोपी/चश्मे के; OTR पर लाइव फोटो" },
+      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "10–20 KB", "dims": "4.0 × 2.0 cm (JPG)", "notes_en": "Running hand, black/blue ink", "notes_hi": "रनिंग हैंड, काली/नीली स्याही" }
+    ]
+  },
+  {
+    "slug": "rrb-ntpc",
+    "title_en": "RRB NTPC (Non-Technical Popular Categories)",
+    "title_hi": "RRB NTPC (रेलवे गैर-तकनीकी श्रेणियाँ)",
+    "short_code": "RRB NTPC",
+    "category": "Railways",
+    "conducting_body": "Railway Recruitment Boards (RRB)",
+    "summary_en": "Major Indian Railways recruitment for Station Master, Goods Train Manager, Clerk, Typist & Accounts posts.",
+    "summary_hi": "स्टेशन मास्टर, गुड्स ट्रेन मैनेजर, क्लर्क, टाइपिस्ट व अकाउंट्स पदों के लिए भारतीय रेलवे भर्ती।",
+    "eligibility_en": "12th Pass (Undergraduate level posts) or Graduate (Graduate level posts). Age 18–36 years depending on post and category.",
+    "eligibility_hi": "12वीं पास (अंडरग्रेजुएट पद) या स्नातक (ग्रेजुएट पद)। आयु सीमा 18–36 वर्ष (पद अनुसार)।",
+    "official_url": "https://www.rrbapply.gov.in/",
+    "preset_slug": "rrb-ntpc-photo",
+    "photo_preset_slug": "rrb-ntpc-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      { "doc_en": "Photograph", "doc_hi": "फोटो", "size": "30–70 KB", "dims": "320 × 240 px (JPG)", "notes_en": "Plain white background", "notes_hi": "सादा सफेद बैकग्राउंड" },
+      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "30–70 KB", "dims": "140 × 60 px (JPG)", "notes_en": "Black/blue ink, no block letters", "notes_hi": "काली/नीली स्याही, ब्लॉक अक्षर नहीं" }
+    ]
+  },
+  {
+    "slug": "ibps-po",
+    "title_en": "IBPS PO (Probationary Officer)",
+    "title_hi": "IBPS PO (प्रोबेशनरी ऑफिसर)",
+    "short_code": "IBPS PO",
+    "category": "Banking",
+    "conducting_body": "Institute of Banking Personnel Selection",
+    "summary_en": "Common national exam for Probationary Officer / Management Trainee recruitment across 11 public sector banks.",
+    "summary_hi": "11 सरकारी बैंकों में प्रोबेशनरी ऑफिसर / मैनेजमेंट ट्रेनी भर्ती के लिए राष्ट्रीय परीक्षा।",
+    "eligibility_en": "Graduation in any discipline from a recognized university. Age limit: 20–30 years (relaxations per govt rules).",
+    "eligibility_hi": "किसी भी विषय में स्नातक डिग्री। आयु सीमा: 20–30 वर्ष (नियमानुसार छूट)।",
+    "official_url": "https://www.ibps.in/",
+    "preset_slug": "ibps-po-photo",
+    "photo_preset_slug": "ibps-po-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      { "doc_en": "Photograph", "doc_hi": "फोटो", "size": "20–50 KB", "dims": "200 × 230 px (JPG)", "notes_en": "Light/white background", "notes_hi": "हल्का/सफेद बैकग्राउंड" },
+      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "10–20 KB", "dims": "140 × 60 px (JPG)", "notes_en": "Black ink only, no ALL CAPS", "notes_hi": "केवल काली स्याही, कैपिटल नहीं" },
+      { "doc_en": "Left Thumb Impression", "doc_hi": "बाएं अंगूठे का निशान", "size": "20–50 KB", "dims": "240 × 240 px (JPG)", "notes_en": "Black/blue ink on white paper", "notes_hi": "सफेद कागज़ पर काली/नीली स्याही" }
+    ]
+  },
+  {
+    "slug": "upsc-cse",
+    "title_en": "UPSC CSE (Civil Services Examination)",
+    "title_hi": "UPSC CSE (सिविल सेवा परीक्षा)",
+    "short_code": "UPSC CSE",
+    "category": "UPSC",
+    "conducting_body": "Union Public Service Commission",
+    "summary_en": "Premier recruitment for IAS, IPS, IFS, IRS and central Group A services via Prelims, Mains & Interview.",
+    "summary_hi": "IAS, IPS, IFS, IRS और केंद्रीय ग्रुप A सेवाओं के लिए तीन-चरणीय सर्वोच्च परीक्षा।",
+    "eligibility_en": "Graduate degree from a recognized university. Age limit: 21–32 years (general category), with attempts/age relaxations for OBC/SC/ST/PwBD.",
+    "eligibility_hi": "मान्यता प्राप्त विश्वविद्यालय से स्नातक। आयु सीमा: 21–32 वर्ष (सामान्य वर्ग)।",
+    "official_url": "https://upsconline.nic.in/",
+    "preset_slug": "upsc-cse-photo",
+    "photo_preset_slug": "upsc-cse-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      { "doc_en": "Photograph", "doc_hi": "फोटो", "size": "20–300 KB", "dims": "350×350 to 1000×1000 px", "notes_en": "Name & Date of Photo required", "notes_hi": "नीचे नाम व फोटो की तारीख अनिवार्य" },
+      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "20–300 KB", "dims": "350×350 to 1000×1000 px", "notes_en": "Square JPG on white paper", "notes_hi": "सफेद कागज़ पर वर्गाकार JPG" },
+      { "doc_en": "Photo ID Proof", "doc_hi": "फोटो पहचान पत्र", "size": "20–300 KB", "dims": "PDF", "notes_en": "Aadhaar, PAN, Passport or DL", "notes_hi": "आधार, PAN, पासपोर्ट या DL" }
+    ]
+  },
+  {
+    "slug": "neet-ug",
+    "title_en": "NEET UG (Medical Entrance Exam)",
+    "title_hi": "NEET UG (मेडिकल प्रवेश परीक्षा)",
+    "short_code": "NEET UG",
+    "category": "NTA",
+    "conducting_body": "National Testing Agency (NTA)",
+    "summary_en": "Single national entrance test for MBBS, BDS, AYUSH & BSc Nursing admissions across India.",
+    "summary_hi": "पूरे भारत में MBBS, BDS, AYUSH और BSc नर्सिंग प्रवेश के लिए एकल राष्ट्रीय परीक्षा।",
+    "eligibility_en": "10+2 passed or appearing with Physics, Chemistry, Biology/Biotechnology and English. Minimum age 17 years at admission.",
+    "eligibility_hi": "भौतिकी, रसायन, जीव विज्ञान और अंग्रेज़ी के साथ 12वीं उत्तीर्ण/अध्ययनरत। न्यूनतम आयु 17 वर्ष।",
+    "official_url": "https://exams.nta.ac.in/NEET/",
+    "preset_slug": "neet-ug-photo",
+    "photo_preset_slug": "neet-ug-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      { "doc_en": "Passport Photo", "doc_hi": "पासपोर्ट फोटो", "size": "10–200 KB", "dims": "3.5 × 4.5 cm (JPG)", "notes_en": "80% face coverage, white BG", "notes_hi": "80% चेहरा, सफेद बैकग्राउंड" },
+      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "4–30 KB", "dims": "JPG", "notes_en": "Black ink on white paper", "notes_hi": "सफेद कागज़ पर काली स्याही" }
+    ]
+  },
+  {
+    "slug": "state-police-psc",
+    "title_en": "State Police & PSC Exams (UP / Bihar / MP / RJ)",
+    "title_hi": "राज्य पुलिस और PSC परीक्षाएं (UP / बिहार / MP / RJ)",
+    "short_code": "State / PSC",
+    "category": "State",
+    "conducting_body": "UPPRPB, CSBC, MPPSC, RPSC & State Boards",
+    "summary_en": "State-level Constable, SI, Patwari, Clerk & PCS recruitments across major Hindi-belt and national states.",
+    "summary_hi": "प्रमुख राज्यों में कांस्टेबल, SI, पटवारी, क्लर्क और PCS भर्तियाँ।",
+    "eligibility_en": "10th/12th Pass for Constable & Clerical posts; Graduation for SI & PCS Officer exams.",
+    "eligibility_hi": "कांस्टेबल व क्लर्क के लिए 10वीं/12वीं पास; SI व PCS के लिए स्नातक।",
+    "official_url": "https://uppbpb.gov.in/",
+    "preset_slug": "ssc-gd-photo",
+    "photo_preset_slug": "ssc-gd-photo",
+    "last_verified": "2026-12-31",
+    "upload_specs": [
+      { "doc_en": "Photograph", "doc_hi": "फोटो", "size": "20–50 KB", "dims": "3.5 × 4.5 cm (JPG)", "notes_en": "Light/white background", "notes_hi": "हल्का/सफेद बैकग्राउंड" },
+      { "doc_en": "Signature", "doc_hi": "हस्ताक्षर", "size": "5–20 KB", "dims": "3.5 × 1.5 cm (JPG)", "notes_en": "Black ink on white paper", "notes_hi": "सफेद कागज़ पर काली स्याही" }
+    ]
+  }
+]

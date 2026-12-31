@@ -1,0 +1,13 @@
+{
+  "name": "FormWaala — Govt Jobs, Exams, Schemes & 30 Free Form Tools",
+  "short_name": "FormWaala",
+  "description": "Free 100% on-device Indian govt job prep, exam upload specs, welfare schemes, loans & 30 browser-based document tools.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1D4ED8",
+  "lang": "en-IN",
+  "categories": ["utilities", "productivity", "education"]
+}

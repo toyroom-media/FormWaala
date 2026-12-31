@@ -1,0 +1,13 @@
+name = "formwaala"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "."
+
+# Shared D1 Database (replace database_id after running: npx wrangler d1 create formwaala-jobs)
+[[d1_databases]]
+binding = "DB"
+database_name = "formwaala-jobs"
+database_id = "7ee1574b-5746-494c-bf0c-a12379fa4a2c"
+migrations_dir = "migrations"
+
+[vars]
+SITE_URL = "https://formwaala.pages.dev"

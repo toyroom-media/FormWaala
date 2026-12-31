@@ -1,0 +1,20 @@
+name = "formwaala-jobs-cron"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# Poll RSS feeds every 6 hours & auto-expire closed jobs
+[triggers]
+crons = ["0 */6 * * *"]
+
+# Shared D1 Database (replace database_id after running: npx wrangler d1 create formwaala-jobs)
+[[d1_databases]]
+binding = "DB"
+database_name = "formwaala-jobs"
+database_id = "7ee1574b-5746-494c-bf0c-a12379fa4a2c"
+migrations_dir = "../migrations"
+
+[vars]
+SITE_URL = "https://formwaala.pages.dev"
+# Set secrets via:
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put ADMIN_SECRET

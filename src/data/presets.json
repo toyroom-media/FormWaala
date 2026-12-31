@@ -1,0 +1,442 @@
+[
+  {
+    "slug": "ssc-cgl-signature",
+    "title_en": "SSC CGL / CHSL Signature (10–20 KB)",
+    "title_hi": "SSC CGL / CHSL हस्ताक्षर (10–20 KB)",
+    "short_en": "20KB Signature",
+    "short_hi": "20KB हस्ताक्षर",
+    "summary_en": "Pre-configured signature resizer matching SSC CGL and CHSL portal limits (10–20 KB JPG, horizontal crop).",
+    "summary_hi": "SSC CGL और CHSL पोर्टल लिमिट (10–20 KB JPG) के लिए तैयार हस्ताक्षर रिसाइज़र।",
+    "kind": "signature",
+    "tool_mode": "resizer",
+    "exam_slug": "ssc-cgl",
+    "min_kb": 10,
+    "max_kb": 20,
+    "width_px": null,
+    "height_px": null,
+    "width_cm": 4.0,
+    "height_cm": 2.0,
+    "dpi": null,
+    "format": "JPG",
+    "background_en": "Plain unruled white paper (black or blue ink)",
+    "background_hi": "बिना लाइन वाला सफेद कागज़ (काली या नीली स्याही)",
+    "date_stamp": false,
+    "official_url": "https://ssc.gov.in/",
+    "last_verified": "2026-12-31",
+    "tips_en": [
+      "Sign horizontally in running hand — capital/block letters are rejected.",
+      "Use black or dark blue ink on plain unruled white paper with bright even lighting.",
+      "Crop tightly around the signature so it stays crisp within 10–20 KB."
+    ],
+    "tips_hi": [
+      "सामान्य रनिंग हैंड में हस्ताक्षर करें — कैपिटल अक्षर अस्वीकार हो सकते हैं।",
+      "सादे सफेद कागज़ पर काली या गहरी नीली स्याही से साफ हस्ताक्षर करें।",
+      "10–20 KB में स्पष्ट दिखने के लिए अतिरिक्त खाली जगह क्रॉप करें।"
+    ],
+    "faqs": [
+      {
+        "q_en": "What is the SSC CGL / CHSL signature file size?",
+        "a_en": "Upload a clear JPG/JPEG file between 10 KB and 20 KB (roughly 4.0 cm wide × 2.0 cm high).",
+        "q_hi": "SSC CGL / CHSL हस्ताक्षर का साइज कितना होना चाहिए?",
+        "a_hi": "10 KB से 20 KB के बीच JPG/JPEG फाइल (लगभग 4.0 cm × 2.0 cm) अपलोड करें।"
+      },
+      {
+        "q_en": "Is my signature uploaded to any server?",
+        "a_en": "No. Compression runs 100% inside your browser and files never leave your device.",
+        "q_hi": "क्या मेरे हस्ताक्षर किसी सर्वर पर अपलोड होते हैं?",
+        "a_hi": "नहीं। प्रोसेसिंग 100% आपके ब्राउज़र में होती है।"
+      },
+      {
+        "q_en": "Can I use blue ink instead of black?",
+        "a_en": "Yes, dark blue or black ink both work well as long as the contrast against white paper is sharp.",
+        "q_hi": "क्या काली की जगह नीली स्याही चलती है?",
+        "a_hi": "हाँ, सफेद कागज़ पर साफ गहरी नीली या काली दोनों स्याही मान्य हैं।"
+      }
+    ]
+  },
+  {
+    "slug": "ssc-gd-photo",
+    "title_en": "SSC GD Photo (20–50 KB)",
+    "title_hi": "SSC GD फोटो (20–50 KB)",
+    "short_en": "SSC GD Preset",
+    "short_hi": "SSC GD प्रीसेट",
+    "summary_en": "Resize SSC GD Constable passport photos strictly to 20–50 KB JPG with optional Name & Date of Photo strip.",
+    "summary_hi": "SSC GD कांस्टेबल फोटो को 20–50 KB JPG में सेट करें, नाम व तारीख पट्टी के साथ।",
+    "kind": "photo",
+    "tool_mode": "resizer",
+    "exam_slug": "ssc-cgl",
+    "min_kb": 20,
+    "max_kb": 50,
+    "width_px": null,
+    "height_px": null,
+    "width_cm": 3.5,
+    "height_cm": 4.5,
+    "dpi": null,
+    "format": "JPG",
+    "background_en": "Plain light or white background",
+    "background_hi": "सादा हल्का या सफेद बैकग्राउंड",
+    "date_stamp": true,
+    "official_url": "https://ssc.gov.in/",
+    "last_verified": "2026-12-31",
+    "tips_en": [
+      "Remove caps, masks, and spectacles before taking the photo.",
+      "Keep both ears visible and face looking straight at the camera.",
+      "Toggle the Name & Date of Photo strip only if requested in your exam notice."
+    ],
+    "tips_hi": [
+      "टोपी, मास्क और चश्मा उतारकर सीधी फोटो लें।",
+      "दोनों कान स्पष्ट दिखें और चेहरा बिल्कुल सीधा हो।",
+      "यदि नोटिफिकेशन में ज़रूरी हो तभी नीचे नाम और तारीख की पट्टी चालू करें।"
+    ],
+    "faqs": [
+      {
+        "q_en": "What is the exact SSC GD photo size limit?",
+        "a_en": "SSC requires a JPEG photograph between 20 KB and 50 KB in 3.5 × 4.5 cm portrait ratio.",
+        "q_hi": "SSC GD फोटो का सही साइज कितना है?",
+        "a_hi": "3.5 × 4.5 cm अनुपात में 20 KB से 50 KB की JPEG फोटो।"
+      },
+      {
+        "q_en": "Should I add a Date of Photo (DOP) strip?",
+        "a_en": "Use the built-in DOP toggle whenever your specific notification asks for a printed date on the photo.",
+        "q_hi": "क्या फोटो पर तारीख (DOP) लिखना जरूरी है?",
+        "a_hi": "अपनी भर्ती सूचना के अनुसार ऊपर दिए DOP विकल्प को चालू या बंद करें।"
+      },
+      {
+        "q_en": "Does this work on Android phones?",
+        "a_en": "Yes. Everything runs locally on mobile Chrome/Edge without installing an app.",
+        "q_hi": "क्या यह मोबाइल फोन पर काम करता है?",
+        "a_hi": "हाँ, बिना ऐप इंस्टॉल किए सीधे मोबाइल ब्राउज़र में काम करता है।"
+      }
+    ]
+  },
+  {
+    "slug": "upsc-cse-photo",
+    "title_en": "UPSC CSE Photo (20–300 KB, 550×550px)",
+    "title_hi": "UPSC CSE फोटो (20–300 KB, 550×550px)",
+    "short_en": "UPSC Preset",
+    "short_hi": "UPSC प्रीसेट",
+    "summary_en": "Square UPSC Civil Services photo resizer (550×550 px, 20–300 KB JPG) with Name & Date of Photo strip enabled.",
+    "summary_hi": "UPSC सिविल सेवा के लिए 550×550 px, 20–300 KB वर्गाकार फोटो रिसाइज़र।",
+    "kind": "photo",
+    "tool_mode": "resizer",
+    "exam_slug": "upsc-cse",
+    "min_kb": 20,
+    "max_kb": 300,
+    "width_px": 550,
+    "height_px": 550,
+    "width_cm": null,
+    "height_cm": null,
+    "dpi": null,
+    "format": "JPG",
+    "background_en": "Plain white background (3/4th face coverage)",
+    "background_hi": "सादा सफेद बैकग्राउंड (3/4 भाग चेहरा)",
+    "date_stamp": true,
+    "official_url": "https://upsconline.nic.in/",
+    "last_verified": "2026-12-31",
+    "tips_en": [
+      "UPSC requires a square image between 350×350 px and 1000×1000 px — this preset outputs 550×550 px.",
+      "Print your full name and the date the photo was taken clearly at the bottom.",
+      "Ensure the photo is recent (taken within 10 days before the application opens)."
+    ],
+    "tips_hi": [
+      "UPSC को 350×350 से 1000×1000 px की वर्गाकार फोटो चाहिए — यह प्रीसेट 550×550 px बनाता है।",
+      "नीचे पूरा नाम और फोटो खिंचवाने की तारीख स्पष्ट लिखें।",
+      "फोटो हाल ही की (आवेदन शुरू होने से 10 दिन के अंदर की) होनी चाहिए।"
+    ],
+    "faqs": [
+      {
+        "q_en": "Is 550×550 px accepted by UPSC OTR?",
+        "a_en": "Yes. UPSC accepts square JPGs from 350×350 px up to 1000×1000 px between 20 KB and 300 KB.",
+        "q_hi": "क्या UPSC OTR में 550×550 px फोटो मान्य है?",
+        "a_hi": "हाँ। UPSC 350×350 से 1000×1000 px (20–300 KB) JPG स्वीकार करता है।"
+      },
+      {
+        "q_en": "Can I edit my Name and Date live?",
+        "a_en": "Yes. Type your name and DOP above and the preview updates immediately before download.",
+        "q_hi": "क्या मैं नाम और तारीख तुरंत बदल सकता हूँ?",
+        "a_hi": "हाँ, ऊपर नाम और तारीख लिखते ही प्रीव्यू तुरंत अपडेट होता है।"
+      },
+      {
+        "q_en": "Is my photo stored anywhere?",
+        "a_en": "No. FormWaala processes your photo entirely on your device.",
+        "q_hi": "क्या मेरी फोटो कहीं सेव होती है?",
+        "a_hi": "नहीं। सब कुछ आपके डिवाइस पर ही प्रोसेस होता है।"
+      }
+    ]
+  },
+  {
+    "slug": "rrb-ntpc-photo",
+    "title_en": "RRB NTPC Photo (30–70 KB)",
+    "title_hi": "RRB NTPC फोटो (30–70 KB)",
+    "short_en": "RRB NTPC Photo",
+    "short_hi": "RRB NTPC फोटो",
+    "summary_en": "Railway RRB NTPC photo resizer sized strictly between 30 KB and 70 KB JPG on a clean white background.",
+    "summary_hi": "रेलवे RRB NTPC के लिए 30–70 KB JPG फोटो तुरंत तैयार करें।",
+    "kind": "photo",
+    "tool_mode": "resizer",
+    "exam_slug": "rrb-ntpc",
+    "min_kb": 30,
+    "max_kb": 70,
+    "width_px": 320,
+    "height_px": 240,
+    "width_cm": 3.5,
+    "height_cm": 4.5,
+    "dpi": 100,
+    "format": "JPG",
+    "background_en": "Plain white background",
+    "background_hi": "सादा सफेद बैकग्राउंड",
+    "date_stamp": false,
+    "official_url": "https://www.rrbapply.gov.in/",
+    "last_verified": "2026-12-31",
+    "tips_en": [
+      "Always use a plain white background without shadows or patterns.",
+      "Do not wear dark glasses, colored lenses, or a cap.",
+      "Double-check your RRB zone CEN notice for exact pixel dimensions."
+    ],
+    "tips_hi": [
+      "बिना छाया या डिज़ाइन वाले सादे सफेद बैकग्राउंड का उपयोग करें।",
+      "धूप का चश्मा, रंगीन लेंस या टोपी न पहनें।",
+      "आवेदन से पहले अपने RRB ज़ोन की सूचना में पिक्सेल नियम देख लें।"
+    ],
+    "faqs": [
+      {
+        "q_en": "What is the RRB NTPC photo KB range?",
+        "a_en": "RRB portals generally accept JPEG photographs between 30 KB and 70 KB.",
+        "q_hi": "RRB NTPC फोटो की KB सीमा क्या है?",
+        "a_hi": "सामान्यतः 30 KB से 70 KB की JPEG फोटो मान्य होती है।"
+      },
+      {
+        "q_en": "Can I also resize my RRB signature here?",
+        "a_en": "Yes. Switch to the Signature tab inside the tool above.",
+        "q_hi": "क्या यहाँ से सिग्नेचर भी रिसाइज़ कर सकते हैं?",
+        "a_hi": "हाँ, ऊपर दिए टूल में Signature टैब चुनें।"
+      },
+      {
+        "q_en": "Is login required?",
+        "a_en": "No login, no watermark, and 100% free on-device export.",
+        "q_hi": "क्या लॉगिन जरूरी है?",
+        "a_hi": "नहीं, कोई लॉगिन या वॉटरमार्क नहीं।"
+      }
+    ]
+  },
+  {
+    "slug": "ibps-po-photo",
+    "title_en": "IBPS PO / Clerk Photo (200×230px, 20–50 KB)",
+    "title_hi": "IBPS PO / क्लर्क फोटो (200×230px, 20–50 KB)",
+    "short_en": "IBPS Photo",
+    "short_hi": "IBPS फोटो",
+    "summary_en": "Exact 200×230 pixel JPG resizer (20–50 KB) for IBPS PO, IBPS Clerk, SBI PO, and SBI Clerk applications.",
+    "summary_hi": "IBPS PO, क्लर्क व SBI फॉर्म के लिए सटीक 200×230px (20–50 KB) JPG फोटो रिसाइज़र।",
+    "kind": "photo",
+    "tool_mode": "resizer",
+    "exam_slug": "ibps-po",
+    "min_kb": 20,
+    "max_kb": 50,
+    "width_px": 200,
+    "height_px": 230,
+    "width_cm": 4.5,
+    "height_cm": 3.5,
+    "dpi": 200,
+    "format": "JPG",
+    "background_en": "Light-colored, preferably white background",
+    "background_hi": "हल्का या सफेद बैकग्राउंड",
+    "date_stamp": false,
+    "official_url": "https://www.ibps.in/",
+    "last_verified": "2026-12-31",
+    "tips_en": [
+      "IBPS portals enforce exact 200×230 px portrait dimensions and 20–50 KB size.",
+      "Avoid flash reflection on glasses or red-eye.",
+      "Keep your head centered with neutral expression and both shoulders visible."
+    ],
+    "tips_hi": [
+      "IBPS पोर्टल में 200×230 px पोर्ट्रेट साइज और 20–50 KB अनिवार्य होता है।",
+      "चश्मे पर चमक या रेड-आई से बचें।",
+      "सिर बीच में रखें और दोनों कंधे स्पष्ट दिखें।"
+    ],
+    "faqs": [
+      {
+        "q_en": "Does this preset output exact 200×230 px?",
+        "a_en": "Yes. It crops cleanly to 200×230 px without stretching and compresses to fit 20–50 KB.",
+        "q_hi": "क्या यह ठीक 200×230 px फोटो बनाता है?",
+        "a_hi": "हाँ, बिना खिंचाव के 200×230 px क्रॉप करके 20–50 KB में सेव करता है।"
+      },
+      {
+        "q_en": "Does it also work for SBI PO and Clerk?",
+        "a_en": "Yes. SBI uses the same 200×230 px, 20–50 KB JPG photograph specification.",
+        "q_hi": "क्या यह SBI PO / क्लर्क के लिए भी काम करता है?",
+        "a_hi": "हाँ, SBI का फोटो नियम भी बिल्कुल यही है।"
+      },
+      {
+        "q_en": "Are files kept private?",
+        "a_en": "100% private. Nothing is sent over the network.",
+        "q_hi": "क्या फोटो सुरक्षित है?",
+        "a_hi": "100% सुरक्षित — कुछ भी सर्वर पर नहीं जाता।"
+      }
+    ]
+  },
+  {
+    "slug": "neet-ug-photo",
+    "title_en": "NEET UG Photo (10–200 KB)",
+    "title_hi": "NEET UG फोटो (10–200 KB)",
+    "short_en": "NEET UG Photo",
+    "short_hi": "NEET UG फोटो",
+    "summary_en": "NTA NEET UG passport photo resizer (10–200 KB JPG, white background, Name & Date of Photo strip ready).",
+    "summary_hi": "NTA NEET UG के लिए 10–200 KB JPG फोटो रिसाइज़र (नाम व तारीख पट्टी सहित)।",
+    "kind": "photo",
+    "tool_mode": "resizer",
+    "exam_slug": "neet-ug",
+    "min_kb": 10,
+    "max_kb": 200,
+    "width_px": null,
+    "height_px": null,
+    "width_cm": 3.5,
+    "height_cm": 4.5,
+    "dpi": null,
+    "format": "JPG",
+    "background_en": "Plain white background (80% face coverage, ears visible)",
+    "background_hi": "सादा सफेद बैकग्राउंड (80% चेहरा, कान स्पष्ट)",
+    "date_stamp": true,
+    "official_url": "https://exams.nta.ac.in/NEET/",
+    "last_verified": "2026-12-31",
+    "tips_en": [
+      "Face must cover roughly 80% of the frame with both ears clearly visible.",
+      "Do not wear a mask or tinted glasses.",
+      "Add your Name and Date of Photo (DOP) cleanly below the portrait if specified."
+    ],
+    "tips_hi": [
+      "चेहरा फोटो के लगभग 80% भाग में हो और दोनों कान स्पष्ट दिखें।",
+      "मास्क या रंगीन चश्मा न पहनें।",
+      "आवश्यकता होने पर नीचे नाम और फोटो की तारीख जोड़ें।"
+    ],
+    "faqs": [
+      {
+        "q_en": "What is the NEET UG photo file size?",
+        "a_en": "NTA accepts passport-size photos in JPG format between 10 KB and 200 KB.",
+        "q_hi": "NEET UG फोटो का फाइल साइज कितना है?",
+        "a_hi": "10 KB से 200 KB के बीच JPG पासपोर्ट फोटो मान्य है।"
+      },
+      {
+        "q_en": "Can I use this for JEE Main too?",
+        "a_en": "Yes. JEE Main uses the same 10–200 KB JPG photo rule.",
+        "q_hi": "क्या यह JEE Main के लिए भी उपयोगी है?",
+        "a_hi": "हाँ, JEE Main में भी 10–200 KB JPG फोटो नियम लागू है।"
+      },
+      {
+        "q_en": "Is the downloaded image high clarity?",
+        "a_en": "Yes. It uses binary search quality tuning to keep the sharpest possible image inside the KB limit.",
+        "q_hi": "क्या डाउनलोड की गई फोटो साफ होगी?",
+        "a_hi": "हाँ, यह लिमिट के अंदर सबसे साफ क्वालिटी चुनता है।"
+      }
+    ]
+  },
+  {
+    "slug": "pan-card-photo",
+    "title_en": "PAN Card Photo (213×213px, 10–50 KB)",
+    "title_hi": "PAN कार्ड फोटो (213×213px, 10–50 KB)",
+    "short_en": "PAN Photo",
+    "short_hi": "PAN फोटो",
+    "summary_en": "Exact 213×213 pixel (3.5×2.5 cm, 200 DPI) JPG resizer under 50 KB for NSDL & UTIITSL PAN applications.",
+    "summary_hi": "NSDL और UTIITSL PAN कार्ड के लिए सटीक 213×213px (अधिकतम 50 KB) JPG फोटो।",
+    "kind": "photo",
+    "tool_mode": "resizer",
+    "exam_slug": "ssc-cgl",
+    "min_kb": 10,
+    "max_kb": 50,
+    "width_px": 213,
+    "height_px": 213,
+    "width_cm": 3.5,
+    "height_cm": 2.5,
+    "dpi": 200,
+    "format": "JPG",
+    "background_en": "Plain white background",
+    "background_hi": "सादा सफेद बैकग्राउंड",
+    "date_stamp": false,
+    "official_url": "https://www.onlineservices.nsdl.com/",
+    "last_verified": "2026-12-31",
+    "tips_en": [
+      "Square 213×213 px JPG under 50 KB matches NSDL & UTIITSL upload validation.",
+      "Avoid cropping too close to the chin or top of head.",
+      "Keep your background solid white for crisp card printing."
+    ],
+    "tips_hi": [
+      "213×213 px वर्गाकार JPG (50 KB से कम) NSDL व UTIITSL पोर्टल पर मान्य है।",
+      "चेहरे को ऊपर या नीचे से ज़्यादा न काटें।",
+      "साफ प्रिंट के लिए सफेद बैकग्राउंड रखें।"
+    ],
+    "faqs": [
+      {
+        "q_en": "Does this work for both NSDL and UTIITSL?",
+        "a_en": "Yes. Both accept 213×213 px JPG photos up to 50 KB.",
+        "q_hi": "क्या यह NSDL और UTIITSL दोनों में चलता है?",
+        "a_hi": "हाँ, दोनों में 213×213 px (≤50 KB) JPG फोटो मान्य है।"
+      },
+      {
+        "q_en": "Can I also resize my PAN signature?",
+        "a_en": "Yes. Switch to the Signature tab inside the tool above.",
+        "q_hi": "क्या यहाँ से PAN सिग्नेचर भी बना सकते हैं?",
+        "a_hi": "हाँ, ऊपर Signature टैब का उपयोग करें।"
+      },
+      {
+        "q_en": "Is it safe to upload my photo here?",
+        "a_en": "Yes — processing runs 100% locally in your browser with zero uploads.",
+        "q_hi": "क्या मेरी फोटो सुरक्षित है?",
+        "a_hi": "हाँ — कोई भी फाइल सर्वर पर अपलोड नहीं होती।"
+      }
+    ]
+  },
+  {
+    "slug": "passport-4x6-sheet",
+    "title_en": "Passport 4×6 Print Sheet (35×45 mm)",
+    "title_hi": "पासपोर्ट 4×6 प्रिंट शीट (35×45 mm)",
+    "short_en": "Passport 4×6 Sheet",
+    "short_hi": "पासपोर्ट 4×6 शीट",
+    "summary_en": "Auto-crop your photo to standard 35×45 mm passport size and arrange 4, 6, or 8 copies onto a printable 4×6 sheet.",
+    "summary_hi": "35×45 mm पासपोर्ट फोटो क्रॉप करें और 4×6 प्रिंट शीट पर 4, 6 या 8 कॉपी बनाएं।",
+    "kind": "photo",
+    "tool_mode": "passport-photo-maker",
+    "exam_slug": "upsc-cse",
+    "min_kb": 20,
+    "max_kb": 500,
+    "width_px": 1200,
+    "height_px": 1800,
+    "width_cm": 10.2,
+    "height_cm": 15.2,
+    "dpi": 300,
+    "format": "JPG / PNG",
+    "background_en": "Plain white or light studio background",
+    "background_hi": "सादा सफेद या हल्का बैकग्राउंड",
+    "date_stamp": false,
+    "official_url": "https://www.passportindia.gov.in/",
+    "last_verified": "2026-12-31",
+    "tips_en": [
+      "Choose 8 copies for maximum value on a single 4×6 glossy photo print.",
+      "Keep thin border lines enabled for clean scissor cutting.",
+      "Print at 100% scale (no Fit-to-Page shrink) at any local photo lab."
+    ],
+    "tips_hi": [
+      "एक ही 4×6 शीट पर अधिकतम बचत के लिए 8 कॉपी चुनें।",
+      "आसान कटिंग के लिए पतली बॉर्डर लाइन चालू रखें।",
+      "किसी भी फोटो लैब में 100% स्केल पर प्रिंट करवाएं।"
+    ],
+    "faqs": [
+      {
+        "q_en": "What size are the individual photos on the sheet?",
+        "a_en": "Each photo uses standard Indian passport proportions (35×45 mm).",
+        "q_hi": "शीट पर हर फोटो का साइज क्या होगा?",
+        "a_hi": "हर फोटो मानक 35×45 mm भारतीय पासपोर्ट अनुपात में होगी।"
+      },
+      {
+        "q_en": "How many photos fit on a 4×6 print?",
+        "a_en": "You can choose 4, 6, or 8 copies per 4×6 inch sheet.",
+        "q_hi": "4×6 शीट पर कितनी फोटो आती हैं?",
+        "a_hi": "आप 4, 6 या 8 कॉपी चुन सकते हैं।"
+      },
+      {
+        "q_en": "Are my photos stored anywhere?",
+        "a_en": "No. The print sheet is rendered strictly on your device.",
+        "q_hi": "क्या मेरी फोटो कहीं सेव होती है?",
+        "a_hi": "नहीं। शीट सीधे आपके ब्राउज़र में बनती है।"
+      }
+    ]
+  }
+]
