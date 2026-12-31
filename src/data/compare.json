@@ -7,6 +7,11 @@
     "updated": "2026-12-31",
     "verdict": "Choose FormWaala when privacy matters most (Aadhaar, PAN, marksheets, salary slips) or when you want zero task limits on phone. Cloud suites like iLovePDF/Smallpdf remain strong for heavy desktop Office-to-PDF batch workflows.",
     "caveat": "Best workaround for multi-MB Word/PPTX decks: export to PDF directly inside LibreOffice, Microsoft Word, or Google Docs first — then compress or merge locally with zero remote retention.",
+    "decision_guide": [
+      "Pick local browser processing for Aadhaar, PAN, income certificates, caste proof, bank statements, and salary slips.",
+      "Pick iLovePDF desktop when converting dozens of complex .docx, .xlsx, or .pptx presentations with embedded fonts.",
+      "Pick Smallpdf only for collaborative Google Drive or Dropbox team signing workflows where cloud storage is acceptable."
+    ],
     "disclosure": "Published by FormWaala (independent utility platform). Competitor strengths are noted fairly as of Dec 2026.",
     "matrix": {
       "caption": "On-Device Browser Tools vs Cloud PDF Suites",
@@ -42,6 +47,11 @@
     "updated": "2026-12-31",
     "verdict": "FormWaala fits users who want a clean, mobile-friendly Material Design 3.0 interface, Hindi/English toggle, dark mode, 443 govt schemes, and 30 document tools right next to job updates. Legacy portals like SarkariResult and FreeJobAlert remain popular for their long-standing brand history and rapid manual alerts.",
     "caveat": "Tip for serious applicants: follow official recruitment calendars directly on ssc.gov.in, upsc.gov.in, rrbapply.gov.in, and ibps.in alongside any aggregator, and turn on calendar alerts 72 hours before deadlines.",
+    "decision_guide": [
+      "Use FormWaala on mobile when you want bilingual Hindi/English navigation, dark mode, welfare schemes, and resize tools on one screen.",
+      "Cross-verify fee payment, vacancy amendments, and corrigendums solely on the recruiting board’s .gov.in or .nic.in portal.",
+      "Bookmark specific /jobs/slug/ pages rather than generic result hubs so admit cards and answer keys stay one tap away."
+    ],
     "disclosure": "Published by FormWaala. We respect legacy job portals and verify every FormWaala listing links directly to official .gov.in / .nic.in portals.",
     "matrix": {
       "caption": "FormWaala vs Traditional Sarkari Job Portals",
@@ -76,6 +86,11 @@
     "updated": "2026-12-31",
     "verdict": "For exact Indian exam KB limits, zero uploads, and 4×6 print sheets in one place, FormWaala gives the fastest mobile workflow. Desktop power users may still keep local editors like GIMP or Photoshop for complex retouching.",
     "caveat": "Important portal rule: several newer SSC notices capture live webcam photographs directly inside the application screen rather than accepting pre-resized files, while still requiring uploaded JPG signatures.",
+    "decision_guide": [
+      "Use the 10–20 KB Signature Resizer for running-hand black or blue ink signatures cropped tightly to the ink strokes.",
+      "Use Passport Photo Maker (4×6 inch sheet) at cyber cafés or home photo printers to generate eight cut-ready prints.",
+      "Switch to GIMP or Photoshop only for complex background replacement, color calibration, or damaged vintage scans."
+    ],
     "disclosure": "Published by FormWaala. Ranked strictly on privacy, India exam presets, mobile usability, and zero-login speed.",
     "matrix": {
       "caption": "Criteria Comparison (Dec 2026)",
@@ -109,6 +124,11 @@
     "updated": "2026-12-31",
     "verdict": "Use local browser compression for Aadhaar, PAN, income certificates, caste certificates, and bank statements. Use cloud compressors only for non-sensitive large marketing decks when device RAM is limited.",
     "caveat": "Scanning quality matters more than extreme compression: photographing documents flat near bright window light removes gray shadows and typically cuts output weight in half before compression even starts.",
+    "decision_guide": [
+      "Use local browser compression on patchy 4G connections so zero bandwidth is wasted uploading multi-MB camera scans.",
+      "Convert dark desk-edge photos into crisp grayscale first — text stays razor-sharp down to 100 KB or 150 KB.",
+      "Reserve remote cloud compressors exclusively for non-confidential marketing brochures, flyers, or 200-page eBooks."
+    ],
     "disclosure": "Published by FormWaala. All feature notes reflect public behavior as of Dec 2026.",
     "matrix": {
       "caption": "Local Browser vs Cloud Server PDF Compression",

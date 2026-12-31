@@ -399,6 +399,456 @@
         ]
       ],
       "note": "Reserve list recommendations are issued later when candidates opt out or join higher services."
+    },
+    "bpsc-cce-combined-competitive-exam": {
+      "heading": "Exam Structure & Pay Levels",
+      "headers": [
+        "Stage / Post",
+        "Key Details"
+      ],
+      "rows": [
+        [
+          "Prelims (Screening)",
+          "150 MCQs · 2 hrs · 1/3rd negative marking"
+        ],
+        [
+          "Mains (Merit)",
+          "GS-I (300), GS-II (300), Essay (300), Hindi (Qualifying), Optional (MCQ Qualifying)"
+        ],
+        [
+          "Interview",
+          "120 marks (final merit = Mains 900 + Interview 120)"
+        ],
+        [
+          "Pay Level",
+          "Level-7 to Level-9 depending on Bihar service cadre"
+        ],
+        [
+          "Age Limit",
+          "20–37 yrs (Male UR); relaxation for Female/BC/EBC/SC/ST per BPSC"
+        ]
+      ],
+      "note": "One-Time Registration (OTR) on onlinebpsc.bihar.gov.in stores candidate profile across cycles."
+    },
+    "uppsc-pcs-combined-state-services": {
+      "heading": "UPPSC PCS Stages & Scoring",
+      "headers": [
+        "Stage",
+        "Format & Marks"
+      ],
+      "rows": [
+        [
+          "Prelims GS-I",
+          "150 questions · 200 marks (merit cutoff basis)"
+        ],
+        [
+          "Prelims CSAT (GS-II)",
+          "100 questions · 200 marks (33% qualifying)"
+        ],
+        [
+          "Mains Written",
+          "8 papers incl. Hindi, Essay & UP-specific GS-V / GS-VI (1,500 marks)"
+        ],
+        [
+          "Personality Test",
+          "100 marks (final merit out of 1,600)"
+        ],
+        [
+          "Pay Scale",
+          "Level-9 to Level-10 (Deputy Collector / DSP / BDO)"
+        ]
+      ],
+      "note": "Mandatory OTR registration on otr.pariksha.nic.in before applying for any UPPSC recruitment."
+    },
+    "aiims-norcet-nursing-officer": {
+      "heading": "NORCET Pay Level & Exam Pattern",
+      "headers": [
+        "Parameter",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Pay Level",
+          "Level-7 (₹44,900–₹1,42,400) + allowances"
+        ],
+        [
+          "Stage-I (Prelims)",
+          "100 MCQs · 90 min (80 Nursing + 20 GK/Aptitude)"
+        ],
+        [
+          "Stage-II (Mains)",
+          "100 scenario-based MCQs · 90 min"
+        ],
+        [
+          "Negative Marking",
+          "1/3rd mark deducted per wrong answer"
+        ],
+        [
+          "Eligibility",
+          "B.Sc Nursing / GNM + required hospital experience"
+        ]
+      ],
+      "note": "Qualifying Nursing Council registration certificate is verified during seat allocation."
+    },
+    "upsc-epfo-eo-ao-apfc": {
+      "heading": "EO/AO vs APFC Snapshot",
+      "headers": [
+        "Parameter",
+        "EO / AO & APFC"
+      ],
+      "rows": [
+        [
+          "Pay Scale",
+          "EO/AO: Level-8 · APFC: Level-10"
+        ],
+        [
+          "Written Test (RT)",
+          "Objective CBT/OMR (75% weightage in final merit)"
+        ],
+        [
+          "Interview",
+          "Personality test (25% weightage in final merit)"
+        ],
+        [
+          "Core Subjects",
+          "Indian Freedom Struggle, Labour Laws, Social Security, Accounting, Polity"
+        ],
+        [
+          "Age Limit",
+          "Up to 30 yrs (EO/AO) / 35 yrs (APFC) per UPSC notice"
+        ]
+      ],
+      "note": "Apply only via upsconline.nic.in under One-Time Registration (OTR)."
+    },
+    "upsc-capf-ac-assistant-commandant": {
+      "heading": "CAPF AC Written & Physical Standards",
+      "headers": [
+        "Component",
+        "Requirement"
+      ],
+      "rows": [
+        [
+          "Paper-I",
+          "General Ability & Intelligence · 250 marks (Objective)"
+        ],
+        [
+          "Paper-II",
+          "General Studies, Essay & Comprehension · 200 marks (Descriptive)"
+        ],
+        [
+          "PET (Male)",
+          "100m in 16s · 800m in 3m45s · Long Jump 3.5m · Shot Put 4.5m"
+        ],
+        [
+          "PET (Female)",
+          "100m in 18s · 800m in 4m45s · Long Jump 3.0m"
+        ],
+        [
+          "Forces Covered",
+          "BSF, CRPF, CISF, ITBP & SSB (Group A Gazetted, Level-10)"
+        ]
+      ],
+      "note": "Interview / Personality Test carries 150 marks after clearing PST/PET and medical exam."
+    },
+    "upsc-cds-combined-defence-services": {
+      "heading": "CDS Academies & Written Papers",
+      "headers": [
+        "Academy",
+        "Papers & Total Marks"
+      ],
+      "rows": [
+        [
+          "IMA / INA / AFA",
+          "English (100) + GK (100) + Elementary Math (100) = 300 marks"
+        ],
+        [
+          "OTA (Men & Women)",
+          "English (100) + GK (100) = 200 marks (no Math paper)"
+        ],
+        [
+          "Selection Next",
+          "5-day SSB Interview + Medical Board"
+        ],
+        [
+          "Negative Marking",
+          "1/3rd mark deducted per incorrect objective answer"
+        ],
+        [
+          "Frequency",
+          "Held twice yearly (CDS-I & CDS-II)"
+        ]
+      ],
+      "note": "Keep degree/provisional certificate ready if applying in final year of graduation."
+    },
+    "rpf-sub-inspector-si-recruitment": {
+      "heading": "RPF SI Pay, CBT & PET Norms",
+      "headers": [
+        "Parameter",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Pay Level",
+          "Level-6 (initial pay ₹35,400 + allowances)"
+        ],
+        [
+          "CBT Format",
+          "120 MCQs · 90 min (50 GA, 35 Arithmetic, 35 Reasoning)"
+        ],
+        [
+          "Negative Marking",
+          "1/3rd mark deducted per wrong answer"
+        ],
+        [
+          "1600m / 800m Run",
+          "Male: 1600m in 6m30s · Female: 800m in 4m00s"
+        ],
+        [
+          "Long / High Jump",
+          "Male: 12 ft / 3 ft 9 in · Female: 9 ft / 3 ft"
+        ]
+      ],
+      "note": "Use the exact signature & live photo rules specified on rrbapply.gov.in."
+    },
+    "rrb-je-junior-engineer-recruitment": {
+      "heading": "RRB JE CBT-1 & CBT-2 Breakdown",
+      "headers": [
+        "Stage",
+        "Sections & Marks"
+      ],
+      "rows": [
+        [
+          "CBT-1 (Screening)",
+          "100 questions · 90 min (Math, Reasoning, GA, Science)"
+        ],
+        [
+          "CBT-2 (Merit)",
+          "150 questions · 120 min (100 Technical + 50 GA/Physics/Computer/Env)"
+        ],
+        [
+          "Pay Level",
+          "Level-6 (initial pay ₹35,400 + DA/HRA)"
+        ],
+        [
+          "Qualification",
+          "3-year Diploma / B.E. / B.Tech in notified engineering stream"
+        ],
+        [
+          "Negative Marking",
+          "1/3rd mark deducted per wrong answer"
+        ]
+      ],
+      "note": "Candidates select their preferred RRB zone and exam group during online application."
+    },
+    "rrb-alp-assistant-loco-pilot": {
+      "heading": "RRB ALP Stages & Vision Standard",
+      "headers": [
+        "Stage / Rule",
+        "Details"
+      ],
+      "rows": [
+        [
+          "CBT-1",
+          "75 questions · 60 min (screening only)"
+        ],
+        [
+          "CBT-2 Part-A",
+          "100 questions · 90 min (merit weightage)"
+        ],
+        [
+          "CBT-2 Part-B",
+          "75 trade-relevant questions · 60 min (35% qualifying)"
+        ],
+        [
+          "CBAT (Psycho)",
+          "30% weightage in final merit (no negative marking)"
+        ],
+        [
+          "Medical Standard",
+          "A-1 vision standard (6/6 distant vision without glasses)"
+        ]
+      ],
+      "note": "Final merit combines CBT-2 Part-A (70%) and CBAT score (30%)."
+    },
+    "ssc-je-junior-engineer-recruitment": {
+      "heading": "SSC JE Paper-I & Paper-II Pattern",
+      "headers": [
+        "Paper",
+        "Format & Duration"
+      ],
+      "rows": [
+        [
+          "Paper-I (CBT)",
+          "200 marks · 120 min (50 Reasoning, 50 GA, 100 Core Engg)"
+        ],
+        [
+          "Paper-II (CBT)",
+          "300 marks · 120 min (100 objective core engineering questions)"
+        ],
+        [
+          "Negative Marking",
+          "Paper-I: 0.25 · Paper-II: 1 mark per wrong answer"
+        ],
+        [
+          "Pay Level",
+          "Level-6 (CPWD, MES, BRO, CWC, NTRO & more)"
+        ],
+        [
+          "Streams",
+          "Civil, Electrical, and Mechanical"
+        ]
+      ],
+      "note": "Physical/medical rules apply specifically for Border Roads Organisation (BRO) posts."
+    },
+    "ssc-cpo-si-delhi-police-capf": {
+      "heading": "SSC CPO Selection & Physical Tests",
+      "headers": [
+        "Stage",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Paper-I (CBT)",
+          "200 marks · 120 min (Reasoning, GK, Quant, English)"
+        ],
+        [
+          "PST / PET (Qualifying)",
+          "Male: 100m in 16s, 1.6 km in 6.5m · Female: 100m in 18s, 800m in 4m"
+        ],
+        [
+          "Paper-II (CBT)",
+          "200 marks · 120 min (English Language & Comprehension)"
+        ],
+        [
+          "Final Merit",
+          "Paper-I + Paper-II (400 marks combined)"
+        ],
+        [
+          "Post / Pay",
+          "Sub-Inspector (GD/Executive) — Level-6 (₹35,400–₹1,12,400)"
+        ]
+      ],
+      "note": "Male Delhi Police SI candidates must hold a valid LMV driving licence on the PST date."
+    },
+    "lic-aao-assistant-recruitment": {
+      "heading": "LIC AAO Selection & Salary Snapshot",
+      "headers": [
+        "Stage / Perk",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Prelims (CBT)",
+          "100 marks (Reasoning 35, Quant 35, English qualifying 30)"
+        ],
+        [
+          "Mains (CBT)",
+          "300 objective marks + 25 descriptive English (qualifying)"
+        ],
+        [
+          "Interview",
+          "60 marks (qualifying minimum required)"
+        ],
+        [
+          "Basic Pay",
+          "₹53,600 initial basic (higher gross with metro allowances)"
+        ],
+        [
+          "Service Bond",
+          "Check official notification for probation/guarantee terms"
+        ]
+      ],
+      "note": "No negative marking is typically listed in LIC AAO notifications—confirm in the active PDF."
+    },
+    "nabard-grade-a-assistant-manager": {
+      "heading": "NABARD Grade A Phase-I & Phase-II",
+      "headers": [
+        "Phase",
+        "Key Sections"
+      ],
+      "rows": [
+        [
+          "Phase-I (Prelims)",
+          "200 marks (qualifying: Reasoning, English, Computer, Quant, GA; merit: ESI, ARD)"
+        ],
+        [
+          "Phase-II Paper-I",
+          "Descriptive English (100 marks · 90 min)"
+        ],
+        [
+          "Phase-II Paper-II",
+          "Economic & Social Issues + ARD (100 marks: Obj + Descriptive)"
+        ],
+        [
+          "Interview",
+          "50 marks (added to Phase-II for final merit)"
+        ],
+        [
+          "Profile",
+          "Rural development, agri-finance, supervision & policy roles"
+        ]
+      ],
+      "note": "Generalist and specialist streams (IT, Finance, Agri, Civil) carry separate eligibility criteria."
+    },
+    "rbi-assistant-recruitment": {
+      "heading": "RBI Assistant Exam & Language Test",
+      "headers": [
+        "Stage",
+        "Structure"
+      ],
+      "rows": [
+        [
+          "Prelims (CBT)",
+          "100 marks · 60 min (English 30, Numerical 35, Reasoning 35)"
+        ],
+        [
+          "Mains (CBT)",
+          "200 marks · 135 min (5 sections incl. General Awareness & Computer)"
+        ],
+        [
+          "LPT (Qualifying)",
+          "Language Proficiency Test in local official language of applied office"
+        ],
+        [
+          "Negative Marking",
+          "0.25 mark deducted per wrong answer"
+        ],
+        [
+          "Allowance Note",
+          "Metro postings include HRA, DA, CCA & medical/fuel perks"
+        ]
+      ],
+      "note": "Apply only for the RBI Regional Office whose local language you read, write, and speak fluently."
+    },
+    "rbi-grade-b-officer-recruitment": {
+      "heading": "RBI Grade B Officer (DR-General)",
+      "headers": [
+        "Stage",
+        "Marks & Focus"
+      ],
+      "rows": [
+        [
+          "Phase-I (Prelims)",
+          "200 marks · 120 min (GA 80, Reasoning 60, English 30, Quant 30)"
+        ],
+        [
+          "Phase-II Paper-I",
+          "Economic & Social Issues (100 marks: 50% Obj + 50% Desc)"
+        ],
+        [
+          "Phase-II Paper-II",
+          "English Writing Skills (100 marks Descriptive)"
+        ],
+        [
+          "Phase-II Paper-III",
+          "Finance & Management (100 marks: 50% Obj + 50% Desc)"
+        ],
+        [
+          "Interview",
+          "75 marks (final merit = Phase-II 300 + Interview 75)"
+        ]
+      ],
+      "note": "DEPR and DSIM streams require specialized Master’s degrees in Economics or Statistics."
     }
   },
   "exams": {
@@ -2050,6 +2500,606 @@
         ]
       ],
       "note": "Requires 10-year WB residency; apply at wbscc.wb.gov.in."
+    },
+    "aicte-pragati-girls": {
+      "heading": "Scholarship Payout & Eligibility Rules",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Annual Grant",
+          "₹50,000 per year for tuition, books, laptop & equipment"
+        ],
+        [
+          "Family Limit",
+          "Up to 2 girl children per family"
+        ],
+        [
+          "Income Cap",
+          "Annual family income up to ₹8 lakh"
+        ],
+        [
+          "Portal",
+          "National Scholarship Portal (scholarships.gov.in)"
+        ],
+        [
+          "Course Type",
+          "1st year / lateral-entry 2nd year AICTE-approved Degree or Diploma"
+        ]
+      ],
+      "note": "Renewal requires passing all subjects and maintaining attendance verified by the institute."
+    },
+    "aicte-saksham": {
+      "heading": "Saksham Disability Support Details",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Annual Grant",
+          "₹50,000 per year (direct bank transfer via PFMS)"
+        ],
+        [
+          "Disability Threshold",
+          "Minimum 40% specially-abled disability certificate"
+        ],
+        [
+          "Income Cap",
+          "Annual family income up to ₹8 lakh"
+        ],
+        [
+          "Duration",
+          "Max 4 years (Degree) or 3 years (Diploma)"
+        ],
+        [
+          "Portal",
+          "scholarships.gov.in (fresh & renewal)"
+        ]
+      ],
+      "note": "Keep UDID / medical board disability certificate scanned below the portal PDF limit."
+    },
+    "pm-yasasvi": {
+      "heading": "PM-YASASVI Tiers & Income Limit",
+      "headers": [
+        "Component",
+        "Coverage"
+      ],
+      "rows": [
+        [
+          "Target Groups",
+          "OBC, EBC & DNT students across India"
+        ],
+        [
+          "Income Cap",
+          "Parent/guardian annual income ≤ ₹2.5 lakh"
+        ],
+        [
+          "Pre-Matric",
+          "Class 9–10 academic support allowance"
+        ],
+        [
+          "Post-Matric",
+          "Class 11 onwards tuition & maintenance grant"
+        ],
+        [
+          "Selection",
+          "Top Class merit list / NSP verification"
+        ]
+      ],
+      "note": "Bank account must be Aadhaar-seeded (NPCI DBT enabled) before final payment release."
+    },
+    "nmms-scholarship": {
+      "heading": "NMMS Exam & Payout Snapshot",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Annual Grant",
+          "₹12,000 per year (₹1,000/month) from Class 9 to 12"
+        ],
+        [
+          "Income Cap",
+          "Annual parental income up to ₹3.5 lakh"
+        ],
+        [
+          "Exam Sections",
+          "MAT (Mental Ability) + SAT (Scholastic Aptitude)"
+        ],
+        [
+          "School Type",
+          "Government, govt-aided & local-body schools only"
+        ],
+        [
+          "Application",
+          "State SCERT exam + NSP registration"
+        ]
+      ],
+      "note": "Students must score at least 55% in Class 7 (5% relaxation for SC/ST) to appear in Class 8."
+    },
+    "sukanya-samriddhi": {
+      "heading": "SSY Account Rules & Tax Status",
+      "headers": [
+        "Rule",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Entry Age",
+          "Girl child below 10 years of age"
+        ],
+        [
+          "Yearly Deposit",
+          "Min ₹250 · Max ₹1,50,000 per financial year"
+        ],
+        [
+          "Deposit Term",
+          "15 years from opening; matures at 21 years"
+        ],
+        [
+          "Tax Treatment",
+          "EEE (exempt contribution, interest & maturity under old regime)"
+        ],
+        [
+          "Where to Open",
+          "India Post Office or authorized PSU/private bank"
+        ]
+      ],
+      "note": "Partial withdrawal up to 50% of balance is allowed after age 18 for higher education."
+    },
+    "pm-kaushal-vikas": {
+      "heading": "PMKVY 4.0 Training Highlights",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Training Cost",
+          "₹0 free government-funded short-term courses"
+        ],
+        [
+          "Modes",
+          "Offline centers + Skill India Digital Hub online courses"
+        ],
+        [
+          "Target Age",
+          "Youth typically aged 15–45 years"
+        ],
+        [
+          "Certification",
+          "NSQF-aligned Skill India certificate post-assessment"
+        ],
+        [
+          "New-Age Tracks",
+          "AI/Data, Solar/EV, Drone, Coding, Healthcare & Manufacturing"
+        ]
+      ],
+      "note": "Register and verify e-KYC directly on skillindiadigital.gov.in without paying middlemen."
+    },
+    "vidya-lakshmi-portal": {
+      "heading": "CSIS Interest Subsidy Conditions",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Income Limit",
+          "Annual parental income up to ₹4.5 lakh"
+        ],
+        [
+          "Subsidy Period",
+          "Full interest waiver during moratorium (course + 1 year)"
+        ],
+        [
+          "Eligible Loans",
+          "Collateral-free education loans under IBA Model Scheme"
+        ],
+        [
+          "Institute Scope",
+          "Recognized technical/professional courses in India"
+        ],
+        [
+          "Portal",
+          "PM-Vidyalaxmi / JanSamarth portal"
+        ]
+      ],
+      "note": "Submit an official income certificate issued by a state-authorized competent officer."
+    },
+    "pmay-gramin": {
+      "heading": "PMAY-G Grant & Installments",
+      "headers": [
+        "Region / Item",
+        "Support Amount"
+      ],
+      "rows": [
+        [
+          "Plain Areas",
+          "₹1,20,000 pucca house assistance"
+        ],
+        [
+          "Hilly / Difficult Areas",
+          "₹1,30,000 pucca house assistance"
+        ],
+        [
+          "MGNREGA Wages",
+          "Up to 90/95 unskilled person-days convergence"
+        ],
+        [
+          "Toilet Grant",
+          "₹12,000 additional support via Swachh Bharat Mission"
+        ],
+        [
+          "Selection Base",
+          "SECC / Awaas+ survey verified by Gram Sabha"
+        ]
+      ],
+      "note": "Funds are released directly to the beneficiary’s bank account in geo-tagged construction stages."
+    },
+    "swachh-bharat-toilet": {
+      "heading": "SBM-G Individual Household Latrine",
+      "headers": [
+        "Parameter",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Financial Incentive",
+          "₹12,000 grant for new household toilet construction"
+        ],
+        [
+          "Priority Groups",
+          "BPL & identified APL households without a toilet"
+        ],
+        [
+          "Payment Mode",
+          "DBT to Aadhaar-linked bank account post photo verification"
+        ],
+        [
+          "Official Portal",
+          "sbm.gov.in / Gram Panchayat office"
+        ],
+        [
+          "Condition",
+          "Zero prior toilet grant received by household"
+        ]
+      ],
+      "note": "Geo-tagged photographs of the completed structure are required before final tranche release."
+    },
+    "pm-ujjwala-yojana": {
+      "heading": "Ujjwala 2.0 Connection Package",
+      "headers": [
+        "Benefit",
+        "Included Support"
+      ],
+      "rows": [
+        [
+          "Deposit Waiver",
+          "Free 14.2 kg or 5 kg LPG cylinder security deposit"
+        ],
+        [
+          "Extras Provided",
+          "Free first refill + standard hotplate/stove (per active scheme)"
+        ],
+        [
+          "Applicant",
+          "Adult woman of eligible low-income household"
+        ],
+        [
+          "Migrant Ease",
+          "Self-declaration allowed in place of local address proof"
+        ],
+        [
+          "Portal",
+          "pmuy.gov.in or nearby LPG distributor"
+        ]
+      ],
+      "note": "Household must not already hold an existing LPG connection in any member’s name."
+    },
+    "jal-jeevan-mission": {
+      "heading": "Har Ghar Jal Household Tap Rules",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Target",
+          "Functional Household Tap Connection (FHTC) in rural homes"
+        ],
+        [
+          "Water Standard",
+          "55 litres per capita per day potable water benchmark"
+        ],
+        [
+          "Implementation",
+          "Gram Panchayat / Village Water & Sanitation Committee (VWSC)"
+        ],
+        [
+          "Status Tracker",
+          "ejalshakti.gov.in dashboard by village/district"
+        ],
+        [
+          "Cost",
+          "No private broker fee; nominal village O&M rules apply locally"
+        ]
+      ],
+      "note": "Check your village’s Har Ghar Jal certification status online before lodging requests."
+    },
+    "svamitva-property-card": {
+      "heading": "SVAMITVA Rural Property Card",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Survey Method",
+          "High-precision drone mapping of rural abadi areas"
+        ],
+        [
+          "Document Issued",
+          "Legal Property Card / Record of Rights"
+        ],
+        [
+          "Use Cases",
+          "Bank loans, property dispute resolution & tax records"
+        ],
+        [
+          "Coverage",
+          "Notified states under Ministry of Panchayati Raj"
+        ],
+        [
+          "Portal",
+          "svamitva.nic.in"
+        ]
+      ],
+      "note": "Raise boundary objections within the notified Gram Sabha window before final card printing."
+    },
+    "amrut-home-loan": {
+      "heading": "PMAY-U 2.0 Interest Subsidy (ISS)",
+      "headers": [
+        "Parameter",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Target Income",
+          "EWS (≤₹3L), LIG (≤₹6L), MIG (≤₹9L) annual household income"
+        ],
+        [
+          "Loan Ceiling",
+          "Subsidy calculated on first ₹8 lakh (property ≤₹35L, loan ≤₹25L)"
+        ],
+        [
+          "Subsidy Cap",
+          "Up to ₹1.80 lakh (4% interest subsidy over 5 yearly tranches)"
+        ],
+        [
+          "Condition",
+          "Beneficiary must not own a pucca house anywhere in India"
+        ],
+        [
+          "Portal",
+          "pmaymis.gov.in (Unified Web Portal)"
+        ]
+      ],
+      "note": "Apply with Aadhaar e-KYC and valid income proof through participating housing finance lenders."
+    },
+    "ayushman-bharat-pmjay": {
+      "heading": "PM-JAY ₹5 Lakh Health Cover",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Coverage Limit",
+          "₹5 lakh per family per year (cashless hospitalization)"
+        ],
+        [
+          "Senior Top-Up",
+          "70+ citizens eligible under dedicated Vay Vandana cover"
+        ],
+        [
+          "Hospitals",
+          "Empanelled public & private hospitals nationwide"
+        ],
+        [
+          "Pre-Existing",
+          "Covered from Day 1 with zero waiting period"
+        ],
+        [
+          "Card Portal",
+          "beneficiary.nha.gov.in (e-KYC with Aadhaar)"
+        ]
+      ],
+      "note": "Verify hospital empanelment status and package availability before planned admission."
+    },
+    "abha-health-id": {
+      "heading": "ABHA 14-Digit Health Account",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "ID Format",
+          "Unique 14-digit Ayushman Bharat Health Account number"
+        ],
+        [
+          "Cost",
+          "₹0 free instant creation online"
+        ],
+        [
+          "Verification",
+          "Aadhaar OTP or Driving Licence"
+        ],
+        [
+          "Linked Records",
+          "Lab reports, prescriptions, discharge summaries & immunizations"
+        ],
+        [
+          "Portal",
+          "abha.abdm.gov.in"
+        ]
+      ],
+      "note": "Consent-based sharing lets you choose which doctor or hospital can view records temporarily."
+    },
+    "jan-aushadhi-kendra": {
+      "heading": "PMBJP Generic Medicine Savings",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Typical Savings",
+          "50%–90% lower price vs branded equivalents"
+        ],
+        [
+          "Catalog",
+          "2,000+ quality-tested medicines & 300+ surgical items"
+        ],
+        [
+          "Store Locator",
+          "janaushadhi.gov.in / Sugam mobile app"
+        ],
+        [
+          "New Store Grant",
+          "Up to ₹5 lakh incentive for eligible Kendra entrepreneurs"
+        ],
+        [
+          "Quality Check",
+          "NABL-accredited lab testing per batch"
+        ]
+      ],
+      "note": "Ask your doctor for the generic salt name to match medicines accurately at the Kendra."
+    },
+    "pm-matru-vandana": {
+      "heading": "PMMVY Maternity Cash Support",
+      "headers": [
+        "Child Order",
+        "DBT Grant & Milestones"
+      ],
+      "rows": [
+        [
+          "First Live Birth",
+          "₹5,000 in 2 installments (registration + vaccination)"
+        ],
+        [
+          "Second Child (Girl)",
+          "₹6,000 in single installment after birth & immunizations"
+        ],
+        [
+          "Payment Mode",
+          "Direct Benefit Transfer to Aadhaar-linked bank account"
+        ],
+        [
+          "Where to Apply",
+          "Anganwadi Centre / ASHA / pmmvy.wcd.gov.in"
+        ],
+        [
+          "Docs Needed",
+          "MCP Card, Aadhaar & bank passbook"
+        ]
+      ],
+      "note": "Not applicable to women in regular government/PSU employment with paid maternity leave."
+    },
+    "janani-suraksha-yojana": {
+      "heading": "JSY Institutional Delivery Grant",
+      "headers": [
+        "State Category",
+        "Cash Assistance (Rural / Urban)"
+      ],
+      "rows": [
+        [
+          "Low Performing States (LPS)",
+          "₹1,400 (rural) · ₹1,000 (urban)"
+        ],
+        [
+          "High Performing States (HPS)",
+          "₹700 (rural) · ₹600 (urban)"
+        ],
+        [
+          "Hospital Scope",
+          "Government & accredited private delivery centers"
+        ],
+        [
+          "ASHA Support",
+          "Separate incentive for escort & antenatal visits"
+        ],
+        [
+          "Eligibility",
+          "Pregnant women delivering in notified facilities"
+        ]
+      ],
+      "note": "Carry Mother-Child Protection (MCP) card, Aadhaar, and bank account details during admission."
+    },
+    "pm-national-dialysis": {
+      "heading": "PMNDP Free Dialysis Access",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Beneficiaries",
+          "Free dialysis for BPL patients at District Hospitals"
+        ],
+        [
+          "Modalities",
+          "Both Haemodialysis and Peritoneal Dialysis supported"
+        ],
+        [
+          "APL Rate",
+          "Subsidized transparent package rates where applicable"
+        ],
+        [
+          "Location",
+          "Government District Hospitals & PPP dialysis centers"
+        ],
+        [
+          "Docs Needed",
+          "BPL/ration card, nephrologist prescription & Aadhaar"
+        ]
+      ],
+      "note": "Confirm slot availability at the nearest District Hospital dialysis unit in advance."
+    },
+    "nikshay-poshan-tb": {
+      "heading": "Ni-kshay Poshan TB Nutrition Grant",
+      "headers": [
+        "Feature",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Monthly Support",
+          "₹1,000 per month nutritional assistance during treatment"
+        ],
+        [
+          "Eligibility",
+          "All notified TB patients (public & private sector)"
+        ],
+        [
+          "Portal",
+          "nikshay.in (registered by treating doctor/health worker)"
+        ],
+        [
+          "Payment Mode",
+          "DBT directly to patient’s Aadhaar-seeded bank account"
+        ],
+        [
+          "Duration",
+          "Full duration of active anti-TB treatment"
+        ]
+      ],
+      "note": "Ensure the bank account linked to your Ni-kshay ID is active to avoid DBT bounce."
     }
   }
 }

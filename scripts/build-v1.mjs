@@ -224,6 +224,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
   </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2490106303259267"
+     crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
@@ -521,6 +523,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
             alternateName: 'Formwaala',
             url: SITE_URL,
             logo: `${SITE_URL}/icon-512.png`,
+            disambiguatingDescription: 'FormWaala (formwaala.com) is an independent pan-India bilingual (English and Hindi) government exam directory and on-device photo, signature, and PDF utility platform. It is not affiliated with any government ministry, recruitment board, or regional job portal of similar spelling.',
             sameAs: BRAND_SAME_AS,
           },
           {
@@ -618,26 +621,42 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         ? `<div class="fw-disclaimer-box" style="margin-bottom:1.25rem;"><strong data-en="${esc(EN.jobs.closed_title)}" data-hi="${esc(HI.jobs.closed_title)}">${esc(EN.jobs.closed_title)}</strong> <span data-en="${esc(EN.jobs.closed_body)}" data-hi="${esc(HI.jobs.closed_body)}">${esc(EN.jobs.closed_body)}</span></div>`
         : '';
 
+    const jobHost = (() => { try { return new URL(j.official_url).hostname.replace(/^www\./, ''); } catch { return j.official_url; } })();
     const jobFaqs = [
       {
-        q_en: `What is the last date to apply for ${j.title_en}?`,
-        a_en: `The listed deadline is ${j.dates.last}. Always confirm the final date and fee-payment window on the official portal (${j.official_url}).`,
+        q_en: `What are the ${j.board} ${j.tag === 'Latest' ? 'application' : j.tag.toLowerCase()} dates for ${j.title_en}?`,
+        a_en: `Start: ${j.dates.start} · Deadline: ${j.dates.last} · Exam/Cycle: ${j.dates.exam}. Confirm updates on ${jobHost}.`,
         q_hi: `${j.board} के लिए आवेदन की अंतिम तिथि क्या है?`,
-        a_hi: `दर्ज अंतिम तिथि ${j.dates.last} है। कृपया आधिकारिक पोर्टल पर अंतिम तिथि की पुष्टि अवश्य करें।`,
+        a_hi: `दर्ज अंतिम तिथि ${j.dates.last} है। कृपया ${jobHost} पर अंतिम तिथि की पुष्टि अवश्य करें।`,
       },
       {
-        q_en: `Who is eligible for ${j.title_en}?`,
-        a_en: j.eligibility_en,
+        q_en: `Who can apply for ${j.title_en} (${j.qualification})?`,
+        a_en: `${j.eligibility_en} Vacancies/Type: ${j.vacancies}. Fee: ${j.fee_en}.`,
         q_hi: `${j.board} भर्ती के लिए पात्रता क्या है?`,
         a_hi: j.eligibility_hi,
       },
       {
-        q_en: `Where is the official ${j.board} apply link?`,
-        a_en: `${j.official_url} (Last verified: ${j.last_verified}).`,
+        q_en: `Where is the official ${j.board} link (${jobHost})?`,
+        a_en: `${j.official_url} — verified ${j.last_verified}.`,
         q_hi: `${j.board} का आधिकारिक आवेदन लिंक कहाँ है?`,
         a_hi: `${j.official_url}`,
       },
     ];
+    const jobSpecsHtml = exam && Array.isArray(exam.upload_specs) && exam.upload_specs.length
+      ? `<section id="selection" class="fw-card" style="margin-bottom:1.25rem;">
+          <h2 class="fw-h2" style="margin-bottom:0.5rem;">${esc(exam.short_code)} — ${esc(exam.conducting_body)}</h2>
+          <p style="font-size:0.875rem;color:#475569;margin-bottom:0.65rem;">${esc(j.title_en)} (${esc(j.vacancies)}) · ${esc(jobHost)}</p>
+          <div class="fw-table-wrap">
+            <table class="fw-table">
+              <thead><tr><th>Document</th><th>Size</th><th>Dimensions</th></tr></thead>
+              <tbody>${exam.upload_specs.map(sp => `<tr><td><strong>${esc(sp.doc_en)}</strong></td><td>${esc(sp.size)}</td><td>${esc(sp.dims)}</td></tr>`).join('')}</tbody>
+            </table>
+          </div>
+        </section>`
+      : `<section id="selection" class="fw-card" style="margin-bottom:1.25rem;">
+          <h2 class="fw-h2" style="margin-bottom:0.5rem;">${esc(j.board)} — ${esc(j.qualification)} (${esc(j.tag)})</h2>
+          <p style="font-size:0.9375rem;color:#334155;">${esc(j.eligibility_en)} ${esc(j.vacancies)} · ${esc(j.fee_en)} · ${esc(jobHost)}</p>
+        </section>`;
 
     const detailBody = `
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <a href="/jobs/">Jobs</a> <span>/</span> <strong>${esc(j.board)}</strong></nav>
@@ -698,6 +717,15 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
       </div>
 
+      ${jobSpecsHtml}
+      <section id="how-to-apply" class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.5rem;">${esc(j.board)} ${esc(j.tag === 'Latest' ? 'Steps' : j.tag)}</h2>
+        <ol style="padding-left:1.25rem;list-style:decimal;display:flex;flex-direction:column;gap:0.35rem;font-size:0.9375rem;color:#334155;">
+          <li>${esc(j.summary_en)}</li>
+          <li>${esc(j.eligibility_en)} (${esc(j.fee_en)}).</li>
+          <li><a href="${esc(j.official_url)}" target="_blank" rel="noopener noreferrer" class="fw-link">${esc(jobHost)} ↗</a> (${esc(j.dates.last)})</li>
+        </ol>
+      </section>
       ${renderDeepTable(DEEP.jobs?.[j.slug])}
       <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
         <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="${esc(EN.jobs.faqs_heading)}" data-hi="${esc(HI.jobs.faqs_heading)}">${esc(EN.jobs.faqs_heading)}</h2>
@@ -1316,26 +1344,34 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 
   for (const sc of SCHEMES) {
     const relatedSchemes = SCHEMES.filter(x => x.slug !== sc.slug && x.sector === sc.sector).slice(0, 4);
+    const scHost = (() => { try { return new URL(sc.official_url).hostname.replace(/^www\./, ''); } catch { return sc.official_url; } })();
     const schemeFaqs = [
       {
-        q_en: `How can I apply for ${sc.title_en}?`,
-        a_en: `${sc.official_url}`,
+        q_en: `Where do I apply for ${sc.title_en}?`,
+        a_en: `${sc.official_url} (${sc.level || 'Central'} · ${sc.state || 'All India'} · ${sc.category || sc.sector}).`,
         q_hi: `${sc.title_hi} के लिए आवेदन कैसे करें?`,
         a_hi: `${sc.official_url}`,
       },
       {
-        q_en: `What is the sector & coverage for ${sc.title_en}?`,
-        a_en: `${sc.sector} · ${sc.state || 'All India'} · ${sc.kind === 'loan' ? 'Government Loan' : 'Welfare Scheme'}.`,
+        q_en: `What does ${sc.title_en} provide?`,
+        a_en: sc.benefits_en.slice(0, 2).join(' '),
         q_hi: `${sc.title_hi} का क्षेत्र व कवरेज क्या है?`,
-        a_hi: `${sc.sector} · ${sc.state || 'All India'}.`,
+        a_hi: sc.benefits_hi.slice(0, 2).join(' '),
       },
       {
-        q_en: `Which documents are required for ${sc.title_en}?`,
-        a_en: sc.docs_en.join(', '),
+        q_en: `Who qualifies & which papers are needed for ${sc.title_en}?`,
+        a_en: `${sc.eligibility_en[0] || ''} Papers: ${sc.docs_en.join(', ')}.`,
         q_hi: `इस योजना के लिए कौन से दस्तावेज़ चाहिए?`,
         a_hi: sc.docs_hi.join(', '),
       },
     ];
+    const schemeMetaBlock = `<section class="fw-card" style="margin-bottom:1.25rem;">
+      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
+        <span class="fw-badge fw-badge-blue">${esc(sc.category || sc.sector)}</span>
+        <span class="fw-badge fw-badge-slate">${esc(sc.level || 'Central')} · ${esc(sc.state || 'All India')}</span>
+        <a href="${esc(sc.official_url)}" target="_blank" rel="noopener noreferrer" class="fw-link" style="font-size:0.875rem;">${esc(scHost)} ↗</a>
+      </div>
+    </section>`;
 
     const detailBody = `
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <a href="/schemes/">Schemes &amp; Loans</a> <span>/</span> <strong>${esc(sc.title_en)}</strong></nav>
@@ -1380,6 +1416,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
       </div>
 
+      ${schemeMetaBlock}
       ${renderDeepTable(DEEP.schemes?.[sc.slug])}
       <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
         <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="${esc(EN.jobs.faqs_heading)}" data-hi="${esc(HI.jobs.faqs_heading)}">${esc(EN.jobs.faqs_heading)}</h2>
@@ -1905,6 +1942,7 @@ if (COMPARE.length > 0) {
         <h2 class="fw-h2" style="margin-bottom:0.5rem;">Verdict</h2>
         <p>${esc(c.verdict)}</p>
         ${c.caveat ? `<p style="margin-top:0.5rem;">${esc(c.caveat)}</p>` : ''}
+        ${Array.isArray(c.decision_guide) && c.decision_guide.length ? `<ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.35rem;margin-top:0.75rem;font-size:0.9375rem;">${c.decision_guide.map(g => `<li>${esc(g)}</li>`).join('')}</ul>` : ''}
         <p style="margin-top:0.5rem;font-size:0.8125rem;"><em>${esc(c.disclosure)}</em></p>
       </section>
 
