@@ -13,6 +13,7 @@ const EXAMS = readJson('exams.json');
 const PRESETS = readJson('presets.json');
 const SCHEMES = readJson('schemes.json');
 const BLOG = fs.existsSync(path.join(ROOT, 'src/data/blog.json')) ? readJson('blog.json') : [];
+const TOOL_SEO = fs.existsSync(path.join(ROOT, 'src/data/tool-seo.json')) ? readJson('tool-seo.json') : {};
 const SYNC_META = fs.existsSync(path.join(ROOT, 'src/data/sync-meta.json')) ? readJson('sync-meta.json') : {};
 const EN = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/i18n/en.json'), 'utf8'));
 const HI = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/i18n/hi.json'), 'utf8'));
@@ -649,36 +650,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           <h2 class="fw-h2" data-en="${esc(EN.jobs.eligibility_heading)}" data-hi="${esc(HI.jobs.eligibility_heading)}">${esc(EN.jobs.eligibility_heading)}</h2>
           <p style="font-size:0.9375rem;color:#334155;" data-en="${esc(j.eligibility_en)}" data-hi="${esc(j.eligibility_hi)}">${esc(j.eligibility_en)}</p>
           <p style="font-size:0.875rem;color:#475569;"><strong data-en="Application Fee:" data-hi="आवेदन शुल्क:">Application Fee:</strong> <span data-en="${esc(j.fee_en)}" data-hi="${esc(j.fee_hi)}">${esc(j.fee_en)}</span></p>
-          <p style="font-size:0.875rem;color:#475569;"><strong data-en="Payment Mode:" data-hi="भुगतान माध्यम:">Payment Mode:</strong> <span data-en="Online via UPI, Debit/Credit Card, Net Banking (verify in official notice)." data-hi="ऑनलाइन: UPI, डेबिट/क्रेडिट कार्ड, नेट बैंकिंग (आधिकारिक सूचना में पुष्टि करें)।">Online via UPI, Debit/Credit Card, Net Banking (verify in official notice).</span></p>
-          <p style="font-size:0.8125rem;color:#475569;" data-en="Age relaxation for OBC / SC / ST / PwBD / Ex-Servicemen applies as per official government rules." data-hi="OBC / SC / ST / दिव्यांग / पूर्व सैनिक के लिए आयु छूट सरकारी नियमों के अनुसार लागू होती है।">Age relaxation for OBC / SC / ST / PwBD / Ex-Servicemen applies as per official government rules.</p>
         </div>
       </div>
-
-      <section id="selection" class="fw-card" style="margin-bottom:1.25rem;">
-        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Typical Selection Process" data-hi="सामान्य चयन प्रक्रिया">Typical Selection Process</h2>
-        <div class="fw-grid-4">
-          ${[
-            { n: '1', en: 'Online Application', hi: 'ऑनलाइन आवेदन' },
-            { n: '2', en: 'Written / CBT Exam', hi: 'लिखित / CBT परीक्षा' },
-            { n: '3', en: 'Skill / PET / Interview', hi: 'कौशल / PET / साक्षात्कार' },
-            { n: '4', en: 'Document Verification & Merit', hi: 'दस्तावेज़ सत्यापन व मेरिट' },
-          ].map(st => `<div style="padding:0.75rem;border:1px solid #e2e8f0;border-radius:0.625rem;background:#f8fafc;">
-            <span class="fw-badge fw-badge-blue" style="margin-bottom:0.35rem;">Step ${st.n}</span>
-            <div style="font-size:0.875rem;font-weight:700;color:#0f172a;" data-en="${st.en}" data-hi="${st.hi}">${st.en}</div>
-          </div>`).join('')}
-        </div>
-      </section>
-
-      <section id="how-to-apply" class="fw-card" style="margin-bottom:1.25rem;">
-        <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="How to Apply Online (Step-by-Step)" data-hi="ऑनलाइन आवेदन कैसे करें (स्टेप-बाय-स्टेप)">How to Apply Online (Step-by-Step)</h2>
-        <ol style="padding-left:1.25rem;list-style:decimal;display:flex;flex-direction:column;gap:0.45rem;font-size:0.9375rem;color:#334155;">
-          <li data-en="Read the official notification carefully on the board's .gov.in / .nic.in portal before applying." data-hi="आवेदन करने से पहले आधिकारिक पोर्टल पर पूरी अधिसूचना ध्यान से पढ़ें।">Read the official notification carefully on the board's .gov.in / .nic.in portal before applying.</li>
-          <li data-en="Prepare scanned passport photo, signature, and required certificates in the exact KB & pixel format." data-hi="पासपोर्ट फोटो, हस्ताक्षर व आवश्यक प्रमाण पत्र सही KB व पिक्सेल साइज में तैयार करें।">Prepare scanned passport photo, signature, and required certificates in the exact KB &amp; pixel format.</li>
-          <li data-en="Register using a valid mobile number and email address, then fill personal and educational details." data-hi="सक्रिय मोबाइल नंबर और ईमेल से पंजीकरण करें व सभी विवरण सही भरें।">Register using a valid mobile number and email address, then fill personal and educational details.</li>
-          <li data-en="Preview the full form to catch spelling/category mistakes before paying the online fee." data-hi="शुल्क भुगतान से पहले पूरा फॉर्म प्रीव्यू करके नाम/वर्ग आदि जांच लें।">Preview the full form to catch spelling/category mistakes before paying the online fee.</li>
-          <li data-en="Submit and save the final PDF acknowledgment copy for Admit Card & Document Verification." data-hi="फाइनल सबमिट करके प्रिंटआउट/PDF भविष्य के लिए सुरक्षित रखें।">Submit and save the final PDF acknowledgment copy for Admit Card &amp; Document Verification.</li>
-        </ol>
-      </section>
 
       <div class="fw-card" style="background-color:#eff6ff;border-color:#bfdbfe;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.25rem;">
         <div>
@@ -1090,33 +1063,18 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <!-- Interactive tool immediately above the fold -->
       <section id="tool-workspace" class="fw-card" style="padding:1.25rem;margin-bottom:1.5rem;"></section>
 
-      <!-- Static SEO guide, privacy & FAQs (below the fold) -->
-      <section class="fw-card" style="padding:1.25rem;margin-bottom:1.5rem;display:grid;gap:1.25rem;">
-        <div>
-          <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="How to use ${esc(t.en.title)}" data-hi="${esc(t.hi.title)} का उपयोग कैसे करें">How to use ${esc(t.en.title)}</h2>
-          <p style="font-size:0.9rem;color:#475569;line-height:1.65;margin-bottom:0.65rem;" data-en="${esc(t.en.desc)} Everything runs directly inside your browser on phone or PC — no signup, no watermark, and zero server uploads." data-hi="${esc(t.hi.desc)} यह टूल सीधे आपके फोन या कंप्यूटर के ब्राउज़र में चलता है — कोई लॉगिन नहीं, कोई वॉटरमार्क नहीं, और कोई फ़ाइल अपलोड नहीं।">${esc(t.en.desc)} Everything runs directly inside your browser on phone or PC — no signup, no watermark, and zero server uploads.</p>
-          <ol style="margin:0;padding-left:1.25rem;font-size:0.875rem;color:#334155;line-height:1.7;">
-            <li><strong>Select or drop your file</strong> using the workspace above (works smoothly on Android, iPhone, and desktop).</li>
-            <li><strong>Adjust settings if needed</strong> — choose exact size, format, layout, or quality for your govt form or print requirement.</li>
-            <li><strong>Preview and download instantly</strong> — your finished file stays 100% on your device and is ready to upload or print.</li>
-          </ol>
-        </div>
-        <div style="display:grid;gap:0.5rem;">
-          <h2 class="fw-h2" style="margin-bottom:0.25rem;" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले प्रश्न">Frequently Asked Questions</h2>
-          <details class="fw-faq-item" style="border:1px solid #e2e8f0;border-radius:10px;padding:0.75rem 1rem;">
-            <summary style="font-weight:700;font-size:0.9rem;cursor:pointer;">Is ${esc(t.en.title)} free and safe to use?</summary>
-            <p style="font-size:0.85rem;color:#475569;margin-top:0.5rem;line-height:1.6;">Yes. ${esc(t.en.title)} on FormWaala is 100% free with no login and no watermark. All processing happens locally on your device so personal documents like Aadhaar, PAN, photos, and signatures never leave your phone or computer.</p>
-          </details>
-          <details class="fw-faq-item" style="border:1px solid #e2e8f0;border-radius:10px;padding:0.75rem 1rem;">
-            <summary style="font-weight:700;font-size:0.9rem;cursor:pointer;">Does ${esc(t.en.title)} work on mobile phones and slow internet?</summary>
-            <p style="font-size:0.85rem;color:#475569;margin-top:0.5rem;line-height:1.6;">Yes. Once the page loads, ${esc(t.en.title)} processes files directly inside your mobile browser (Chrome, Safari, Firefox) without uploading large files, making it fast even on 4G or cyber café connections.</p>
-          </details>
-          <details class="fw-faq-item" style="border:1px solid #e2e8f0;border-radius:10px;padding:0.75rem 1rem;">
-            <summary style="font-weight:700;font-size:0.9rem;cursor:pointer;">Are files accepted on official .gov.in exam portals?</summary>
-            <p style="font-size:0.85rem;color:#475569;margin-top:0.5rem;line-height:1.6;">Yes, as long as you match the exact KB limit, pixel dimensions, and file format specified in your official notification (SSC, UPSC, RRB, IBPS, NTA, or state PSC). Always double-check the output preview before uploading.</p>
-          </details>
-        </div>
-      </section>
+      <!-- Unique per-tool tip & FAQs (below the fold) -->
+      ${(() => {
+        const ts = TOOL_SEO[t.id] || {};
+        const tFaqs = ts.faqs || [];
+        return `<section class="fw-card" style="margin-bottom:1.5rem;display:grid;gap:1rem;">
+          ${ts.tip ? `<div><h2 class="fw-h2" style="margin-bottom:0.35rem;">Quick Tip</h2><p style="font-size:0.9rem;line-height:1.6;">${esc(ts.tip)}</p></div>` : ''}
+          ${tFaqs.length ? `<div style="display:grid;gap:0.5rem;">
+            <h2 class="fw-h2" style="margin-bottom:0.25rem;">FAQs</h2>
+            ${tFaqs.map(f => `<details style="border:1px solid #e2e8f0;border-radius:10px;padding:0.75rem 1rem;"><summary style="font-weight:700;font-size:0.9rem;cursor:pointer;">${esc(f.q)}</summary><p style="font-size:0.875rem;margin-top:0.45rem;line-height:1.6;">${esc(f.a)}</p></details>`).join('')}
+          </div>` : ''}
+        </section>`;
+      })()}
 
       <!-- Related tools -->
       <section style="margin-top:1.5rem;">
@@ -1152,23 +1110,11 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
             },
             {
               '@type': 'FAQPage',
-              mainEntity: [
-                {
-                  '@type': 'Question',
-                  name: `Is ${t.en.title} free and safe to use?`,
-                  acceptedAnswer: { '@type': 'Answer', text: `Yes. ${t.en.title} on FormWaala is 100% free with no login and no watermark. All processing happens locally on your device so personal documents like Aadhaar, PAN, photos, and signatures never leave your phone or computer.` },
-                },
-                {
-                  '@type': 'Question',
-                  name: `Does ${t.en.title} work on mobile phones and slow internet?`,
-                  acceptedAnswer: { '@type': 'Answer', text: `Yes. Once the page loads, ${t.en.title} processes files directly inside your mobile browser without uploading large files, making it fast even on 4G or cyber café connections.` },
-                },
-                {
-                  '@type': 'Question',
-                  name: 'Are files accepted on official .gov.in exam portals?',
-                  acceptedAnswer: { '@type': 'Answer', text: 'Yes, as long as you match the exact KB limit, pixel dimensions, and file format specified in your official notification (SSC, UPSC, RRB, IBPS, NTA, or state PSC). Always double-check the output preview before uploading.' },
-                },
-              ],
+              mainEntity: ((TOOL_SEO[t.id] || {}).faqs || []).map(f => ({
+                '@type': 'Question',
+                name: f.q,
+                acceptedAnswer: { '@type': 'Answer', text: f.a },
+              })),
             },
           ],
         },
@@ -1418,7 +1364,6 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           <ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.45rem;font-size:0.9375rem;color:#334155;">
             ${sc.eligibility_en.map((el, i) => `<li data-en="${esc(el)}" data-hi="${esc(sc.eligibility_hi[i] || el)}">${esc(el)}</li>`).join('')}
           </ul>
-          <p style="font-size:0.8125rem;color:#475569;margin-top:0.75rem;" data-en="Exclusions: Check official portal guidelines for duplicate-benefit restrictions, income ceilings, or state-specific terms." data-hi="अपवाद: दोहरे लाभ, आय सीमा व राज्य-विशेष नियमों की पुष्टि आधिकारिक पोर्टल पर करें।">Exclusions: Check official portal guidelines for duplicate-benefit restrictions, income ceilings, or state-specific terms.</p>
         </div>
       </div>
 
@@ -1431,26 +1376,10 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
         <div class="fw-card" style="background-color:#eff6ff;border-color:#bfdbfe;display:flex;flex-direction:column;gap:0.625rem;">
           <h2 class="fw-h2" data-en="${esc(EN.schemes.prep_heading)}" data-hi="${esc(HI.schemes.prep_heading)}">${esc(EN.schemes.prep_heading)}</h2>
-          <p style="font-size:0.875rem;color:#334155;" data-en="Use FormWaala on-device tools to resize or merge files privately before uploading." data-hi="अपलोड से पहले ऑन-डिवाइस टूल्स से दस्तावेज़ तैयार करें।">Use FormWaala on-device tools to resize or merge files privately before uploading.</p>
           <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
             ${sc.prep_tools.map(pt => `<a href="/tools/${pt.slug}/" class="fw-btn-secondary" data-en="${esc(pt.en)} →" data-hi="${esc(pt.hi)} →">${esc(pt.en)} →</a>`).join('')}
           </div>
         </div>
-      </div>
-
-      <section id="how-to-apply" class="fw-card" style="margin-bottom:1.25rem;">
-        <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Step-by-Step Application Process" data-hi="स्टेप-बाय-स्टेप आवेदन प्रक्रिया">Step-by-Step Application Process</h2>
-        <ol style="padding-left:1.25rem;list-style:decimal;display:flex;flex-direction:column;gap:0.45rem;font-size:0.9375rem;color:#334155;">
-          <li data-en="Open the official government portal linked above and verify the latest scheme guidelines." data-hi="ऊपर दिए आधिकारिक सरकारी पोर्टल को खोलें और नवीनतम नियम जांचें।">Open the official government portal linked above and verify the latest scheme guidelines.</li>
-          <li data-en="Register or log in using your Aadhaar-linked mobile number for OTP verification." data-hi="आधार से जुड़े मोबाइल नंबर व OTP द्वारा पंजीकरण/लॉगिन करें।">Register or log in using your Aadhaar-linked mobile number for OTP verification.</li>
-          <li data-en="Fill out the application details carefully and attach clear JPG/PDF scans of required documents." data-hi="आवेदन फॉर्म सही भरें और आवश्यक दस्तावेज़ साफ JPG/PDF में अपलोड करें।">Fill out the application details carefully and attach clear JPG/PDF scans of required documents.</li>
-          <li data-en="Submit the form and save your Application Reference ID to track approval status online." data-hi="फॉर्म सबमिट करके रेफरेंस नंबर सुरक्षित रखें ताकि ऑनलाइन स्थिति देख सकें।">Submit the form and save your Application Reference ID to track approval status online.</li>
-        </ol>
-      </section>
-
-      <div class="fw-disclaimer-box" style="margin-bottom:1.25rem;">
-        <strong data-en="${esc(EN.schemes.safety_title)}" data-hi="${esc(HI.schemes.safety_title)}">${esc(EN.schemes.safety_title)}</strong>
-        <span data-en="${esc(EN.schemes.safety_body)}" data-hi="${esc(HI.schemes.safety_body)}">${esc(EN.schemes.safety_body)}</span>
       </div>
 
       <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
@@ -1591,6 +1520,126 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     })
   );
   trackUrl('/trust/', '0.6', 'monthly');
+}
+
+/* =========================================================================
+   6a. PROGRAMMATIC HUB-AND-SPOKE PAGES (Job Qual/Tag + State Scheme Hubs)
+   ========================================================================= */
+{
+  const jobHubs = [
+    { slug: '10th-pass', title: '10th Pass Govt Jobs', desc: 'Latest matriculation-level vacancies, admit cards & results.', filter: j => j.qualification === '10th' },
+    { slug: '12th-pass', title: '12th Pass Govt Jobs', desc: 'SSC CHSL, Defence, Police, Railway & State 12th-level jobs.', filter: j => j.qualification === '12th' },
+    { slug: 'graduate', title: 'Graduate Govt Jobs', desc: 'UPSC, SSC CGL, Banking, Railways, State PSC & PSU openings.', filter: j => j.qualification === 'Graduate' },
+    { slug: 'admit-cards', title: 'Govt Exam Admit Cards', desc: 'Download official hall tickets & exam city slips.', filter: j => j.tag === 'Admit Card' },
+    { slug: 'results', title: 'Govt Exam Results & Keys', desc: 'Official merit lists, cut-offs, scorecards & answer keys.', filter: j => j.tag === 'Result' },
+  ];
+  for (const h of jobHubs) {
+    const items = JOBS.filter(h.filter);
+    const hubBody = `
+      <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <a href="/jobs/">Jobs</a> <span>/</span> <strong>${esc(h.title)}</strong></nav>
+      <div style="margin-bottom:1.25rem;">
+        <h1 class="fw-h1">${esc(h.title)}</h1>
+        <p class="fw-sub">${esc(h.desc)}</p>
+      </div>
+      <div class="fw-pill-strip" style="margin-bottom:1.25rem;">
+        <a href="/jobs/" class="fw-chip">All Jobs</a>
+        ${jobHubs.map(x => `<a href="/jobs/${x.slug}/" class="fw-chip"${x.slug === h.slug ? ' aria-pressed="true"' : ''}>${esc(x.title.replace(' Govt Jobs', '').replace('Govt Exam ', ''))}</a>`).join('')}
+      </div>
+      <div class="fw-grid-2">
+        ${items.map(j => `<a href="/jobs/${j.slug}/" class="fw-card fw-card-hub">
+          <div class="fw-card-stack">
+            <div class="fw-meta-row">
+              <span class="fw-badge fw-badge-blue">${esc(j.board)}</span>
+              <span class="fw-badge fw-badge-slate">${esc(j.tag)}</span>
+              ${statusBadge(j.status)}
+            </div>
+            <h2 class="fw-card-title">${esc(j.title_en)}</h2>
+            <p class="fw-card-desc fw-clamp-2">${esc(j.summary_en)}</p>
+          </div>
+          <div class="fw-card-foot">
+            <span>${esc(j.qualification)}</span>
+            <span class="fw-link">Open →</span>
+          </div>
+        </a>`).join('')}
+      </div>
+    `;
+    writeFile(
+      `jobs/${h.slug}/index.html`,
+      pageShell({
+        route: `/jobs/${h.slug}/`,
+        nav: 'jobs',
+        title: `${h.title} — Official Portals & Links | FormWaala`,
+        description: `${h.desc} Updated official .gov.in & .nic.in links.`,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            breadcrumbLd([['Home', '/'], ['Jobs', '/jobs/'], [h.title, `/jobs/${h.slug}/`]]),
+            { '@type': 'CollectionPage', name: h.title, url: `${SITE_URL}/jobs/${h.slug}/` },
+          ],
+        },
+        body: hubBody,
+      })
+    );
+    trackUrl(`/jobs/${h.slug}/`, '0.85', 'weekly', today, 'jobs');
+  }
+
+  // State Scheme Hubs (/schemes/state/{slug}/)
+  const slugifyState = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const byState = new Map();
+  for (const sc of SCHEMES) {
+    const st = (sc.state || 'All India').trim();
+    if (!byState.has(st)) byState.set(st, []);
+    byState.get(st).push(sc);
+  }
+  const stateList = [...byState.entries()].filter(([, arr]) => arr.length >= 2).sort((a, b) => b[1].length - a[1].length);
+  for (const [stName, items] of stateList) {
+    const stSlug = slugifyState(stName);
+    const label = stName === 'All India' ? 'Central Govt Schemes & Loans' : `${stName} Govt Schemes`;
+    const stBody = `
+      <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <a href="/schemes/">Schemes</a> <span>/</span> <strong>${esc(stName)}</strong></nav>
+      <div style="margin-bottom:1.25rem;">
+        <h1 class="fw-h1">${esc(label)}</h1>
+        <p class="fw-sub">Official ${esc(stName)} welfare schemes, subsidies &amp; loans.</p>
+      </div>
+      <div class="fw-pill-strip" style="margin-bottom:1.25rem;">
+        <a href="/schemes/" class="fw-chip">All Schemes</a>
+        ${stateList.slice(0, 12).map(([sn]) => `<a href="/schemes/state/${slugifyState(sn)}/" class="fw-chip"${sn === stName ? ' aria-pressed="true"' : ''}>${esc(sn)}</a>`).join('')}
+      </div>
+      <div class="fw-grid-3">
+        ${items.map(sc => `<a href="/schemes/${sc.slug}/" class="fw-card fw-card-hub">
+          <div class="fw-card-stack">
+            <div class="fw-meta-row">
+              <span class="fw-badge ${sc.kind === 'loan' ? 'fw-badge-blue' : 'fw-badge-green'}">${sc.kind === 'loan' ? 'Loan' : 'Scheme'}</span>
+              <span class="fw-badge fw-badge-slate">${esc(sc.sector)}</span>
+            </div>
+            <h2 class="fw-card-title">${esc(sc.title_en)}</h2>
+            <p class="fw-card-desc fw-clamp-2">${esc(sc.summary_en)}</p>
+          </div>
+          <div class="fw-card-foot">
+            <span class="fw-link">Open →</span>
+          </div>
+        </a>`).join('')}
+      </div>
+    `;
+    writeFile(
+      `schemes/state/${stSlug}/index.html`,
+      pageShell({
+        route: `/schemes/state/${stSlug}/`,
+        nav: 'schemes',
+        title: `${label} — Eligibility & Official Links | FormWaala`,
+        description: `Browse ${items.length} official ${stName} welfare schemes, subsidies & government loans with documents and .gov.in links.`,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            breadcrumbLd([['Home', '/'], ['Schemes', '/schemes/'], [stName, `/schemes/state/${stSlug}/`]]),
+            { '@type': 'CollectionPage', name: label, url: `${SITE_URL}/schemes/state/${stSlug}/` },
+          ],
+        },
+        body: stBody,
+      })
+    );
+    trackUrl(`/schemes/state/${stSlug}/`, '0.85', 'weekly', today, 'schemes');
+  }
 }
 
 /* =========================================================================

@@ -1,0 +1,212 @@
+{
+  "photo-resizer-200kb": {
+    "tip": "Crop tightly around head & shoulders first so facial details remain sharp at 20 KB or 50 KB.",
+    "faqs": [
+      { "q": "Can I resize a photo to exactly 20 KB or 50 KB?", "a": "Yes — enter your target KB (10–200 KB) and the resizer auto-tunes JPEG quality on your device." },
+      { "q": "Does Photo Resizer keep SSC/UPSC/IBPS aspect ratio?", "a": "Yes, you can pick exact pixel dimensions alongside your KB cap so faces never look stretched." }
+    ]
+  },
+  "signature-resizer": {
+    "tip": "Sign with dark black or blue ballpoint ink on plain unlined white paper in bright daylight.",
+    "faqs": [
+      { "q": "How do I hit 10–20 KB for SSC or IBPS signatures?", "a": "Crop away extra paper margin, enable contrast cleanup if needed, and export as JPG." },
+      { "q": "Will a signature in ALL CAPS be rejected?", "a": "Most exam portals (SSC, NTA, IBPS) reject block-capital signatures — use your natural running hand." }
+    ]
+  },
+  "passport-photo-maker": {
+    "tip": "Print the generated 4×6 inch sheet at 100% actual size (turn off Fit-to-Page) for exact 3.5×4.5 cm photos.",
+    "faqs": [
+      { "q": "How many passport photos fit on one 4×6 sheet?", "a": "8 standard Indian 3.5×4.5 cm photos fit neatly on a 4×6 inch sheet with cutting guides." },
+      { "q": "Can I export both a single upload JPG and a print sheet?", "a": "Yes — download the single portrait for online forms or the 4×6/A4 sheet for instant printing." }
+    ]
+  },
+  "pdf-scanner": {
+    "tip": "Place documents flat against a dark desk near a window so auto-crop and text sharpening work best.",
+    "faqs": [
+      { "q": "Can I scan Aadhaar front and back into one PDF?", "a": "Yes — capture or add both sides and combine them into one clean, watermark-free PDF." },
+      { "q": "Is the scanner safe for PAN or marksheets?", "a": "Everything runs locally inside your browser — scans are never sent to any external server." }
+    ]
+  },
+  "pdf-merge": {
+    "tip": "Drag files into your preferred order before clicking Merge so page 1 is always your cover sheet or ID.",
+    "faqs": [
+      { "q": "Can I merge PDFs with JPG images together?", "a": "Combine multiple PDFs cleanly in seconds without page limits or watermarks." },
+      { "q": "Does merging reduce text sharpness?", "a": "No — pages retain their original clarity during local browser merging." }
+    ]
+  },
+  "pdf-split": {
+    "tip": "Enter exact page ranges like 1-3 or 5 to extract only the certificate or syllabus chapter you need.",
+    "faqs": [
+      { "q": "Can I pull one page out of a large NCERT or notification PDF?", "a": "Yes — select the page number(s) and download just that extracted PDF locally." },
+      { "q": "Are split pages watermarked?", "a": "Never — extracted PDFs are clean and ready for exam portals or printing." }
+    ]
+  },
+  "pdf-compressor": {
+    "tip": "For caste, income, or marksheet PDFs under 200 KB, choose balanced grayscale compression for crisp text.",
+    "faqs": [
+      { "q": "How small can I shrink a scanned PDF?", "a": "Most single-page phone scans drop cleanly below 150–200 KB while keeping every digit readable." },
+      { "q": "Is it safe for Aadhaar or bank statements?", "a": "Yes — PDF compression runs 100% client-side with zero server uploads." }
+    ]
+  },
+  "pdf-password": {
+    "tip": "Store your password safely before sharing locked salary slips, PAN copies, or bank statements on WhatsApp.",
+    "faqs": [
+      { "q": "Can I add a custom password to protect a PDF?", "a": "Yes — set your own open password locally and share the encrypted PDF confidently." },
+      { "q": "Does FormWaala ever see my PDF password?", "a": "No — encryption happens solely inside your browser tab." }
+    ]
+  },
+  "pdf-to-image": {
+    "tip": "Export key PDF pages as high-res JPG/PNG when a form portal rejects PDFs and asks for image uploads.",
+    "faqs": [
+      { "q": "Which format should I pick — JPG or PNG?", "a": "Use JPG for smaller exam portal uploads; choose PNG for crisp text, logos, or diagrams." },
+      { "q": "Can I convert multi-page PDFs on mobile?", "a": "Yes — each page converts inside your phone browser with instant download links." }
+    ]
+  },
+  "metadata-remover": {
+    "tip": "Strip GPS location, camera model, and timestamps before uploading personal photos to public portals or classifieds.",
+    "faqs": [
+      { "q": "What EXIF metadata does this remove?", "a": "GPS coordinates, device model, lens data, and capture date tags embedded in JPEG/PNG photos." },
+      { "q": "Does stripping EXIF reduce visual quality?", "a": "No — your photo looks identical while protecting location privacy." }
+    ]
+  },
+  "assignment-pdf-maker": {
+    "tip": "Use clean headings and page numbers so college/school submissions print neatly on A4 sheets.",
+    "faqs": [
+      { "q": "Can I build formatted assignment PDFs on a phone?", "a": "Yes — type or paste text, add cover details, and download an A4-ready PDF immediately." },
+      { "q": "Are college assignment PDFs watermarked?", "a": "Never — clean output with zero branding." }
+    ]
+  },
+  "notes-ocr": {
+    "tip": "High-contrast printed pages and steady overhead shots produce the cleanest extracted text.",
+    "faqs": [
+      { "q": "Can I extract English text from book or slide photos?", "a": "Yes — on-device OCR turns images into copyable, editable text right in your browser." },
+      { "q": "Does it work on screenshots?", "a": "Yes — screenshots give near-instant, very accurate OCR output." }
+    ]
+  },
+  "video-compressor": {
+    "tip": "Lower resolution to 720p for WhatsApp status clips, Reels, or application demo videos under strict MB limits.",
+    "faqs": [
+      { "q": "Does video compression upload large files?", "a": "No — compression runs locally in your browser so you save mobile data." },
+      { "q": "Which format works on every phone?", "a": "Standard MP4/WebM output plays cleanly across Android, iOS, and WhatsApp." }
+    ]
+  },
+  "audio-to-text": {
+    "tip": "Use a quiet room and speak steadily close to the mic for cleanest live dictation.",
+    "faqs": [
+      { "q": "Can I dictate notes in Hindi or English?", "a": "Yes — switch speech language directly inside the tool before tapping Start." },
+      { "q": "Is audio stored anywhere?", "a": "FormWaala never stores or records your transcripts on any server." }
+    ]
+  },
+  "resume-maker": {
+    "tip": "Keep fresher resumes to one crisp A4 page with measurable bullet points and a plain email address.",
+    "faqs": [
+      { "q": "Can I download an ATS-friendly PDF resume?", "a": "Yes — export a clean, text-selectable A4 PDF directly with no login or paywall." },
+      { "q": "Are sample layouts suitable for govt & private jobs?", "a": "Yes — structured sections cover objective, education, skills, experience, and declarations." }
+    ]
+  },
+  "background-remover": {
+    "tip": "Even lighting and clear contrast between shoulders and wall give the cleanest cutout edges.",
+    "faqs": [
+      { "q": "Can I replace a messy room background with plain white?", "a": "Yes — remove the original backdrop and export transparent PNG or solid white/blue JPG." },
+      { "q": "Is my selfie uploaded for AI cutout?", "a": "No — background removal runs right inside your browser." }
+    ]
+  },
+  "hindi-ocr": {
+    "tip": "Ensure Devanagari matras are sharply in focus and the page isn't tilted before running OCR.",
+    "faqs": [
+      { "q": "Can it read printed Hindi newspapers and PDFs?", "a": "Yes — Devanagari OCR converts printed Hindi photos into copyable Unicode text." },
+      { "q": "Can I paste the extracted Hindi directly into Word or WhatsApp?", "a": "Yes — one-tap copy gives clean Unicode Devanagari text." }
+    ]
+  },
+  "pdf-watermark": {
+    "tip": "For KYC copies, add diagonal text like 'For Bank KYC Only — Date' so scans cannot be misused.",
+    "faqs": [
+      { "q": "Why watermark Aadhaar or PAN photocopies?", "a": "Adding purpose + date text discourages unauthorized reuse of identity scans." },
+      { "q": "Can I adjust opacity and angle?", "a": "Yes — customize diagonal text, opacity, and size before downloading locally." }
+    ]
+  },
+  "file-converter": {
+    "tip": "Convert WebP/PNG downloads into JPG whenever an older govt portal rejects modern image formats.",
+    "faqs": [
+      { "q": "Which image conversions are supported?", "a": "Convert smoothly between JPG, PNG, WebP, and PDF right inside your browser." },
+      { "q": "Does conversion alter file privacy?", "a": "Zero uploads — conversions run strictly on your device." }
+    ]
+  },
+  "qr-scanner": {
+    "tip": "Hold the QR code steady 15–20 cm from your camera and avoid harsh overhead reflections.",
+    "faqs": [
+      { "q": "Can I scan a QR code saved in my phone gallery?", "a": "Yes — use camera live scan or upload an existing screenshot/image." },
+      { "q": "Is it safe for UPI and URL codes?", "a": "Preview the decoded link or UPI ID before opening or paying anywhere." }
+    ]
+  },
+  "upi-qr-maker": {
+    "tip": "Print and laminate your UPI QR with your shop name and optional fixed amount for faster counter checkout.",
+    "faqs": [
+      { "q": "Which UPI apps scan the generated QR?", "a": "PhonePe, Google Pay, Paytm, BHIM, and all NPCI-compliant UPI apps." },
+      { "q": "Does FormWaala take any payment commission?", "a": "Zero — payments go directly to your own UPI ID." }
+    ]
+  },
+  "invoice-maker": {
+    "tip": "Double-check your GSTIN, HSN code, and CGST/SGST split before exporting the customer PDF.",
+    "faqs": [
+      { "q": "Can small shops generate GST bills free?", "a": "Yes — create, calculate taxes, and download clean A4 GST invoice PDFs with zero login." },
+      { "q": "Are client names or invoice totals uploaded?", "a": "No — billing data stays completely inside your browser." }
+    ]
+  },
+  "cash-bill-maker": {
+    "tip": "Ideal for stationery, kirana, and cyber café receipts — export clean PDF or send straight on WhatsApp.",
+    "faqs": [
+      { "q": "How is Cash Bill different from GST Invoice?", "a": "Cash bills are simple non-GST receipts with item quantity, rate, total, and shop stamp space." },
+      { "q": "Can I save a printable receipt PDF?", "a": "Yes — one tap generates a neat thermal or A4 receipt PDF." }
+    ]
+  },
+  "poster-maker": {
+    "tip": "Use one bold headline, high-contrast colors, and clear WhatsApp contact number for shop promos.",
+    "faqs": [
+      { "q": "What sizes work best for WhatsApp & shop display?", "a": "Square (1:1) fits feeds/status cleanly; portrait (4:5/9:16) fills mobile screens." },
+      { "q": "Do downloaded posters have a watermark?", "a": "Never — clean PNG/JPG ready to post or print." }
+    ]
+  },
+  "visiting-card-maker": {
+    "tip": "Keep phone number, address, and services concise with ample margin so printers never clip text.",
+    "faqs": [
+      { "q": "What is standard Indian visiting card size?", "a": "3.5 × 2 inches (89 × 51 mm) exported cleanly at high resolution." },
+      { "q": "Can I make bilingual English/Hindi business cards?", "a": "Yes — Devanagari and English fonts both render crisply." }
+    ]
+  },
+  "visiting-card-scanner": {
+    "tip": "Lay the business card flat under bright light to read phone numbers, emails, and addresses cleanly.",
+    "faqs": [
+      { "q": "Can I copy scanned phone & email details directly?", "a": "Yes — extracted contact fields display ready to copy or save." },
+      { "q": "Are contact photos stored online?", "a": "No — scanning runs locally in your browser." }
+    ]
+  },
+  "price-list-maker": {
+    "tip": "Group services into categories (e.g. Print, Scan, Form Fill) so cyber café customers scan rates instantly.",
+    "faqs": [
+      { "q": "Can I print a neat rate card for my shop counter?", "a": "Yes — download a clean A4/PNG price list ready to print or share on WhatsApp." },
+      { "q": "Can I update prices quickly later?", "a": "Yes — edit rows in seconds with zero signup." }
+    ]
+  },
+  "barcode-generator": {
+    "tip": "Keep quiet white margin on both left and right ends so handheld laser scanners read instantly.",
+    "faqs": [
+      { "q": "Which barcode formats are supported?", "a": "Generate crisp CODE128, EAN, and retail product barcodes downloadable as PNG/SVG." },
+      { "q": "Can I print barcodes on sticker labels?", "a": "Yes — SVG/high-res PNG output stays sharp at small label sizes." }
+    ]
+  },
+  "logo-bg-remover": {
+    "tip": "Use high-resolution logo uploads so curves and fine lettering stay sharp after transparent cutout.",
+    "faqs": [
+      { "q": "Does this export a true transparent PNG?", "a": "Yes — perfect for placing shop logos on invoices, posters, and visiting cards." },
+      { "q": "Does it remove solid white backgrounds cleanly?", "a": "Yes — crisp edge detection preserves brand colors." }
+    ]
+  },
+  "whatsapp-dp-resizer": {
+    "tip": "Preview inside the circular crop mask before downloading so logos or faces never clip at the edges.",
+    "faqs": [
+      { "q": "What is the best resolution for WhatsApp DP?", "a": "A square 640×640 px (or 500×500 px) image fills the profile circle crisply." },
+      { "q": "Can I fit a full photo without cropping?", "a": "Yes — add matching background padding to fit full portraits inside the circle." }
+    ]
+  }
+}
