@@ -611,10 +611,10 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         a_hi: j.eligibility_hi,
       },
       {
-        q_en: `How do I resize my photo and signature for ${j.board}?`,
-        a_en: `Use FormWaala's free on-device ${preset.title_en} tool linked on this page. Files stay in your browser and never upload to any server.`,
-        q_hi: `${j.board} फॉर्म के लिए फोटो और साइन कैसे रिसाइज़ करें?`,
-        a_hi: `इस पेज पर दिए गए मुफ्त ऑन-डिवाइस टूल का उपयोग करें — कोई भी फाइल सर्वर पर अपलोड नहीं होती।`,
+        q_en: `Where is the official ${j.board} apply link?`,
+        a_en: `${j.official_url} (Last verified: ${j.last_verified}).`,
+        q_hi: `${j.board} का आधिकारिक आवेदन लिंक कहाँ है?`,
+        a_hi: `${j.official_url}`,
       },
     ];
 
@@ -870,7 +870,6 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         <a href="#upload-specs" class="fw-chip" data-en="Upload Specs" data-hi="अपलोड नियम">Upload Specs</a>
         <a href="#pattern" class="fw-chip" data-en="Exam Pattern" data-hi="परीक्षा पैटर्न">Exam Pattern</a>
         <a href="#stages" class="fw-chip" data-en="Selection Stages" data-hi="चयन चरण">Selection Stages</a>
-        <a href="#tips" class="fw-chip" data-en="Avoid Rejection" data-hi="रिजेक्शन से बचें">Avoid Rejection</a>
         <a href="#faqs" class="fw-chip" data-en="FAQs" data-hi="सवाल-जवाब">FAQs</a>
       </div>
 
@@ -889,7 +888,6 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         <div class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
           <h2 class="fw-h2" data-en="${esc(EN.exams.eligibility_heading)}" data-hi="${esc(HI.exams.eligibility_heading)}">${esc(EN.exams.eligibility_heading)}</h2>
           <p style="font-size:0.9375rem;color:#334155;" data-en="${esc(e.eligibility_en)}" data-hi="${esc(e.eligibility_hi)}">${esc(e.eligibility_en)}</p>
-          <p style="font-size:0.8125rem;color:#475569;" data-en="Check the current cycle notification on the official portal for exact age cut-off dates and category relaxations." data-hi="सटीक आयु तिथि व वर्ग छूट के लिए आधिकारिक पोर्टल पर नवीनतम सूचना देखें।">Check the current cycle notification on the official portal for exact age cut-off dates and category relaxations.</p>
         </div>
       </div>
 
@@ -934,15 +932,6 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
             <div style="font-size:0.875rem;font-weight:700;color:#0f172a;" data-en="${esc(st.en)}" data-hi="${esc(st.hi)}">${esc(st.en)}</div>
           </div>`).join('')}
         </div>
-      </section>
-
-      <section id="tips" class="fw-card" style="margin-bottom:1.25rem;background:#eff6ff;border-color:#bfdbfe;">
-        <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="${esc(EN.exams.tips_heading)}" data-hi="${esc(HI.exams.tips_heading)}">${esc(EN.exams.tips_heading)}</h2>
-        <ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.35rem;font-size:0.875rem;color:#334155;">
-          <li data-en="Use a plain white or light background with both ears visible and no caps, masks, or dark glasses." data-hi="सादे सफेद/हल्के बैकग्राउंड पर दोनों कान दिखने वाली साफ फोटो लगाएं (बिना टोपी/चश्मा)।">Use a plain white or light background with both ears visible and no caps, masks, or dark glasses.</li>
-          <li data-en="Sign in running hand on plain white paper with black/blue ink — avoid ALL CAPS block letters." data-hi="सादे सफेद कागज़ पर रनिंग हैंड में हस्ताक्षर करें — कैपिटल अक्षरों से बचें।">Sign in running hand on plain white paper with black/blue ink — avoid ALL CAPS block letters.</li>
-          <li data-en="Always match the exact KB range and JPG/PDF format listed above before uploading." data-hi="अपलोड से पहले ऊपर दिए गए सटीक KB साइज और JPG/PDF फॉर्मेट की जांच करें।">Always match the exact KB range and JPG/PDF format listed above before uploading.</li>
-        </ul>
       </section>
 
       <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
@@ -1332,15 +1321,15 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     const schemeFaqs = [
       {
         q_en: `How can I apply for ${sc.title_en}?`,
-        a_en: `Always apply directly on the official portal (${sc.official_url}). Keep your Aadhaar, bank passbook, and supporting PDF documents ready.`,
+        a_en: `${sc.official_url}`,
         q_hi: `${sc.title_hi} के लिए आवेदन कैसे करें?`,
-        a_hi: `हमेशा आधिकारिक पोर्टल (${sc.official_url}) से ही आवेदन करें। आधार, बैंक पासबुक व आवश्यक दस्तावेज़ तैयार रखें।`,
+        a_hi: `${sc.official_url}`,
       },
       {
-        q_en: `Is there any agent fee required for ${sc.title_en}?`,
-        a_en: `No. Never pay middlemen or share your OTP for government schemes and loans.`,
-        q_hi: `क्या इस योजना के लिए किसी एजेंट को पैसे देने होते हैं?`,
-        a_hi: `नहीं। किसी भी एजेंट को पैसे न दें और न ही OTP साझा करें।`,
+        q_en: `What is the sector & coverage for ${sc.title_en}?`,
+        a_en: `${sc.sector} · ${sc.state || 'All India'} · ${sc.kind === 'loan' ? 'Government Loan' : 'Welfare Scheme'}.`,
+        q_hi: `${sc.title_hi} का क्षेत्र व कवरेज क्या है?`,
+        a_hi: `${sc.sector} · ${sc.state || 'All India'}.`,
       },
       {
         q_en: `Which documents are required for ${sc.title_en}?`,
