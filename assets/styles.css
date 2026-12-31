@@ -1,12 +1,35 @@
-/* FormWaala — Compiled Static Stylesheet & Design Tokens (Zero-Build) */
+/* FormWaala — Compiled Static Stylesheet & Design Tokens (design.md V1.1) */
 
 :root {
   color-scheme: light;
-  --fw-brand-50: #e8f0fe;
-  --fw-brand-200: #aecbfa;
-  --fw-brand-500: #1a73e8;
-  --fw-brand-600: #1557b0;
-  --fw-brand-900: #0d326c;
+
+  /* Civic Blue & Trust Emerald semantic tokens */
+  --fw-blue-primary: #2563EB;
+  --fw-blue-hover: #1E40AF;
+  --fw-blue-tint: #DBEAFE;
+  --fw-blue-surface: #EFF6FF;
+  --fw-emerald-primary: #059669;
+  --fw-emerald-hover: #047857;
+  --fw-emerald-tint: #D1FAE5;
+  --fw-emerald-surface: #ECFDF5;
+  --fw-whatsapp: #16A34A;
+  --fw-telegram: #0284C7;
+  --fw-canvas: #F8FAFC;
+  --fw-surface: #FFFFFF;
+  --fw-glass: rgba(255, 255, 255, 0.86);
+  --fw-text-primary: #0F172A;
+  --fw-text-secondary: #475569;
+  --fw-text-muted: #64748B;
+  --fw-font-heading: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  --fw-font-body: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  --fw-font-hi: 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  --fw-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --fw-brand-50: #eff6ff;
+  --fw-brand-200: #bfdbfe;
+  --fw-brand-500: #2563eb;
+  --fw-brand-600: #1e40af;
+  --fw-brand-900: #1e3a8a;
 
   --fw-accent-50: #fff7ed;
   --fw-accent-100: #ffedd5;
@@ -43,7 +66,7 @@
   --fw-slate-900: #0f172a;
   --fw-slate-950: #020617;
 
-  --fw-font-sans: 'Poppins', 'Noto Sans Devanagari', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --fw-font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --fw-scroll-thumb: #94a3b8;
   --fw-scroll-thumb-hover: #64748b;
   --fw-scroll-track: transparent;
@@ -375,6 +398,49 @@ html.dark .fw-seg {
 }
 html.dark .fw-seg-btn {
   color: #cbd5e1;
+}
+
+/* design.md V1.1 Logo Wordmark, Devanagari Prevention & Motion Safety */
+.fw-wordmark {
+  font-family: var(--fw-font-heading);
+  font-size: 1.25rem;
+  letter-spacing: -0.025em;
+  line-height: 1;
+}
+.fw-wordmark-form { font-weight: 700; color: var(--fw-text-primary); }
+.fw-wordmark-waala { font-weight: 800; color: var(--fw-blue-primary); }
+html.dark .fw-wordmark-form { color: #f8fafc; }
+html.dark .fw-wordmark-waala { color: #60a5fa; }
+
+.fw-header,
+.fw-mobile-nav {
+  background-color: var(--fw-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+html[lang="hi"],
+.lang-hi {
+  font-family: var(--fw-font-hi);
+}
+html[lang="hi"] body { line-height: 1.7; }
+html[lang="hi"] h1,
+html[lang="hi"] h2,
+html[lang="hi"] h3 { line-height: 1.35; letter-spacing: 0; }
+html[lang="hi"] .fw-btn-primary,
+html[lang="hi"] .fw-btn-secondary,
+html[lang="hi"] .fw-chip { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+
+.fw-tabular {
+  font-family: var(--fw-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 .relative { position: relative; }

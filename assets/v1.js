@@ -347,6 +347,20 @@
     refreshFilterCount();
   }
 
+  document.addEventListener('keydown', function (e) {
+    if ((e.ctrlKey || e.metaKey) && String(e.key).toLowerCase() === 'k') {
+      var s = document.getElementById('fw-global-search');
+      if (s) {
+        e.preventDefault();
+        s.focus();
+        s.select();
+      } else {
+        e.preventDefault();
+        window.location.href = '/#fw-global-search';
+      }
+    }
+  });
+
   document.addEventListener('DOMContentLoaded', function () {
     applyTheme(document.documentElement.classList.contains('dark') ? 'dark' : 'light');
     applyLang(window.fwState.lang);
