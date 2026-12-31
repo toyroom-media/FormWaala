@@ -6,6 +6,7 @@
     "summary": "Compare privacy-first browser PDF tools that never upload Aadhaar, PAN, or marksheets to cloud servers.",
     "updated": "2026-12-31",
     "verdict": "Choose FormWaala when privacy matters most (Aadhaar, PAN, marksheets, salary slips) or when you want zero task limits on phone. Cloud suites like iLovePDF/Smallpdf remain strong for heavy desktop Office-to-PDF batch workflows.",
+    "caveat": "Best workaround for multi-MB Word/PPTX decks: export to PDF directly inside LibreOffice, Microsoft Word, or Google Docs first — then compress or merge locally with zero remote retention.",
     "disclosure": "Published by FormWaala (independent utility platform). Competitor strengths are noted fairly as of Dec 2026.",
     "matrix": {
       "caption": "On-Device Browser Tools vs Cloud PDF Suites",
@@ -40,6 +41,7 @@
     "summary": "Compare modern, ad-light Indian govt job portals with official .gov.in links, bilingual support, and built-in photo/PDF resizers.",
     "updated": "2026-12-31",
     "verdict": "FormWaala fits users who want a clean, mobile-friendly Material Design 3.0 interface, Hindi/English toggle, dark mode, 443 govt schemes, and 30 document tools right next to job updates. Legacy portals like SarkariResult and FreeJobAlert remain popular for their long-standing brand history and rapid manual alerts.",
+    "caveat": "Tip for serious applicants: follow official recruitment calendars directly on ssc.gov.in, upsc.gov.in, rrbapply.gov.in, and ibps.in alongside any aggregator, and turn on calendar alerts 72 hours before deadlines.",
     "disclosure": "Published by FormWaala. We respect legacy job portals and verify every FormWaala listing links directly to official .gov.in / .nic.in portals.",
     "matrix": {
       "caption": "FormWaala vs Traditional Sarkari Job Portals",
@@ -73,6 +75,7 @@
     "summary": "Ranked overview of browser tools for resizing SSC, UPSC, RRB, IBPS, NEET, and PAN photos & signatures without blur or login.",
     "updated": "2026-12-31",
     "verdict": "For exact Indian exam KB limits, zero uploads, and 4×6 print sheets in one place, FormWaala gives the fastest mobile workflow. Desktop power users may still keep local editors like GIMP or Photoshop for complex retouching.",
+    "caveat": "Important portal rule: several newer SSC notices capture live webcam photographs directly inside the application screen rather than accepting pre-resized files, while still requiring uploaded JPG signatures.",
     "disclosure": "Published by FormWaala. Ranked strictly on privacy, India exam presets, mobile usability, and zero-login speed.",
     "matrix": {
       "caption": "Criteria Comparison (Dec 2026)",
@@ -105,6 +108,7 @@
     "summary": "Side-by-side comparison of browser-based local PDF compression vs server-upload PDF compressors for govt forms and KYC docs.",
     "updated": "2026-12-31",
     "verdict": "Use local browser compression for Aadhaar, PAN, income certificates, caste certificates, and bank statements. Use cloud compressors only for non-sensitive large marketing decks when device RAM is limited.",
+    "caveat": "Scanning quality matters more than extreme compression: photographing documents flat near bright window light removes gray shadows and typically cuts output weight in half before compression even starts.",
     "disclosure": "Published by FormWaala. All feature notes reflect public behavior as of Dec 2026.",
     "matrix": {
       "caption": "Local Browser vs Cloud Server PDF Compression",

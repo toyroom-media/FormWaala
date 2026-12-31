@@ -871,29 +871,20 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
       </div>
 
-      <div class="fw-pill-strip" style="margin-bottom:1.25rem;" aria-label="Jump to section">
-        <a href="#overview" class="fw-chip" data-en="Overview" data-hi="सारांश">Overview</a>
-        <a href="#upload-specs" class="fw-chip" data-en="Upload Specs" data-hi="अपलोड नियम">Upload Specs</a>
-        <a href="#pattern" class="fw-chip" data-en="Exam Pattern" data-hi="परीक्षा पैटर्न">Exam Pattern</a>
-        <a href="#stages" class="fw-chip" data-en="Selection Stages" data-hi="चयन चरण">Selection Stages</a>
-        <a href="#faqs" class="fw-chip" data-en="FAQs" data-hi="सवाल-जवाब">FAQs</a>
-      </div>
-
       <div id="overview" class="fw-grid-2" style="margin-bottom:1.25rem;">
         <div class="fw-table-wrap">
           <table class="fw-table">
-            <thead><tr><th colspan="2" data-en="Exam Highlights" data-hi="परीक्षा मुख्य बिंदु">Exam Highlights</th></tr></thead>
             <tbody>
-              <tr><th data-en="Conducting Body" data-hi="आयोजक संस्था">Conducting Body</th><td>${esc(e.conducting_body)}</td></tr>
-              <tr><th data-en="Category" data-hi="श्रेणी">Category</th><td>${esc(e.category)}</td></tr>
-              <tr><th data-en="Exam Mode" data-hi="परीक्षा मोड">Exam Mode</th><td data-en="${esc(pat.mode_en)}" data-hi="${esc(pat.mode_hi)}">${esc(pat.mode_en)}</td></tr>
-              <tr><th data-en="Last Verified" data-hi="अंतिम सत्यापन">Last Verified</th><td>${esc(e.last_verified)}</td></tr>
+              <tr><th>Body</th><td>${esc(e.conducting_body)}</td></tr>
+              <tr><th>Track</th><td>${esc(e.category)}</td></tr>
+              <tr><th>Mode</th><td data-en="${esc(pat.mode_en)}" data-hi="${esc(pat.mode_hi)}">${esc(pat.mode_en)}</td></tr>
+              <tr><th>Checked</th><td>${esc(e.last_verified)}</td></tr>
             </tbody>
           </table>
         </div>
         <div class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
           <h2 class="fw-h2" data-en="${esc(EN.exams.eligibility_heading)}" data-hi="${esc(HI.exams.eligibility_heading)}">${esc(EN.exams.eligibility_heading)}</h2>
-          <p style="font-size:0.9375rem;color:#334155;" data-en="${esc(e.eligibility_en)}" data-hi="${esc(e.eligibility_hi)}">${esc(e.eligibility_en)}</p>
+          <p data-en="${esc(e.eligibility_en)}" data-hi="${esc(e.eligibility_hi)}">${esc(e.eligibility_en)}</p>
         </div>
       </div>
 
@@ -1357,14 +1348,6 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         <h1 class="fw-h1" data-en="${esc(sc.title_en)}" data-hi="${esc(sc.title_hi)}">${esc(sc.title_en)}</h1>
         <p class="fw-sub" data-en="${esc(sc.summary_en)}" data-hi="${esc(sc.summary_hi)}">${esc(sc.summary_en)}</p>
         <a href="${esc(sc.official_url)}" target="_blank" rel="noopener noreferrer" class="fw-btn-primary" style="width:fit-content;" data-en="Visit Official Portal ↗" data-hi="आधिकारिक पोर्टल खोलें ↗">Visit Official Portal ↗</a>
-      </div>
-
-      <div class="fw-pill-strip" style="margin-bottom:1.25rem;" aria-label="Jump to section">
-        <a href="#benefits" class="fw-chip" data-en="Benefits" data-hi="मुख्य लाभ">Benefits</a>
-        <a href="#eligibility" class="fw-chip" data-en="Eligibility" data-hi="पात्रता">Eligibility</a>
-        <a href="#documents" class="fw-chip" data-en="Documents" data-hi="दस्तावेज़">Documents</a>
-        <a href="#how-to-apply" class="fw-chip" data-en="How to Apply" data-hi="आवेदन प्रक्रिया">How to Apply</a>
-        <a href="#faqs" class="fw-chip" data-en="FAQs" data-hi="सवाल-जवाब">FAQs</a>
       </div>
 
       <div id="benefits" class="fw-grid-2" style="margin-bottom:1.25rem;">
@@ -1869,6 +1852,7 @@ if (COMPARE.length > 0) {
       <section class="fw-card" style="margin-bottom:1.25rem;">
         <h2 class="fw-h2" style="margin-bottom:0.5rem;">Verdict</h2>
         <p>${esc(c.verdict)}</p>
+        ${c.caveat ? `<p style="margin-top:0.5rem;">${esc(c.caveat)}</p>` : ''}
         <p style="margin-top:0.5rem;font-size:0.8125rem;"><em>${esc(c.disclosure)}</em></p>
       </section>
 
