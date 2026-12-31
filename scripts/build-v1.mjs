@@ -440,15 +440,37 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   for (const j of JOBS) {
     const preset = PRESETS.find(p => p.slug === j.preset_slug) || PRESETS[0];
     const exam = EXAMS.find(e => e.slug === j.exam_slug);
+    const relatedJobs = JOBS.filter(x => x.slug !== j.slug && (x.exam_slug === j.exam_slug || x.qualification === j.qualification)).slice(0, 4);
     const closedBanner =
       j.status === 'closed'
         ? `<div class="fw-disclaimer-box" style="margin-bottom:1.25rem;"><strong data-en="Applications Closed:" data-hi="आवेदन बंद:">Applications Closed:</strong> <span data-en=" This recruitment cycle has ended. Kept live as a reference for eligibility and photo/signature sizing." data-hi=" इस भर्ती की आवेदन तिथि समाप्त हो चुकी है। जानकारी के लिए यह पेज सुरक्षित है।">This recruitment cycle has ended. Kept live as a reference for eligibility and photo/signature sizing.</span></div>`
         : '';
 
+    const jobFaqs = [
+      {
+        q_en: `What is the last date to apply for ${j.title_en}?`,
+        a_en: `The listed deadline is ${j.dates.last}. Always confirm the final date and fee-payment window on the official portal (${j.official_url}).`,
+        q_hi: `${j.board} के लिए आवेदन की अंतिम तिथि क्या है?`,
+        a_hi: `दर्ज अंतिम तिथि ${j.dates.last} है। कृपया आधिकारिक पोर्टल पर अंतिम तिथि की पुष्टि अवश्य करें।`,
+      },
+      {
+        q_en: `Who is eligible for ${j.title_en}?`,
+        a_en: j.eligibility_en,
+        q_hi: `${j.board} भर्ती के लिए पात्रता क्या है?`,
+        a_hi: j.eligibility_hi,
+      },
+      {
+        q_en: `How do I resize my photo and signature for ${j.board}?`,
+        a_en: `Use FormWaala's free on-device ${preset.title_en} tool linked on this page. Files stay in your browser and never upload to any server.`,
+        q_hi: `${j.board} फॉर्म के लिए फोटो और साइन कैसे रिसाइज़ करें?`,
+        a_hi: `इस पेज पर दिए गए मुफ्त ऑन-डिवाइस टूल का उपयोग करें — कोई भी फाइल सर्वर पर अपलोड नहीं होती।`,
+      },
+    ];
+
     const detailBody = `
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <a href="/jobs/">Jobs</a> <span>/</span> <strong>${esc(j.board)}</strong></nav>
       ${closedBanner}
-      <div class="fw-card" style="margin-bottom:1.25rem;display:flex;flex-direction:column;gap:0.875rem;">
+      <div class="fw-card" style="margin-bottom:1rem;display:flex;flex-direction:column;gap:0.875rem;">
         <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
           <span class="fw-badge fw-badge-blue">${esc(j.board)}</span>
           <span class="fw-badge fw-badge-slate">${esc(j.tag)}</span>
@@ -463,26 +485,71 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
       </div>
 
-      <div class="fw-grid-2" style="margin-bottom:1.25rem;">
+      <div class="fw-pill-strip" style="margin-bottom:1.25rem;" aria-label="Jump to section">
+        <a href="#dates" class="fw-chip" data-en="Important Dates" data-hi="प्रमुख तिथियाँ">Important Dates</a>
+        <a href="#eligibility" class="fw-chip" data-en="Fee & Eligibility" data-hi="शुल्क व पात्रता">Fee &amp; Eligibility</a>
+        <a href="#selection" class="fw-chip" data-en="Selection Process" data-hi="चयन प्रक्रिया">Selection Process</a>
+        <a href="#how-to-apply" class="fw-chip" data-en="How to Apply" data-hi="आवेदन कैसे करें">How to Apply</a>
+        <a href="#important-links" class="fw-chip" data-en="Important Links" data-hi="महत्वपूर्ण लिंक">Important Links</a>
+        <a href="#faqs" class="fw-chip" data-en="FAQs" data-hi="सवाल-जवाब">FAQs</a>
+      </div>
+
+      <div class="fw-grid-4" style="margin-bottom:1.25rem;">
+        <div class="fw-card" style="padding:0.875rem 1rem;"><div style="font-size:0.75rem;color:#475569;" data-en="Board / Dept" data-hi="बोर्ड / विभाग">Board / Dept</div><div style="font-weight:700;color:#0f172a;margin-top:0.15rem;">${esc(j.board)}</div></div>
+        <div class="fw-card" style="padding:0.875rem 1rem;"><div style="font-size:0.75rem;color:#475569;" data-en="Vacancies" data-hi="कुल पद">Vacancies</div><div style="font-weight:700;color:#0f172a;margin-top:0.15rem;">${esc(j.vacancies)}</div></div>
+        <div class="fw-card" style="padding:0.875rem 1rem;"><div style="font-size:0.75rem;color:#475569;" data-en="Qualification" data-hi="योग्यता">Qualification</div><div style="font-weight:700;color:#0f172a;margin-top:0.15rem;">${esc(j.qualification)}</div></div>
+        <div class="fw-card" style="padding:0.875rem 1rem;"><div style="font-size:0.75rem;color:#475569;" data-en="Last Date" data-hi="अंतिम तिथि">Last Date</div><div style="font-weight:700;color:#1d4ed8;margin-top:0.15rem;">${esc(j.dates.last)}</div></div>
+      </div>
+
+      <div id="dates" class="fw-grid-2" style="margin-bottom:1.25rem;">
         <div class="fw-table-wrap">
           <table class="fw-table">
-            <thead><tr><th colspan="2" data-en="Key Dates" data-hi="प्रमुख तिथियाँ">Key Dates</th></tr></thead>
+            <thead><tr><th colspan="2" data-en="Important Dates" data-hi="प्रमुख तिथियाँ">Important Dates</th></tr></thead>
             <tbody>
-              <tr><th data-en="Start Date" data-hi="प्रारंभ तिथि">Start Date</th><td>${esc(j.dates.start)}</td></tr>
-              <tr><th data-en="Last Date" data-hi="अंतिम तिथि">Last Date</th><td><strong>${esc(j.dates.last)}</strong></td></tr>
+              <tr><th data-en="Application Begin / Published" data-hi="आवेदन प्रारंभ / सूचना तिथि">Application Begin / Published</th><td>${esc(j.dates.start)}</td></tr>
+              <tr><th data-en="Last Date to Apply Online" data-hi="आवेदन की अंतिम तिथि">Last Date to Apply Online</th><td><strong>${esc(j.dates.last)}</strong></td></tr>
               <tr><th data-en="Exam Date" data-hi="परीक्षा तिथि">Exam Date</th><td>${esc(j.dates.exam)}</td></tr>
+              <tr><th data-en="Admit Card" data-hi="एडमिट कार्ड">Admit Card</th><td data-en="Before exam (check official portal)" data-hi="परीक्षा से पहले (आधिकारिक पोर्टल देखें)">Before exam (check official portal)</td></tr>
               <tr><th data-en="Last Verified" data-hi="अंतिम सत्यापन">Last Verified</th><td>${esc(j.last_verified)}</td></tr>
             </tbody>
           </table>
         </div>
-        <div class="fw-card" style="display:flex;flex-direction:column;gap:0.75rem;">
-          <h2 class="fw-h2" data-en="Eligibility & Fee" data-hi="पात्रता व आवेदन शुल्क">Eligibility &amp; Fee</h2>
+        <div id="eligibility" class="fw-card" style="display:flex;flex-direction:column;gap:0.75rem;">
+          <h2 class="fw-h2" data-en="Eligibility, Age Limit & Fee" data-hi="पात्रता, आयु सीमा व शुल्क">Eligibility, Age Limit &amp; Fee</h2>
           <p style="font-size:0.9375rem;color:#334155;" data-en="${esc(j.eligibility_en)}" data-hi="${esc(j.eligibility_hi)}">${esc(j.eligibility_en)}</p>
           <p style="font-size:0.875rem;color:#475569;"><strong data-en="Application Fee:" data-hi="आवेदन शुल्क:">Application Fee:</strong> <span data-en="${esc(j.fee_en)}" data-hi="${esc(j.fee_hi)}">${esc(j.fee_en)}</span></p>
+          <p style="font-size:0.875rem;color:#475569;"><strong data-en="Payment Mode:" data-hi="भुगतान माध्यम:">Payment Mode:</strong> <span data-en="Online via UPI, Debit/Credit Card, Net Banking (verify in official notice)." data-hi="ऑनलाइन: UPI, डेबिट/क्रेडिट कार्ड, नेट बैंकिंग (आधिकारिक सूचना में पुष्टि करें)।">Online via UPI, Debit/Credit Card, Net Banking (verify in official notice).</span></p>
+          <p style="font-size:0.8125rem;color:#475569;" data-en="Age relaxation for OBC / SC / ST / PwBD / Ex-Servicemen applies as per official government rules." data-hi="OBC / SC / ST / दिव्यांग / पूर्व सैनिक के लिए आयु छूट सरकारी नियमों के अनुसार लागू होती है।">Age relaxation for OBC / SC / ST / PwBD / Ex-Servicemen applies as per official government rules.</p>
         </div>
       </div>
 
-      <div class="fw-card" style="background-color:#eff6ff;border-color:#bfdbfe;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
+      <section id="selection" class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Typical Selection Process" data-hi="सामान्य चयन प्रक्रिया">Typical Selection Process</h2>
+        <div class="fw-grid-4">
+          ${[
+            { n: '1', en: 'Online Application', hi: 'ऑनलाइन आवेदन' },
+            { n: '2', en: 'Written / CBT Exam', hi: 'लिखित / CBT परीक्षा' },
+            { n: '3', en: 'Skill / PET / Interview', hi: 'कौशल / PET / साक्षात्कार' },
+            { n: '4', en: 'Document Verification & Merit', hi: 'दस्तावेज़ सत्यापन व मेरिट' },
+          ].map(st => `<div style="padding:0.75rem;border:1px solid #e2e8f0;border-radius:0.625rem;background:#f8fafc;">
+            <span class="fw-badge fw-badge-blue" style="margin-bottom:0.35rem;">Step ${st.n}</span>
+            <div style="font-size:0.875rem;font-weight:700;color:#0f172a;" data-en="${st.en}" data-hi="${st.hi}">${st.en}</div>
+          </div>`).join('')}
+        </div>
+      </section>
+
+      <section id="how-to-apply" class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="How to Apply Online (Step-by-Step)" data-hi="ऑनलाइन आवेदन कैसे करें (स्टेप-बाय-स्टेप)">How to Apply Online (Step-by-Step)</h2>
+        <ol style="padding-left:1.25rem;list-style:decimal;display:flex;flex-direction:column;gap:0.45rem;font-size:0.9375rem;color:#334155;">
+          <li data-en="Read the official notification carefully on the board's .gov.in / .nic.in portal before applying." data-hi="आवेदन करने से पहले आधिकारिक पोर्टल पर पूरी अधिसूचना ध्यान से पढ़ें।">Read the official notification carefully on the board's .gov.in / .nic.in portal before applying.</li>
+          <li data-en="Prepare scanned passport photo, signature, and required certificates in the exact KB & pixel format." data-hi="पासपोर्ट फोटो, हस्ताक्षर व आवश्यक प्रमाण पत्र सही KB व पिक्सेल साइज में तैयार करें।">Prepare scanned passport photo, signature, and required certificates in the exact KB &amp; pixel format.</li>
+          <li data-en="Register using a valid mobile number and email address, then fill personal and educational details." data-hi="सक्रिय मोबाइल नंबर और ईमेल से पंजीकरण करें व सभी विवरण सही भरें।">Register using a valid mobile number and email address, then fill personal and educational details.</li>
+          <li data-en="Preview the full form to catch spelling/category mistakes before paying the online fee." data-hi="शुल्क भुगतान से पहले पूरा फॉर्म प्रीव्यू करके नाम/वर्ग आदि जांच लें।">Preview the full form to catch spelling/category mistakes before paying the online fee.</li>
+          <li data-en="Submit and save the final PDF acknowledgment copy for Admit Card & Document Verification." data-hi="फाइनल सबमिट करके प्रिंटआउट/PDF भविष्य के लिए सुरक्षित रखें।">Submit and save the final PDF acknowledgment copy for Admit Card &amp; Document Verification.</li>
+        </ol>
+      </section>
+
+      <div class="fw-card" style="background-color:#eff6ff;border-color:#bfdbfe;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.25rem;">
         <div>
           <span class="fw-badge fw-badge-blue" style="margin-bottom:0.375rem;" data-en="Form Prep Kit" data-hi="फॉर्म तैयारी किट">Form Prep Kit</span>
           <h2 class="fw-h2" data-en="Prepare ${esc(preset.title_en)}" data-hi="${esc(preset.title_hi)} तैयार करें">Prepare ${esc(preset.title_en)}</h2>
@@ -490,6 +557,39 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
         <a href="/tools/presets/${preset.slug}/" class="fw-btn-primary" data-en="Prepare Photo / Sign →" data-hi="फोटो / साइन तैयार करें →">Prepare Photo / Sign →</a>
       </div>
+
+      <section id="important-links" class="fw-table-wrap" style="margin-bottom:1.25rem;">
+        <table class="fw-table">
+          <thead><tr><th data-en="Important Links" data-hi="महत्वपूर्ण लिंक">Important Links</th><th data-en="Action" data-hi="लिंक">Action</th></tr></thead>
+          <tbody>
+            <tr><th data-en="Official Apply / Recruitment Portal" data-hi="आधिकारिक आवेदन / भर्ती पोर्टल">Official Apply / Recruitment Portal</th><td><a href="${esc(j.official_url)}" target="_blank" rel="noopener noreferrer" class="fw-link">Open Official Site ↗</a></td></tr>
+            <tr><th data-en="Resize Photo / Signature (Free)" data-hi="फोटो / साइन रिसाइज़ करें (फ्री)">Resize Photo / Signature (Free)</th><td><a href="/tools/presets/${preset.slug}/" class="fw-link">Open Tool →</a></td></tr>
+            <tr><th data-en="Compress / Merge Documents PDF" data-hi="दस्तावेज़ PDF कंप्रेस / जोड़ें">Compress / Merge Documents PDF</th><td><a href="/tools/pdf-compressor/" class="fw-link">Compress PDF →</a></td></tr>
+            ${exam ? `<tr><th data-en="Exam Pattern & Upload Specs" data-hi="परीक्षा पैटर्न व अपलोड नियम">Exam Pattern &amp; Upload Specs</th><td><a href="/exams/${exam.slug}/" class="fw-link">${esc(exam.short_code)} Guide →</a></td></tr>` : ''}
+          </tbody>
+        </table>
+      </section>
+
+      <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले सवाल">Frequently Asked Questions</h2>
+        <div style="display:flex;flex-direction:column;gap:0.75rem;">
+          ${jobFaqs.map(f => `<div style="border-bottom:1px solid #f1f5f9;padding-bottom:0.625rem;">
+            <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;margin-bottom:0.2rem;" data-en="${esc(f.q_en)}" data-hi="${esc(f.q_hi)}">${esc(f.q_en)}</h3>
+            <p style="font-size:0.875rem;color:#475569;" data-en="${esc(f.a_en)}" data-hi="${esc(f.a_hi)}">${esc(f.a_en)}</p>
+          </div>`).join('')}
+        </div>
+      </section>
+
+      ${relatedJobs.length > 0 ? `<section style="margin-bottom:0.5rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Related Government Jobs" data-hi="संबंधित सरकारी नौकरियाँ">Related Government Jobs</h2>
+        <div class="fw-grid-2">
+          ${relatedJobs.map(rj => `<a href="/jobs/${rj.slug}/" class="fw-card" style="display:flex;flex-direction:column;gap:0.35rem;">
+            <div style="display:flex;gap:0.4rem;flex-wrap:wrap;"><span class="fw-badge fw-badge-slate">${esc(rj.board)}</span>${statusBadge(rj.status)}</div>
+            <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;line-height:1.35;" data-en="${esc(rj.title_en)}" data-hi="${esc(rj.title_hi)}">${esc(rj.title_en)}</h3>
+            <span style="font-size:0.8125rem;color:#475569;">${esc(rj.qualification)} • ${esc(rj.dates.last)}</span>
+          </a>`).join('')}
+        </div>
+      </section>` : ''}
     `;
 
     writeFile(
@@ -497,14 +597,14 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       pageShell({
         route: `/jobs/${j.slug}/`,
         nav: 'jobs',
-        title: `${j.title_en} — Dates, Eligibility & Form Tool | FormWaala`,
+        title: `${j.title_en} — Dates, Eligibility, Selection & Apply | FormWaala`,
         description: j.summary_en,
         jsonLd: {
           '@context': 'https://schema.org',
-          '@type': 'WebPage',
-          name: j.title_en,
-          url: `${SITE_URL}/jobs/${j.slug}/`,
-          description: j.summary_en,
+          '@graph': [
+            { '@type': 'WebPage', name: j.title_en, url: `${SITE_URL}/jobs/${j.slug}/`, description: j.summary_en },
+            { '@type': 'FAQPage', mainEntity: jobFaqs.map(f => ({ '@type': 'Question', name: f.q_en, acceptedAnswer: { '@type': 'Answer', text: f.a_en } })) },
+          ],
         },
         body: detailBody,
       })
@@ -553,19 +653,61 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
     pageShell({
       route: '/exams/',
       nav: 'exams',
-      title: 'Govt Exams Guide — Specs & Eligibility | FormWaala',
-      description: 'Official upload specs, KB limits, eligibility, and official portal links for SSC CGL, RRB NTPC, IBPS PO, UPSC CSE, NEET UG & State PSC.',
+      title: 'Govt Exams Guide — Specs, Pattern & Eligibility | FormWaala',
+      description: 'Official upload specs, KB limits, exam pattern, selection stages, eligibility, and official portal links for major Indian exams.',
       jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'FormWaala Govt Exams', url: `${SITE_URL}/exams/` },
       body,
     })
   );
   trackUrl('/exams/', '0.95', 'weekly');
 
+  const STAGE_BY_CAT = {
+    SSC: [{ en: 'Tier-I CBT', hi: 'टियर-I CBT' }, { en: 'Tier-II / Skill Test', hi: 'टियर-II / कौशल परीक्षा' }, { en: 'Document Verification', hi: 'दस्तावेज़ सत्यापन' }, { en: 'Final Merit', hi: 'अंतिम मेरिट' }],
+    UPSC: [{ en: 'Prelims (Objective)', hi: 'प्रारंभिक परीक्षा' }, { en: 'Mains (Written)', hi: 'मुख्य परीक्षा' }, { en: 'Interview / Personality Test', hi: 'साक्षात्कार' }, { en: 'Final Allocation', hi: 'अंतिम चयन' }],
+    Railways: [{ en: 'CBT-1 Screening', hi: 'CBT-1 परीक्षा' }, { en: 'CBT-2 / PET / CBAT', hi: 'CBT-2 / PET / कौशल' }, { en: 'Document Verification', hi: 'दस्तावेज़ सत्यापन' }, { en: 'Medical Exam', hi: 'मेडिकल परीक्षा' }],
+    Banking: [{ en: 'Prelims (CBT)', hi: 'प्रारंभिक परीक्षा' }, { en: 'Mains (CBT + Descriptive)', hi: 'मुख्य परीक्षा' }, { en: 'Interview / Language', hi: 'साक्षात्कार / भाषा' }, { en: 'Allotment', hi: 'अनंतिम आवंटन' }],
+    NTA: [{ en: 'Online Registration', hi: 'ऑनलाइन पंजीकरण' }, { en: 'Entrance Exam (CBT/OMR)', hi: 'प्रवेश परीक्षा' }, { en: 'Answer Key & Scorecard', hi: 'उत्तर कुंजी व स्कोरकार्ड' }, { en: 'Counselling', hi: 'काउंसलिंग' }],
+    State: [{ en: 'Prelims / Written', hi: 'प्रारंभिक / लिखित' }, { en: 'Mains / PET / Skill', hi: 'मुख्य / PET / कौशल' }, { en: 'Document Verification', hi: 'दस्तावेज़ सत्यापन' }, { en: 'Final Merit', hi: 'अंतिम मेरिट' }],
+  };
+  const PATTERN_BY_CAT = {
+    SSC: { mode_en: 'Online CBT (Objective MCQs)', mode_hi: 'ऑनलाइन CBT (वस्तुनिष्ठ)', subj_en: 'Reasoning, Quantitative Aptitude, English, General Awareness', subj_hi: 'रीज़निंग, गणित, अंग्रेज़ी, सामान्य जागरूकता', neg_en: 'Negative marking applies (check official notification)', neg_hi: 'नेगेटिव मार्किंग लागू (आधिकारिक सूचना देखें)' },
+    UPSC: { mode_en: 'Offline Pen & Paper / Descriptive Mains', mode_hi: 'ऑफलाइन / लिखित मुख्य परीक्षा', subj_en: 'General Studies, CSAT, Essay & Optional / Core Subjects', subj_hi: 'सामान्य अध्ययन, CSAT, निबंध व मुख्य विषय', neg_en: '1/3rd negative marking in Prelims objective papers', neg_hi: 'प्रारंभिक परीक्षा में 1/3 नेगेटिव मार्किंग' },
+    Railways: { mode_en: 'Online CBT (Multi-language)', mode_hi: 'ऑनलाइन CBT (बहुभाषी)', subj_en: 'Mathematics, Reasoning, General Science & Current Affairs', subj_hi: 'गणित, रीज़निंग, सामान्य विज्ञान व करेंट अफेयर्स', neg_en: 'Typically 1/3rd mark deducted per wrong answer', neg_hi: 'सामान्यतः 1/3 नेगेटिव मार्किंग' },
+    Banking: { mode_en: 'Online CBT with Sectional Timing', mode_hi: 'सेक्शनल टाइमिंग के साथ CBT', subj_en: 'English, Quant, Reasoning, Banking & General Awareness', subj_hi: 'अंग्रेज़ी, गणित, रीज़निंग व बैंकिंग जागरूकता', neg_en: 'Typically 0.25 mark deducted per wrong answer', neg_hi: 'सामान्यतः 0.25 नेगेटिव मार्किंग' },
+    NTA: { mode_en: 'Online CBT / Offline OMR', mode_hi: 'ऑनलाइन CBT / ऑफलाइन OMR', subj_en: 'Domain / Core subjects as per latest exam bulletin', subj_hi: 'नवीनतम बुलेटिन के अनुसार मुख्य विषय', neg_en: 'Verify marking scheme in official NTA bulletin', neg_hi: 'आधिकारिक NTA बुलेटिन में पुष्टि करें' },
+    State: { mode_en: 'Offline OMR / Online CBT', mode_hi: 'ऑफलाइन OMR / ऑनलाइन CBT', subj_en: 'State GK, General Studies, Hindi/Regional Language, Reasoning & Math', subj_hi: 'राज्य GK, सामान्य अध्ययन, भाषा, रीज़निंग व गणित', neg_en: 'Per respective state commission notification', neg_hi: 'राज्य आयोग की सूचना के अनुसार' },
+  };
+
   for (const e of EXAMS) {
     const preset = PRESETS.find(p => p.slug === e.preset_slug) || PRESETS[0];
+    const stages = STAGE_BY_CAT[e.category] || STAGE_BY_CAT.State;
+    const pat = PATTERN_BY_CAT[e.category] || PATTERN_BY_CAT.State;
+    const relatedExams = EXAMS.filter(x => x.slug !== e.slug && x.category === e.category).slice(0, 4);
+    const examJobs = JOBS.filter(j => j.exam_slug === e.slug).slice(0, 4);
+    const examFaqs = [
+      {
+        q_en: `What is the photo and signature size for ${e.short_code}?`,
+        a_en: e.upload_specs.map(s => `${s.doc_en}: ${s.size} (${s.dims})`).join(' • '),
+        q_hi: `${e.short_code} के लिए फोटो और हस्ताक्षर का साइज क्या है?`,
+        a_hi: e.upload_specs.map(s => `${s.doc_hi}: ${s.size} (${s.dims})`).join(' • '),
+      },
+      {
+        q_en: `Who conducts ${e.title_en}?`,
+        a_en: `${e.title_en} is conducted by ${e.conducting_body}. Always check notifications at ${e.official_url}.`,
+        q_hi: `${e.short_code} परीक्षा कौन आयोजित करता है?`,
+        a_hi: `${e.conducting_body}। आधिकारिक सूचना हमेशा ${e.official_url} पर जांचें।`,
+      },
+      {
+        q_en: `What is the minimum eligibility for ${e.short_code}?`,
+        a_en: e.eligibility_en,
+        q_hi: `${e.short_code} के लिए न्यूनतम पात्रता क्या है?`,
+        a_hi: e.eligibility_hi,
+      },
+    ];
+
     const detailBody = `
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <a href="/exams/">Exams</a> <span>/</span> <strong>${esc(e.short_code)}</strong></nav>
-      <div class="fw-card" style="margin-bottom:1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+      <div class="fw-card" style="margin-bottom:1rem;display:flex;flex-direction:column;gap:0.75rem;">
         <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
           <span class="fw-badge fw-badge-blue">${esc(e.category)}</span>
           <span class="fw-badge fw-badge-slate">${esc(e.conducting_body)}</span>
@@ -578,12 +720,35 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
       </div>
 
-      <div class="fw-card" style="margin-bottom:1.25rem;">
-        <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="Eligibility" data-hi="पात्रता">Eligibility</h2>
-        <p style="font-size:0.9375rem;color:#334155;" data-en="${esc(e.eligibility_en)}" data-hi="${esc(e.eligibility_hi)}">${esc(e.eligibility_en)}</p>
+      <div class="fw-pill-strip" style="margin-bottom:1.25rem;" aria-label="Jump to section">
+        <a href="#overview" class="fw-chip" data-en="Overview" data-hi="सारांश">Overview</a>
+        <a href="#upload-specs" class="fw-chip" data-en="Upload Specs" data-hi="अपलोड नियम">Upload Specs</a>
+        <a href="#pattern" class="fw-chip" data-en="Exam Pattern" data-hi="परीक्षा पैटर्न">Exam Pattern</a>
+        <a href="#stages" class="fw-chip" data-en="Selection Stages" data-hi="चयन चरण">Selection Stages</a>
+        <a href="#tips" class="fw-chip" data-en="Avoid Rejection" data-hi="रिजेक्शन से बचें">Avoid Rejection</a>
+        <a href="#faqs" class="fw-chip" data-en="FAQs" data-hi="सवाल-जवाब">FAQs</a>
       </div>
 
-      <div class="fw-table-wrap" style="margin-bottom:1.25rem;">
+      <div id="overview" class="fw-grid-2" style="margin-bottom:1.25rem;">
+        <div class="fw-table-wrap">
+          <table class="fw-table">
+            <thead><tr><th colspan="2" data-en="Exam Highlights" data-hi="परीक्षा मुख्य बिंदु">Exam Highlights</th></tr></thead>
+            <tbody>
+              <tr><th data-en="Conducting Body" data-hi="आयोजक संस्था">Conducting Body</th><td>${esc(e.conducting_body)}</td></tr>
+              <tr><th data-en="Category" data-hi="श्रेणी">Category</th><td>${esc(e.category)}</td></tr>
+              <tr><th data-en="Exam Mode" data-hi="परीक्षा मोड">Exam Mode</th><td data-en="${esc(pat.mode_en)}" data-hi="${esc(pat.mode_hi)}">${esc(pat.mode_en)}</td></tr>
+              <tr><th data-en="Last Verified" data-hi="अंतिम सत्यापन">Last Verified</th><td>${esc(e.last_verified)}</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="fw-card" style="display:flex;flex-direction:column;gap:0.5rem;">
+          <h2 class="fw-h2" data-en="Eligibility Criteria" data-hi="पात्रता मानदंड">Eligibility Criteria</h2>
+          <p style="font-size:0.9375rem;color:#334155;" data-en="${esc(e.eligibility_en)}" data-hi="${esc(e.eligibility_hi)}">${esc(e.eligibility_en)}</p>
+          <p style="font-size:0.8125rem;color:#475569;" data-en="Check the current cycle notification on the official portal for exact age cut-off dates and category relaxations." data-hi="सटीक आयु तिथि व वर्ग छूट के लिए आधिकारिक पोर्टल पर नवीनतम सूचना देखें।">Check the current cycle notification on the official portal for exact age cut-off dates and category relaxations.</p>
+        </div>
+      </div>
+
+      <section id="upload-specs" class="fw-table-wrap" style="margin-bottom:1.25rem;">
         <table class="fw-table">
           <thead>
             <tr>
@@ -606,8 +771,66 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
               .join('')}
           </tbody>
         </table>
-      </div>
-      <p style="font-size:0.8125rem;color:#475569;">Last verified: <strong>${esc(e.last_verified)}</strong></p>
+      </section>
+
+      <section id="pattern" class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Exam Pattern Overview" data-hi="परीक्षा पैटर्न अवलोकन">Exam Pattern Overview</h2>
+        <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.9375rem;color:#334155;">
+          <p><strong data-en="Subjects Covered:" data-hi="प्रमुख विषय:">Subjects Covered:</strong> <span data-en="${esc(pat.subj_en)}" data-hi="${esc(pat.subj_hi)}">${esc(pat.subj_en)}</span></p>
+          <p><strong data-en="Negative Marking:" data-hi="नेगेटिव मार्किंग:">Negative Marking:</strong> <span data-en="${esc(pat.neg_en)}" data-hi="${esc(pat.neg_hi)}">${esc(pat.neg_en)}</span></p>
+        </div>
+      </section>
+
+      <section id="stages" class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Selection Stages" data-hi="चयन के चरण">Selection Stages</h2>
+        <div class="fw-grid-4">
+          ${stages.map((st, idx) => `<div style="padding:0.75rem;border:1px solid #e2e8f0;border-radius:0.625rem;background:#f8fafc;">
+            <span class="fw-badge fw-badge-blue" style="margin-bottom:0.35rem;">Stage ${idx + 1}</span>
+            <div style="font-size:0.875rem;font-weight:700;color:#0f172a;" data-en="${esc(st.en)}" data-hi="${esc(st.hi)}">${esc(st.en)}</div>
+          </div>`).join('')}
+        </div>
+      </section>
+
+      <section id="tips" class="fw-card" style="margin-bottom:1.25rem;background:#eff6ff;border-color:#bfdbfe;">
+        <h2 class="fw-h2" style="margin-bottom:0.5rem;" data-en="Top Form Rejection Prevention Tips" data-hi="फॉर्म रिजेक्ट होने से कैसे बचें">Top Form Rejection Prevention Tips</h2>
+        <ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.35rem;font-size:0.875rem;color:#334155;">
+          <li data-en="Use a plain white or light background with both ears visible and no caps, masks, or dark glasses." data-hi="सादे सफेद/हल्के बैकग्राउंड पर दोनों कान दिखने वाली साफ फोटो लगाएं (बिना टोपी/चश्मा)।">Use a plain white or light background with both ears visible and no caps, masks, or dark glasses.</li>
+          <li data-en="Sign in running hand on plain white paper with black/blue ink — avoid ALL CAPS block letters." data-hi="सादे सफेद कागज़ पर रनिंग हैंड में हस्ताक्षर करें — कैपिटल अक्षरों से बचें।">Sign in running hand on plain white paper with black/blue ink — avoid ALL CAPS block letters.</li>
+          <li data-en="Always match the exact KB range and JPG/PDF format listed above before uploading." data-hi="अपलोड से पहले ऊपर दिए गए सटीक KB साइज और JPG/PDF फॉर्मेट की जांच करें।">Always match the exact KB range and JPG/PDF format listed above before uploading.</li>
+        </ul>
+      </section>
+
+      <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले सवाल">Frequently Asked Questions</h2>
+        <div style="display:flex;flex-direction:column;gap:0.75rem;">
+          ${examFaqs.map(f => `<div style="border-bottom:1px solid #f1f5f9;padding-bottom:0.625rem;">
+            <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;margin-bottom:0.2rem;" data-en="${esc(f.q_en)}" data-hi="${esc(f.q_hi)}">${esc(f.q_en)}</h3>
+            <p style="font-size:0.875rem;color:#475569;" data-en="${esc(f.a_en)}" data-hi="${esc(f.a_hi)}">${esc(f.a_en)}</p>
+          </div>`).join('')}
+        </div>
+      </section>
+
+      ${examJobs.length > 0 ? `<section style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Active & Recent Jobs for ${esc(e.short_code)}" data-hi="${esc(e.short_code)} की संबंधित भर्तियाँ">Active &amp; Recent Jobs for ${esc(e.short_code)}</h2>
+        <div class="fw-grid-2">
+          ${examJobs.map(ej => `<a href="/jobs/${ej.slug}/" class="fw-card" style="display:flex;flex-direction:column;gap:0.35rem;">
+            <div style="display:flex;gap:0.4rem;">${statusBadge(ej.status)}<span class="fw-badge fw-badge-slate">${esc(ej.qualification)}</span></div>
+            <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;" data-en="${esc(ej.title_en)}" data-hi="${esc(ej.title_hi)}">${esc(ej.title_en)}</h3>
+            <span style="font-size:0.8125rem;color:#475569;">${esc(ej.dates.last)}</span>
+          </a>`).join('')}
+        </div>
+      </section>` : ''}
+
+      ${relatedExams.length > 0 ? `<section>
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="More ${esc(e.category)} Exams" data-hi="अन्य ${esc(e.category)} परीक्षाएं">More ${esc(e.category)} Exams</h2>
+        <div class="fw-grid-2">
+          ${relatedExams.map(re => `<a href="/exams/${re.slug}/" class="fw-card" style="display:flex;flex-direction:column;gap:0.35rem;">
+            <span class="fw-badge fw-badge-blue" style="width:fit-content;">${esc(re.short_code)}</span>
+            <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;" data-en="${esc(re.title_en)}" data-hi="${esc(re.title_hi)}">${esc(re.title_en)}</h3>
+            <span class="fw-link" style="font-size:0.8125rem;">View guide →</span>
+          </a>`).join('')}
+        </div>
+      </section>` : ''}
     `;
 
     writeFile(
@@ -615,9 +838,15 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       pageShell({
         route: `/exams/${e.slug}/`,
         nav: 'exams',
-        title: `${e.title_en} — Upload Specs & Official Portal | FormWaala`,
+        title: `${e.title_en} — Pattern, Eligibility & Upload Specs | FormWaala`,
         description: e.summary_en,
-        jsonLd: { '@context': 'https://schema.org', '@type': 'WebPage', name: e.title_en, url: `${SITE_URL}/exams/${e.slug}/` },
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            { '@type': 'WebPage', name: e.title_en, url: `${SITE_URL}/exams/${e.slug}/` },
+            { '@type': 'FAQPage', mainEntity: examFaqs.map(f => ({ '@type': 'Question', name: f.q_en, acceptedAnswer: { '@type': 'Answer', text: f.a_en } })) },
+          ],
+        },
         body: detailBody,
       })
     );
@@ -899,9 +1128,31 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   trackUrl('/schemes/', '0.95', 'weekly');
 
   for (const sc of SCHEMES) {
+    const relatedSchemes = SCHEMES.filter(x => x.slug !== sc.slug && x.sector === sc.sector).slice(0, 4);
+    const schemeFaqs = [
+      {
+        q_en: `How can I apply for ${sc.title_en}?`,
+        a_en: `Always apply directly on the official portal (${sc.official_url}). Keep your Aadhaar, bank passbook, and supporting PDF documents ready.`,
+        q_hi: `${sc.title_hi} के लिए आवेदन कैसे करें?`,
+        a_hi: `हमेशा आधिकारिक पोर्टल (${sc.official_url}) से ही आवेदन करें। आधार, बैंक पासबुक व आवश्यक दस्तावेज़ तैयार रखें।`,
+      },
+      {
+        q_en: `Is there any agent fee required for ${sc.title_en}?`,
+        a_en: `No. Never pay middlemen or share your OTP for government schemes and loans.`,
+        q_hi: `क्या इस योजना के लिए किसी एजेंट को पैसे देने होते हैं?`,
+        a_hi: `नहीं। किसी भी एजेंट को पैसे न दें और न ही OTP साझा करें।`,
+      },
+      {
+        q_en: `Which documents are required for ${sc.title_en}?`,
+        a_en: sc.docs_en.join(', '),
+        q_hi: `इस योजना के लिए कौन से दस्तावेज़ चाहिए?`,
+        a_hi: sc.docs_hi.join(', '),
+      },
+    ];
+
     const detailBody = `
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <a href="/schemes/">Schemes &amp; Loans</a> <span>/</span> <strong>${esc(sc.title_en)}</strong></nav>
-      <div class="fw-card" style="margin-bottom:1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+      <div class="fw-card" style="margin-bottom:1rem;display:flex;flex-direction:column;gap:0.75rem;">
         <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
           <span class="fw-badge ${sc.kind === 'loan' ? 'fw-badge-blue' : 'fw-badge-green'}">${sc.kind === 'loan' ? 'Govt Loan' : 'Welfare Scheme'}</span>
           <span class="fw-badge fw-badge-slate">${esc(sc.sector)}</span>
@@ -912,24 +1163,33 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         <a href="${esc(sc.official_url)}" target="_blank" rel="noopener noreferrer" class="fw-btn-primary" style="width:fit-content;" data-en="Visit Official Portal ↗" data-hi="आधिकारिक पोर्टल खोलें ↗">Visit Official Portal ↗</a>
       </div>
 
-      <div class="fw-grid-2" style="margin-bottom:1.25rem;">
+      <div class="fw-pill-strip" style="margin-bottom:1.25rem;" aria-label="Jump to section">
+        <a href="#benefits" class="fw-chip" data-en="Benefits" data-hi="मुख्य लाभ">Benefits</a>
+        <a href="#eligibility" class="fw-chip" data-en="Eligibility" data-hi="पात्रता">Eligibility</a>
+        <a href="#documents" class="fw-chip" data-en="Documents" data-hi="दस्तावेज़">Documents</a>
+        <a href="#how-to-apply" class="fw-chip" data-en="How to Apply" data-hi="आवेदन प्रक्रिया">How to Apply</a>
+        <a href="#faqs" class="fw-chip" data-en="FAQs" data-hi="सवाल-जवाब">FAQs</a>
+      </div>
+
+      <div id="benefits" class="fw-grid-2" style="margin-bottom:1.25rem;">
         <div class="fw-card">
-          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Benefits" data-hi="मुख्य लाभ">Benefits</h2>
+          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Key Benefits" data-hi="मुख्य लाभ">Key Benefits</h2>
           <ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.45rem;font-size:0.9375rem;color:#334155;">
             ${sc.benefits_en.map((b, i) => `<li data-en="${esc(b)}" data-hi="${esc(sc.benefits_hi[i] || b)}">${esc(b)}</li>`).join('')}
           </ul>
         </div>
-        <div class="fw-card">
-          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Who Can Apply" data-hi="कौन आवेदन कर सकता है">Who Can Apply</h2>
+        <div id="eligibility" class="fw-card">
+          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Who Can Apply (Eligibility)" data-hi="कौन आवेदन कर सकता है">Who Can Apply (Eligibility)</h2>
           <ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.45rem;font-size:0.9375rem;color:#334155;">
             ${sc.eligibility_en.map((el, i) => `<li data-en="${esc(el)}" data-hi="${esc(sc.eligibility_hi[i] || el)}">${esc(el)}</li>`).join('')}
           </ul>
+          <p style="font-size:0.8125rem;color:#475569;margin-top:0.75rem;" data-en="Exclusions: Check official portal guidelines for duplicate-benefit restrictions, income ceilings, or state-specific terms." data-hi="अपवाद: दोहरे लाभ, आय सीमा व राज्य-विशेष नियमों की पुष्टि आधिकारिक पोर्टल पर करें।">Exclusions: Check official portal guidelines for duplicate-benefit restrictions, income ceilings, or state-specific terms.</p>
         </div>
       </div>
 
-      <div class="fw-grid-2" style="margin-bottom:1.25rem;">
+      <div id="documents" class="fw-grid-2" style="margin-bottom:1.25rem;">
         <div class="fw-card">
-          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Documents Needed" data-hi="आवश्यक दस्तावेज़">Documents Needed</h2>
+          <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Documents Required" data-hi="आवश्यक दस्तावेज़">Documents Required</h2>
           <ul style="padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.375rem;font-size:0.9375rem;color:#334155;">
             ${sc.docs_en.map((d, i) => `<li data-en="${esc(d)}" data-hi="${esc(sc.docs_hi[i] || d)}">${esc(d)}</li>`).join('')}
           </ul>
@@ -943,19 +1203,56 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
       </div>
 
-      <div class="fw-disclaimer-box">
+      <section id="how-to-apply" class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.625rem;" data-en="Step-by-Step Application Process" data-hi="स्टेप-बाय-स्टेप आवेदन प्रक्रिया">Step-by-Step Application Process</h2>
+        <ol style="padding-left:1.25rem;list-style:decimal;display:flex;flex-direction:column;gap:0.45rem;font-size:0.9375rem;color:#334155;">
+          <li data-en="Open the official government portal linked above and verify the latest scheme guidelines." data-hi="ऊपर दिए आधिकारिक सरकारी पोर्टल को खोलें और नवीनतम नियम जांचें।">Open the official government portal linked above and verify the latest scheme guidelines.</li>
+          <li data-en="Register or log in using your Aadhaar-linked mobile number for OTP verification." data-hi="आधार से जुड़े मोबाइल नंबर व OTP द्वारा पंजीकरण/लॉगिन करें।">Register or log in using your Aadhaar-linked mobile number for OTP verification.</li>
+          <li data-en="Fill out the application details carefully and attach clear JPG/PDF scans of required documents." data-hi="आवेदन फॉर्म सही भरें और आवश्यक दस्तावेज़ साफ JPG/PDF में अपलोड करें।">Fill out the application details carefully and attach clear JPG/PDF scans of required documents.</li>
+          <li data-en="Submit the form and save your Application Reference ID to track approval status online." data-hi="फॉर्म सबमिट करके रेफरेंस नंबर सुरक्षित रखें ताकि ऑनलाइन स्थिति देख सकें।">Submit the form and save your Application Reference ID to track approval status online.</li>
+        </ol>
+      </section>
+
+      <div class="fw-disclaimer-box" style="margin-bottom:1.25rem;">
         <strong data-en="OTP & Scam Safety Reminder:" data-hi="OTP व ठगी से सुरक्षा चेतावनी:">OTP &amp; Scam Safety Reminder:</strong>
         <span data-en=" Never share your bank OTP, Aadhaar OTP, or pay any agent for government schemes. Always apply directly on the official .gov.in portal above." data-hi=" किसी भी अनजान व्यक्ति को बैंक/आधार OTP न बताएं और न ही किसी एजेंट को पैसे दें। हमेशा ऊपर दिए आधिकारिक सरकारी पोर्टल से ही आवेदन करें।"> Never share your bank OTP, Aadhaar OTP, or pay any agent for government schemes. Always apply directly on the official .gov.in portal above.</span>
       </div>
+
+      <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले सवाल">Frequently Asked Questions</h2>
+        <div style="display:flex;flex-direction:column;gap:0.75rem;">
+          ${schemeFaqs.map(f => `<div style="border-bottom:1px solid #f1f5f9;padding-bottom:0.625rem;">
+            <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;margin-bottom:0.2rem;" data-en="${esc(f.q_en)}" data-hi="${esc(f.q_hi)}">${esc(f.q_en)}</h3>
+            <p style="font-size:0.875rem;color:#475569;" data-en="${esc(f.a_en)}" data-hi="${esc(f.a_hi)}">${esc(f.a_en)}</p>
+          </div>`).join('')}
+        </div>
+      </section>
+
+      ${relatedSchemes.length > 0 ? `<section>
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="More ${esc(sc.sector)} Schemes & Loans" data-hi="${esc(sc.sector)} की अन्य योजनाएं व लोन">More ${esc(sc.sector)} Schemes &amp; Loans</h2>
+        <div class="fw-grid-2">
+          ${relatedSchemes.map(rs => `<a href="/schemes/${rs.slug}/" class="fw-card" style="display:flex;flex-direction:column;gap:0.35rem;">
+            <div style="display:flex;gap:0.4rem;"><span class="fw-badge ${rs.kind === 'loan' ? 'fw-badge-blue' : 'fw-badge-green'}">${rs.kind === 'loan' ? 'Govt Loan' : 'Scheme'}</span><span class="fw-badge fw-badge-slate">${esc(rs.sector)}</span></div>
+            <h3 style="font-size:0.9375rem;font-weight:700;color:#0f172a;" data-en="${esc(rs.title_en)}" data-hi="${esc(rs.title_hi)}">${esc(rs.title_en)}</h3>
+            <span class="fw-link" style="font-size:0.8125rem;">View details →</span>
+          </a>`).join('')}
+        </div>
+      </section>` : ''}
     `;
     writeFile(
       `schemes/${sc.slug}/index.html`,
       pageShell({
         route: `/schemes/${sc.slug}/`,
         nav: 'schemes',
-        title: `${sc.title_en} — Benefits, Eligibility & Portal | FormWaala`,
+        title: `${sc.title_en} — Benefits, Eligibility, Docs & Apply | FormWaala`,
         description: sc.summary_en,
-        jsonLd: { '@context': 'https://schema.org', '@type': 'WebPage', name: sc.title_en, url: `${SITE_URL}/schemes/${sc.slug}/` },
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            { '@type': 'WebPage', name: sc.title_en, url: `${SITE_URL}/schemes/${sc.slug}/` },
+            { '@type': 'FAQPage', mainEntity: schemeFaqs.map(f => ({ '@type': 'Question', name: f.q_en, acceptedAnswer: { '@type': 'Answer', text: f.a_en } })) },
+          ],
+        },
         body: detailBody,
       })
     );
