@@ -356,6 +356,26 @@ html.dark .fw-mnav-link[aria-current="page"] {
 html.dark .fw-link {
   color: #60a5fa !important;
 }
+html.dark .fw-trust-pill {
+  background-color: #064e3b;
+  border-color: #065f46;
+  color: #a7f3d0;
+}
+html.dark .fw-badge-amber {
+  background-color: #451a03;
+  color: #fde68a;
+}
+html.dark .fw-card > div > span:not(.fw-badge):not(.fw-link),
+html.dark .fw-footer span:not(.fw-trust-pill) {
+  color: #94a3b8;
+}
+html.dark .fw-seg {
+  background-color: #0f172a;
+  border-color: #334155;
+}
+html.dark .fw-seg-btn {
+  color: #cbd5e1;
+}
 
 .relative { position: relative; }
 .absolute { position: absolute; }

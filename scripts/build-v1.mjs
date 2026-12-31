@@ -146,7 +146,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/styles.css" />
+  <link rel="stylesheet" href="/assets/styles.css?v=20261231" />
   <script>try{if(localStorage.getItem('fw-theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}</script>
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -240,7 +240,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <div id="toast" role="status" aria-live="polite" class="fixed bottom-20 md:bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-xl"></div>
   <script src="/assets/data.js"></script>
   <script src="/assets/search-index.js"></script>
-  <script src="/assets/v1.js"></script>
+  <script src="/assets/v1.js?v=20261231"></script>
   ${extraScripts}
 </body>
 </html>`;
