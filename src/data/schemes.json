@@ -2313,5 +2313,721 @@
     ],
     "official_url": "https://gobardhan.sbm.gov.in/",
     "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-jan-dhan-yojana",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "PM Jan Dhan Yojana (PMJDY Zero-Balance Account)",
+    "title_hi": "पीएम जन धन योजना (जीरो बैलेंस खाता)",
+    "summary_en": "Zero-balance basic savings bank account with free RuPay debit card, ₹2 lakh accidental insurance & DBT access.",
+    "summary_hi": "बिना न्यूनतम बैलेंस का सरकारी बैंक खाता, मुफ्त RuPay कार्ड व ₹2 लाख दुर्घटना बीमा।",
+    "benefits_en": [
+      "Zero minimum balance required — open at any bank or Bank Mitra.",
+      "Free RuPay debit card with ₹2 lakh accidental insurance cover + ₹10,000 overdraft facility."
+    ],
+    "benefits_hi": [
+      "शून्य बैलेंस बैंक खाता — किसी भी बैंक शाखा में खोलें।",
+      "मुफ्त RuPay कार्ड, ₹2 लाख दुर्घटना बीमा व ₹10,000 ओवरड्राफ्ट सुविधा।"
+    ],
+    "eligibility_en": [
+      "Any Indian citizen aged 10+ without an existing bank account.",
+      "Valid Aadhaar or officially valid KYC document."
+    ],
+    "eligibility_hi": [
+      "10+ वर्ष का कोई भी भारतीय नागरिक।",
+      "वैध आधार या KYC दस्तावेज़।"
+    ],
+    "docs_en": [
+      "Aadhaar Card / Voter ID",
+      "Passport Photo",
+      "Address Proof"
+    ],
+    "docs_hi": [
+      "आधार कार्ड / वोटर ID",
+      "पासपोर्ट फोटो",
+      "पता प्रमाण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://pmjdy.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "e-shram-card",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "e-Shram Card (Unorganized Worker Registration)",
+    "title_hi": "ई-श्रम कार्ड (असंगठित श्रमिक पंजीकरण)",
+    "summary_en": "Free 12-digit UAN card connecting unorganized workers to social security schemes and ₹2 lakh accidental cover.",
+    "summary_hi": "असंगठित क्षेत्र के कामगारों के लिए मुफ्त 12-अंकीय कार्ड व ₹2 लाख दुर्घटना बीमा सुरक्षा।",
+    "benefits_en": [
+      "Lifetime valid e-Shram UAN card recognized nationwide.",
+      "₹2 lakh accidental insurance cover under PMSBY & priority welfare DBT alerts."
+    ],
+    "benefits_hi": [
+      "पूरे देश में मान्य आजीवन ई-श्रम UAN कार्ड।",
+      "PMSBY के तहत ₹2 लाख दुर्घटना बीमा सुरक्षा।"
+    ],
+    "eligibility_en": [
+      "Unorganized sector workers aged 16–59 years (not EPFO/ESIC members).",
+      "Must not be an income tax payer."
+    ],
+    "eligibility_hi": [
+      "16–59 वर्ष के असंगठित क्षेत्र के कामगार (EPFO/ESIC सदस्य नहीं)।",
+      "आयकर दाता न हों।"
+    ],
+    "docs_en": [
+      "Aadhaar Card (linked to mobile)",
+      "Savings Bank Account Passbook"
+    ],
+    "docs_hi": [
+      "आधार कार्ड (मोबाइल से लिंक)",
+      "बैंक खाता पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://eshram.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-shram-yogi-maandhan",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "PM Shram Yogi Maandhan (PM-SYM Pension)",
+    "title_hi": "पीएम श्रम योगी मानधन पेंशन योजना",
+    "summary_en": "Guaranteed ₹3,000/month pension after age 60 for domestic workers, drivers, rickshaw pullers & daily wage earners.",
+    "summary_hi": "घरेलू कामगारों, ड्राइवरों, मजदूरों व रेहड़ी-पटरी वालों को 60 वर्ष बाद ₹3,000 मासिक पेंशन।",
+    "benefits_en": [
+      "Minimum assured pension of ₹3,000/month after age 60.",
+      "Equal matching contribution paid by the Central Government every month."
+    ],
+    "benefits_hi": [
+      "60 वर्ष पूर्ण होने पर ₹3,000 प्रतिमाह निश्चित पेंशन।",
+      "सरकार द्वारा बराबर का मासिक अंशदान।"
+    ],
+    "eligibility_en": [
+      "Unorganized workers aged 18–40 years earning up to ₹15,000/month.",
+      "Not covered under NPS, ESIC, or EPFO."
+    ],
+    "eligibility_hi": [
+      "18–40 वर्ष के असंगठित कामगार (मासिक आय ₹15,000 तक)।",
+      "NPS/ESIC/EPFO के सदस्य न हों।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Savings Bank Account / Jan Dhan Passbook",
+      "Mobile Number"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बचत बैंक खाता पासबुक",
+      "मोबाइल नंबर"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://maandhan.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-laghu-vyapari-maandhan",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "PM Laghu Vyapari Maandhan (Shopkeeper Pension)",
+    "title_hi": "पीएम लघु व्यापारी मानधन (दुकानदार पेंशन)",
+    "summary_en": "Voluntary ₹3,000/month retirement pension scheme for small retail shopkeepers and self-employed traders.",
+    "summary_hi": "छोटे दुकानदारों व व्यापारियों के लिए 60 वर्ष की आयु के बाद ₹3,000 प्रतिमाह पेंशन।",
+    "benefits_en": [
+      "Assured ₹3,000/month pension post age 60 with 50% family pension to spouse.",
+      "50% matching contribution by Central Government."
+    ],
+    "benefits_hi": [
+      "60 वर्ष बाद ₹3,000 मासिक पेंशन व जीवनसाथी को 50% पारिवारिक पेंशन।",
+      "केंद्र सरकार द्वारा बराबर का अंशदान।"
+    ],
+    "eligibility_en": [
+      "Small shopkeepers/traders aged 18–40 years with annual turnover up to ₹1.5 crore.",
+      "Not an income tax payer or EPFO/ESIC member."
+    ],
+    "eligibility_hi": [
+      "₹1.5 करोड़ तक टर्नओवर वाले 18–40 वर्ष के दुकानदार।",
+      "आयकर दाता या EPFO/ESIC सदस्य न हों।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Bank Account Passbook",
+      "GST / Shop Proof (if applicable)"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बैंक पासबुक",
+      "दुकान प्रमाण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://maandhan.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-garib-kalyan-anna-yojana",
+    "kind": "scheme",
+    "sector": "Housing",
+    "title_en": "PM Garib Kalyan Anna Yojana (PMGKAY Free Ration)",
+    "title_hi": "पीएम गरीब कल्याण अन्न योजना (मुफ्त राशन)",
+    "summary_en": "5 kg free foodgrains (wheat/rice) per person every month to eligible Antyodaya & Priority Household ration cardholders.",
+    "summary_hi": "पात्र राशन कार्ड परिवारों को प्रति व्यक्ति प्रतिमाह 5 किलो मुफ्त अनाज (गेहूं/चावल)।",
+    "benefits_en": [
+      "Zero-cost monthly foodgrain ration via any One Nation One Ration Card PDS shop.",
+      "Portable across all Indian states for migrant workers."
+    ],
+    "benefits_hi": [
+      "वन नेशन वन राशन कार्ड से देश की किसी भी राशन दुकान पर मुफ्त अनाज।",
+      "प्रवासी परिवारों के लिए पूरे भारत में मान्य।"
+    ],
+    "eligibility_en": [
+      "All Antyodaya Anna Yojana (AAY) & Priority Household (PHH) families under NFSA.",
+      "Valid Aadhaar-seeded ration card required."
+    ],
+    "eligibility_hi": [
+      "NFSA के अंतर्गत सभी AAY व PHH राशन कार्डधारक।",
+      "आधार से लिंक वैध राशन कार्ड।"
+    ],
+    "docs_en": [
+      "Ration Card",
+      "Aadhaar Card of Family Members"
+    ],
+    "docs_hi": [
+      "राशन कार्ड",
+      "परिवार के आधार कार्ड"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://nfsa.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "mgnrega-job-card",
+    "kind": "scheme",
+    "sector": "Farmers",
+    "title_en": "MGNREGA 100-Day Wage Employment Guarantee",
+    "title_hi": "मनरेगा (100 दिन रोजगार गारंटी योजना)",
+    "summary_en": "Legal guarantee of at least 100 days of paid unskilled manual work every financial year for every rural household.",
+    "summary_hi": "हर ग्रामीण परिवार को साल में कम से कम 100 दिन के सुनिश्चित वेतन रोजगार की कानूनी गारंटी।",
+    "benefits_en": [
+      "100 days guaranteed wage employment per rural household per year.",
+      "Wages transferred directly to worker bank/post office account within 15 days."
+    ],
+    "benefits_hi": [
+      "प्रति वर्ष 100 दिन का सुनिश्चित ग्रामीण रोजगार।",
+      "15 दिन के भीतर सीधे बैंक खाते में मजदूरी भुगतान।"
+    ],
+    "eligibility_en": [
+      "Adult members (18+) of rural households willing to do unskilled manual work.",
+      "Register free at your local Gram Panchayat."
+    ],
+    "eligibility_hi": [
+      "अकुशल कार्य करने के इच्छुक ग्रामीण परिवार के 18+ सदस्य।",
+      "ग्राम पंचायत में निःशुल्क जॉब कार्ड बनवाएं।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Bank / Post Office Passbook",
+      "Passport Photo"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बैंक / डाकघर पासबुक",
+      "पासपोर्ट फोटो"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://nrega.nic.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-internship-scheme",
+    "kind": "scheme",
+    "sector": "Students",
+    "title_en": "PM Internship Scheme (₹5,000/Month Stipend)",
+    "title_hi": "पीएम इंटर्नशिप योजना (₹5,000/माह भत्ता)",
+    "summary_en": "12-month paid real-world internship at India’s top 500 companies with ₹5,000 monthly stipend & ₹6,000 joining grant.",
+    "summary_hi": "देश की शीर्ष 500 कंपनियों में 12 माह की पेड इंटर्नशिप — ₹5,000 प्रतिमाह भत्ता व ₹6,000 एकमुश्त सहायता।",
+    "benefits_en": [
+      "₹5,000/month stipend (₹4,500 govt DBT + ₹500 company) + ₹6,000 one-time incidentals.",
+      "Free insurance coverage under PMJJBY & PMSBY during internship."
+    ],
+    "benefits_hi": [
+      "₹5,000 प्रतिमाह स्टाइपेंड व ₹6,000 जॉइनिंग सहायता।",
+      "इंटर्नशिप के दौरान मुफ्त जीवन व दुर्घटना बीमा।"
+    ],
+    "eligibility_en": [
+      "Indian youth aged 21–24 years (not in full-time employment or education).",
+      "10th, 12th, ITI, Diploma, or Graduate (non-IIT/IIM/CA)."
+    ],
+    "eligibility_hi": [
+      "21–24 वर्ष के भारतीय युवा (पूर्णकालिक नौकरी/पढ़ाई में न हों)।",
+      "10वीं, 12वीं, ITI, डिप्लोमा या स्नातक।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Educational Marksheets (10th/12th/UG)",
+      "Bank Account Details"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "शैक्षिक मार्कशीट",
+      "बैंक खाता विवरण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      },
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://pminternship.mca.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "national-pension-system",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "National Pension System (NPS Retirement Plan)",
+    "title_hi": "राष्ट्रीय पेंशन योजना (NPS)",
+    "summary_en": "Government-regulated long-term retirement savings account offering market-linked returns & extra Sec 80CCD tax savings.",
+    "summary_hi": "सुरक्षित रिटायरमेंट व अतिरिक्त टैक्स बचत (Sec 80CCD) के लिए सरकारी पेंशन निवेश योजना।",
+    "benefits_en": [
+      "Low-cost market-linked pension corpus managed by PFRDA-regulated funds.",
+      "Extra ₹50,000 income tax deduction under Section 80CCD(1B)."
+    ],
+    "benefits_hi": [
+      "कम शुल्क में लंबे समय में बेहतर रिटायरमेंट फंड।",
+      "आयकर धारा 80CCD(1B) में ₹50,000 अतिरिक्त छूट।"
+    ],
+    "eligibility_en": [
+      "Any Indian citizen (resident or NRI) aged 18–70 years.",
+      "Open online via eNPS in minutes."
+    ],
+    "eligibility_hi": [
+      "18–70 वर्ष का कोई भी भारतीय नागरिक।",
+      "eNPS पोर्टल से ऑनलाइन खाता खोलें।"
+    ],
+    "docs_en": [
+      "Aadhaar & PAN Card",
+      "Bank Account Proof",
+      "Signature & Photo JPG"
+    ],
+    "docs_hi": [
+      "आधार व PAN कार्ड",
+      "बैंक प्रमाण",
+      "फोटो व हस्ताक्षर"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      },
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://www.npscra.nsdl.co.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "nps-vatsalya",
+    "kind": "scheme",
+    "sector": "Students",
+    "title_en": "NPS Vatsalya (Minor Pension Savings)",
+    "title_hi": "NPS वात्सल्य योजना (बच्चों का भविष्य फंड)",
+    "summary_en": "Long-term wealth & retirement account opened by parents for children below age 18 starting from ₹1,000/year.",
+    "summary_hi": "माता-पिता द्वारा 18 वर्ष से कम आयु के बच्चों के लिए मात्र ₹1,000/वर्ष से शुरू होने वाला भविष्य फंड।",
+    "benefits_en": [
+      "Flexible annual contribution starting at just ₹1,000.",
+      "Seamlessly converts into regular adult NPS account when child turns 18."
+    ],
+    "benefits_hi": [
+      "मात्र ₹1,000 सालाना से निवेश की शुरुआत।",
+      "18 वर्ष होने पर सामान्य NPS खाते में स्वतः रूपांतरण।"
+    ],
+    "eligibility_en": [
+      "Minor Indian citizens below 18 years opened by parent/legal guardian.",
+      "KYC verified via Aadhaar/PAN of guardian."
+    ],
+    "eligibility_hi": [
+      "18 वर्ष से कम आयु के बच्चों हेतु अभिभावक द्वारा।",
+      "अभिभावक का आधार/PAN KYC अनिवार्य।"
+    ],
+    "docs_en": [
+      "Child Birth Certificate / Age Proof",
+      "Parent Aadhaar & PAN",
+      "Bank Passbook"
+    ],
+    "docs_hi": [
+      "बच्चे का जन्म प्रमाण पत्र",
+      "अभिभावक आधार व PAN",
+      "बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://www.npscra.nsdl.co.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "senior-citizen-savings-scheme",
+    "kind": "scheme",
+    "sector": "Health",
+    "title_en": "Senior Citizen Savings Scheme (SCSS 60+)",
+    "title_hi": "वरिष्ठ नागरिक बचत योजना (SCSS)",
+    "summary_en": "Government-backed safe savings deposit for citizens aged 60+ paying high quarterly interest directly into bank account.",
+    "summary_hi": "60+ वरिष्ठ नागरिकों के लिए सरकार समर्थित सुरक्षित जमा योजना — हर तिमाही उच्च ब्याज भुगतान।",
+    "benefits_en": [
+      "High fixed government interest rate paid quarterly.",
+      "Deposit up to ₹30 lakh with Section 80C tax benefit."
+    ],
+    "benefits_hi": [
+      "हर तिमाही खाते में निश्चित उच्च ब्याज।",
+      "₹30 लाख तक जमा पर धारा 80C टैक्स लाभ।"
+    ],
+    "eligibility_en": [
+      "Indian residents aged 60+ (55+ for retirees under VRS).",
+      "Open at any India Post Office or authorized bank."
+    ],
+    "eligibility_hi": [
+      "60+ वर्ष के भारतीय नागरिक (VRS हेतु 55+)।",
+      "किसी भी डाकघर या बैंक में खोलें।"
+    ],
+    "docs_en": [
+      "Aadhaar & PAN Card",
+      "Age Proof",
+      "Passport Photo",
+      "Bank Details"
+    ],
+    "docs_hi": [
+      "आधार व PAN कार्ड",
+      "आयु प्रमाण",
+      "पासपोर्ट फोटो",
+      "बैंक विवरण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://www.indiapost.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-jansamarth-portal",
+    "kind": "loan",
+    "sector": "Business / MSME",
+    "title_en": "JanSamarth (Unified Govt Credit-Linked Loan Portal)",
+    "title_hi": "जनसमर्थ पोर्टल (13+ सरकारी लोन एक जगह)",
+    "summary_en": "Single official Government of India portal to check subsidy eligibility and apply online for Education, Agri, Business & Solar loans.",
+    "summary_hi": "शिक्षा, कृषि, व्यापार व सोलर सहित 13+ सरकारी सब्सिडी लोन की पात्रता जांचने व आवेदन का एकल पोर्टल।",
+    "benefits_en": [
+      "Instant digital eligibility check across 13+ central government loan schemes.",
+      "Direct digital approval matching with 200+ public & private sector lenders."
+    ],
+    "benefits_hi": [
+      "13+ सरकारी लोन योजनाओं की तुरंत ऑनलाइन पात्रता जांच।",
+      "200+ सरकारी व निजी बैंकों से डिजिटल लोन स्वीकृति।"
+    ],
+    "eligibility_en": [
+      "Indian citizens seeking Education, Mudra, KCC, PMEGP, Solar, or Livelihood loans.",
+      "Valid Aadhaar, PAN & income/bank details."
+    ],
+    "eligibility_hi": [
+      "शिक्षा, मुद्रा, KCC, PMEGP व सोलर लोन लेने वाले नागरिक।",
+      "आधार, PAN व आय विवरण।"
+    ],
+    "docs_en": [
+      "Aadhaar & PAN",
+      "Income / ITR Proof",
+      "Bank Statement PDF"
+    ],
+    "docs_hi": [
+      "आधार व PAN",
+      "आय / ITR प्रमाण",
+      "बैंक स्टेटमेंट PDF"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      },
+      {
+        "slug": "pdf-merge",
+        "en": "Merge Documents PDF",
+        "hi": "दस्तावेज़ PDF जोड़ें"
+      }
+    ],
+    "official_url": "https://www.jansamarth.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-matsya-sampada",
+    "kind": "scheme",
+    "sector": "Farmers",
+    "title_en": "PM Matsya Sampada Yojana (PMMSY Fisheries)",
+    "title_hi": "पीएम मत्स्य संपदा योजना (मत्स्य पालन सब्सिडी)",
+    "summary_en": "40%–60% government subsidy for fish farming, biofloc ponds, cold chains, boats & fisheries startups.",
+    "summary_hi": "मछली पालन, तालाब निर्माण, कोल्ड चेन व नाव खरीदने पर 40% से 60% तक सरकारी सब्सिडी।",
+    "benefits_en": [
+      "40% subsidy (General) and up to 60% subsidy (SC/ST/Women beneficiaries).",
+      "Covers inland ponds, hatcheries, ice plants & marketing kiosks."
+    ],
+    "benefits_hi": [
+      "सामान्य वर्ग 40% व SC/ST/महिलाओं के लिए 60% तक सब्सिडी।",
+      "तालाब, हैचरी व आइस प्लांट निर्माण कवर।"
+    ],
+    "eligibility_en": [
+      "Fishers, fish farmers, SHGs, cooperatives & fisheries entrepreneurs.",
+      "Land ownership or valid pond lease required."
+    ],
+    "eligibility_hi": [
+      "मछुआरे, किसान, SHG व मत्स्य उद्यमी।",
+      "भूमि स्वामित्व या वैध पट्टा।"
+    ],
+    "docs_en": [
+      "Aadhaar Card",
+      "Land / Pond Lease Proof",
+      "Project Report PDF",
+      "Bank Passbook"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि / पट्टा प्रमाण",
+      "प्रोजेक्ट रिपोर्ट PDF",
+      "बैंक पासबुक"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      },
+      {
+        "slug": "pdf-scanner",
+        "en": "Scan Document to PDF",
+        "hi": "दस्तावेज़ स्कैन करें"
+      }
+    ],
+    "official_url": "https://pmmsy.dof.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-poshan-mid-day-meal",
+    "kind": "scheme",
+    "sector": "Students",
+    "title_en": "PM POSHAN (Mid-Day Meal School Nutrition)",
+    "title_hi": "पीएम पोषण (मिड-डे मील योजना)",
+    "summary_en": "One free hot cooked nutritious meal every school day for students in Classes 1–8 across govt & govt-aided schools.",
+    "summary_hi": "सरकारी व सहायता प्राप्त स्कूलों में कक्षा 1 से 8 तक के बच्चों को रोज़ाना मुफ्त पौष्टिक गर्म भोजन।",
+    "benefits_en": [
+      "Balances daily calorie & protein nutrition for 11+ crore school children.",
+      "Boosts enrollment, attendance & classroom focus."
+    ],
+    "benefits_hi": [
+      "11+ करोड़ बच्चों को प्रतिदिन संतुलित पोषण।",
+      "स्कूल उपस्थिति व शिक्षा में सुधार।"
+    ],
+    "eligibility_en": [
+      "Students enrolled in Balvatika & Classes 1–8 of govt/aided schools.",
+      "Automatic coverage upon school enrollment."
+    ],
+    "eligibility_hi": [
+      "सरकारी/सहायता प्राप्त स्कूलों के कक्षा 1–8 के छात्र।",
+      "दाखिले के साथ स्वतः लाभ।"
+    ],
+    "docs_en": [
+      "School Enrollment Record (no separate form needed)"
+    ],
+    "docs_hi": [
+      "स्कूल नामांकन रिकॉर्ड"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://pmposhan.education.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "mahila-samman-savings",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "Mahila Samman Savings Certificate (MSSC)",
+    "title_hi": "महिला सम्मान बचत प्रमाण पत्र",
+    "summary_en": "Fixed-term 2-year safe government savings deposit exclusively for women & girls with 7.5% annual compounded interest.",
+    "summary_hi": "महिलाओं व बालिकाओं के लिए 7.5% ब्याज दर वाली सुरक्षित 2-वर्षीय सरकारी बचत योजना।",
+    "benefits_en": [
+      "Fixed 7.5% p.a. compounded quarterly interest backed by Govt of India.",
+      "Deposit ₹1,000 to ₹2 lakh; partial 40% withdrawal allowed after 1 year."
+    ],
+    "benefits_hi": [
+      "7.5% वार्षिक निश्चित सुरक्षित ब्याज।",
+      "₹1,000 से ₹2 लाख जमा; 1 वर्ष बाद 40% निकासी सुविधा।"
+    ],
+    "eligibility_en": [
+      "Women or guardians opening account for a minor girl child.",
+      "Check latest renewal/availability at India Post or bank."
+    ],
+    "eligibility_hi": [
+      "महिलाएं या बालिका के लिए अभिभावक।",
+      "डाकघर या बैंक में नवीनतम उपलब्धता जांचें।"
+    ],
+    "docs_en": [
+      "Aadhaar & PAN Card",
+      "Passport Photo",
+      "Pay-in Slip"
+    ],
+    "docs_hi": [
+      "आधार व PAN कार्ड",
+      "पासपोर्ट फोटो",
+      "जमा पर्ची"
+    ],
+    "prep_tools": [
+      {
+        "slug": "photo-resizer-200kb",
+        "en": "Resize Applicant Photo",
+        "hi": "फोटो रिसाइज़ करें"
+      }
+    ],
+    "official_url": "https://www.indiapost.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "myscheme-portal-guide",
+    "kind": "scheme",
+    "sector": "Housing",
+    "title_en": "myScheme — All Central & State Schemes Directory",
+    "title_hi": "मायस्कीम — सभी केंद्रीय व राज्य योजनाएं खोजें",
+    "summary_en": "Official Government of India discovery engine covering 3,000+ central & state welfare schemes tailored to your profile.",
+    "summary_hi": "भारत सरकार का आधिकारिक पोर्टल — अपनी आयु, राज्य व आय के अनुसार 3,000+ योजनाएं तुरंत खोजें।",
+    "benefits_en": [
+      "Filter schemes by state, age, gender, income, caste, and occupation.",
+      "Direct verified links to official ministry application forms."
+    ],
+    "benefits_hi": [
+      "राज्य, आयु, आय व वर्ग के अनुसार तुरंत योजनाएं खोजें।",
+      "सीधे आधिकारिक सरकारी आवेदन लिंक।"
+    ],
+    "eligibility_en": [
+      "Open to every Indian citizen across all 28 States & 8 Union Territories.",
+      "Free anonymous eligibility check without login."
+    ],
+    "eligibility_hi": [
+      "सभी 28 राज्यों व 8 केंद्रशासित प्रदेशों के नागरिक।",
+      "बिना लॉगिन मुफ्त पात्रता जांच।"
+    ],
+    "docs_en": [
+      "Basic details: State, Age, Income & Category (no upload required to search)"
+    ],
+    "docs_hi": [
+      "राज्य, आयु, आय व वर्ग की सामान्य जानकारी"
+    ],
+    "prep_tools": [
+      {
+        "slug": "file-converter",
+        "en": "Convert to PDF/JPG",
+        "hi": "PDF/JPG में बदलें"
+      }
+    ],
+    "official_url": "https://www.myscheme.gov.in/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "slug": "pm-msme-ramp-support",
+    "kind": "scheme",
+    "sector": "Business / MSME",
+    "title_en": "MSME RAMP & Zero-Defect Zero-Effect (ZED)",
+    "title_hi": "MSME RAMP व ZED प्रमाणन सब्सिडी",
+    "summary_en": "Up to 80% government subsidy helping micro & small businesses upgrade quality certification, energy efficiency & market access.",
+    "summary_hi": "छोटे उद्योगों को गुणवत्ता प्रमाणन, आधुनिक तकनीक व बाजार विस्तार हेतु 80% तक सरकारी सब्सिडी।",
+    "benefits_en": [
+      "80% subsidy for Micro, 60% for Small & 50% for Medium units on ZED certification.",
+      "Concessional bank interest rates & priority GeM/govt procurement."
+    ],
+    "benefits_hi": [
+      "सूक्ष्म उद्योग 80%, लघु 60% व मध्यम उद्योग 50% सब्सिडी।",
+      "बैंक ब्याज छूट व GeM टेंडर में प्राथमिकता।"
+    ],
+    "eligibility_en": [
+      "Registered Udyam MSME enterprises across India.",
+      "Zero fee basic ZED pledge registration online."
+    ],
+    "eligibility_hi": [
+      "पंजीकृत उद्यम MSME व्यवसायी।",
+      "ऑनलाइन ZED पंजीकरण आसान व किफायती।"
+    ],
+    "docs_en": [
+      "Udyam Registration Number",
+      "PAN & GST (if applicable)",
+      "Business Proof"
+    ],
+    "docs_hi": [
+      "उद्यम रजिस्ट्रेशन नंबर",
+      "PAN व GST",
+      "व्यापार प्रमाण"
+    ],
+    "prep_tools": [
+      {
+        "slug": "pdf-compressor",
+        "en": "Compress Document PDF",
+        "hi": "दस्तावेज़ PDF कंप्रेस करें"
+      }
+    ],
+    "official_url": "https://zed.msme.gov.in/",
+    "last_verified": "2026-12-31"
   }
 ]
