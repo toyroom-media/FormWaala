@@ -98,7 +98,7 @@ const SEARCH_INDEX = [
   })),
   ...SCHEMES.map(sc => ({
     t: sc.title_en, th: sc.title_hi, b: sc.kind === 'loan' ? 'Loan' : 'Scheme', bh: sc.kind === 'loan' ? 'लोन' : 'योजना', u: `/schemes/${sc.slug}/`,
-    s: `${sc.title_en} ${sc.title_hi} ${sc.sector} ${sc.kind} ${sc.summary_en}`.toLowerCase(),
+    s: `${sc.title_en} ${sc.title_hi} ${sc.sector} ${sc.level || ''} ${sc.state || ''} ${sc.category || ''} ${sc.kind} ${sc.summary_en}`.toLowerCase(),
   })),
 ];
 writeFile('assets/search-index.js', `window.FW_SEARCH_INDEX = ${JSON.stringify(SEARCH_INDEX)};\n`);
@@ -1108,21 +1108,31 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
    ========================================================================= */
 {
   const sectors = ['all', 'Students', 'Business / MSME', 'Housing', 'Health', 'Farmers', 'Solar'];
+  const schemeStates = Array.from(new Set(SCHEMES.map(s => s.state || 'All India'))).sort((a, b) =>
+    a === 'All India' ? -1 : b === 'All India' ? 1 : a.localeCompare(b)
+  );
   const body = `
     <section class="fw-section-tight" style="border-bottom:1px solid #e2e8f0;margin-bottom:1.25rem;">
       <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <strong data-en="Schemes & Loans" data-hi="योजनाएं व लोन">Schemes &amp; Loans</strong></nav>
       <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;">
         <div>
           <h1 class="fw-h1" data-en="Govt Schemes & Loans" data-hi="सरकारी योजनाएं व लोन">Govt Schemes &amp; Loans</h1>
-          <p class="fw-sub" data-en="Plain-language guides for Indian welfare schemes, subsidies, education loans & MSME credit — always linking to official portals." data-hi="कल्याण योजनाओं, सब्सिडी, शिक्षा ऋण व बिजनेस लोन की सरल जानकारी और आधिकारिक लिंक।">Plain-language guides for Indian welfare schemes, subsidies, education loans &amp; MSME credit — always linking to official portals.</p>
+          <p class="fw-sub" data-en="Plain-language guides for Central & State welfare schemes, subsidies, education loans & MSME credit — always linking to official portals." data-hi="केंद्र व राज्य कल्याण योजनाओं, सब्सिडी, शिक्षा ऋण व बिजनेस लोन की सरल जानकारी और आधिकारिक लिंक।">Plain-language guides for Central &amp; State welfare schemes, subsidies, education loans &amp; MSME credit — always linking to official portals.</p>
         </div>
         <span id="fw-filter-count" class="fw-badge fw-badge-slate">${SCHEMES.length} shown</span>
       </div>
       <div style="display:flex;flex-direction:column;gap:0.75rem;margin-top:1rem;">
-        <div class="fw-seg" role="group" aria-label="Scheme or loan filter">
-          <button type="button" class="fw-seg-btn" data-fkind-btn="all" aria-pressed="true" data-en="All" data-hi="सभी">All</button>
-          <button type="button" class="fw-seg-btn" data-fkind-btn="scheme" aria-pressed="false" data-en="Welfare Schemes" data-hi="कल्याण योजनाएं">Welfare Schemes</button>
-          <button type="button" class="fw-seg-btn" data-fkind-btn="loan" aria-pressed="false" data-en="Govt Loans" data-hi="सरकारी लोन">Govt Loans</button>
+        <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;">
+          <div class="fw-seg" role="group" aria-label="Scheme or loan filter">
+            <button type="button" class="fw-seg-btn" data-fkind-btn="all" aria-pressed="true" data-en="All" data-hi="सभी">All</button>
+            <button type="button" class="fw-seg-btn" data-fkind-btn="scheme" aria-pressed="false" data-en="Welfare Schemes" data-hi="कल्याण योजनाएं">Welfare Schemes</button>
+            <button type="button" class="fw-seg-btn" data-fkind-btn="loan" aria-pressed="false" data-en="Govt Loans" data-hi="सरकारी लोन">Govt Loans</button>
+          </div>
+          <select data-filter-select aria-label="Filter by state" class="fw-chip" style="border-radius:10px;padding:0.5rem 0.75rem;font-weight:600;">
+            <option value="all">All States &amp; Central (${SCHEMES.length})</option>
+            ${schemeStates.map(st => `<option value="${esc(st)}">${esc(st === 'All India' ? 'Central (All India)' : st)}</option>`).join('')}
+          </select>
+          <input type="search" data-filter-search placeholder="Search ${SCHEMES.length} schemes, states..." aria-label="Search schemes and loans" class="fw-search-input" style="max-width:300px;min-height:40px;padding:0.45rem 0.85rem;font-size:0.875rem;" />
         </div>
         <div class="fw-pill-strip" role="group" aria-label="Sector filter">
           ${sectors.map((sec, i) => `<button type="button" class="fw-chip" data-fgroup-btn="${sec}" aria-pressed="${i === 0}" data-en="${sec === 'all' ? 'All Sectors' : sec}" data-hi="${esc(SECTOR_HI[sec] || sec)}">${sec === 'all' ? 'All Sectors' : sec}</button>`).join('')}
@@ -1132,11 +1142,12 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 
     <div class="fw-grid-2">
       ${SCHEMES.map(
-        sc => `<a href="/schemes/${sc.slug}/" data-filter-item data-fkind="${sc.kind}" data-fgroup="${esc(sc.sector)}" data-fsearch="${esc(`${sc.title_en} ${sc.title_hi} ${sc.sector} ${sc.kind} ${sc.summary_en}`)}" class="fw-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.75rem;">
+        sc => `<a href="/schemes/${sc.slug}/" data-filter-item data-fkind="${sc.kind}" data-fgroup="${esc(sc.sector)}" data-fselect="${esc(sc.state || 'All India')}" data-fsearch="${esc(`${sc.title_en} ${sc.title_hi} ${sc.sector} ${sc.state || ''} ${sc.level || ''} ${sc.category || ''} ${sc.kind} ${sc.summary_en}`)}" class="fw-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.75rem;">
           <div style="display:flex;flex-direction:column;gap:0.45rem;">
             <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
               <span class="fw-badge ${sc.kind === 'loan' ? 'fw-badge-blue' : 'fw-badge-green'}" data-en="${sc.kind === 'loan' ? 'Govt Loan' : 'Scheme'}" data-hi="${sc.kind === 'loan' ? 'सरकारी लोन' : 'योजना'}">${sc.kind === 'loan' ? 'Govt Loan' : 'Scheme'}</span>
-              <span class="fw-badge fw-badge-slate" data-en="${esc(sc.sector)}" data-hi="${esc(SECTOR_HI[sc.sector] || sc.sector)}">${esc(sc.sector)}</span>
+              <span class="fw-badge fw-badge-slate">${esc(sc.state && sc.state !== 'All India' ? sc.state : 'Central')}</span>
+              ${sc.category ? `<span class="fw-badge fw-badge-slate">${esc(sc.category)}</span>` : ''}
             </div>
             <h2 style="font-size:1.0625rem;font-weight:700;color:#0f172a;line-height:1.35;" data-en="${esc(sc.title_en)}" data-hi="${esc(sc.title_hi)}">${esc(sc.title_en)}</h2>
             <p style="font-size:0.875rem;color:#475569;" data-en="${esc(sc.summary_en)}" data-hi="${esc(sc.summary_hi)}">${esc(sc.summary_en)}</p>
