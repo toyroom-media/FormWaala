@@ -1495,29 +1495,39 @@ html.dark .fw-pillar-icon-green { background: #064e3b; color: #6ee7b7; }
 html.dark .fw-pillar-icon-blue { background: #1e3a8a; color: #93c5fd; }
 html.dark .fw-pillar-icon-slate { background: #1e293b; color: #cbd5e1; }
 html.dark .fw-pillar-icon-amber { background: #451a03; color: #fcd34d; }
-.fw-pillar-num {
-  font-family: var(--fw-font-mono);
-  font-variant-numeric: tabular-nums;
-  font-size: 1.375rem;
-  font-weight: 800;
-  color: var(--fw-text-primary);
-  line-height: 1;
+.fw-pillar-arrow {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--fw-text-muted);
+  transition: transform 160ms ease, color 160ms ease;
 }
-html.dark .fw-pillar-num { color: #f8fafc; }
+a.fw-pillar-card:hover .fw-pillar-arrow {
+  transform: translateX(3px);
+  color: var(--fw-blue-primary);
+}
+html.dark .fw-pillar-arrow { color: #94a3b8; }
+html.dark a.fw-pillar-card:hover .fw-pillar-arrow { color: #60a5fa; }
 .fw-pillar-title {
-  font-size: 1rem;
+  font-size: 1.0625rem;
   font-weight: 800;
-  line-height: 1.25;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
   color: var(--fw-text-primary);
 }
 html.dark .fw-pillar-title { color: #f8fafc; }
 .fw-pillar-meta {
-  font-size: 0.78125rem;
-  font-weight: 600;
-  color: var(--fw-text-muted);
-  line-height: 1.35;
+  font-size: 0.84375rem;
+  font-weight: 500;
+  color: var(--fw-text-secondary);
+  line-height: 1.45;
 }
-html.dark .fw-pillar-meta { color: #94a3b8; }
+html.dark .fw-pillar-meta { color: #cbd5e1; }
+.fw-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 
 .fw-footer {
   background-color: #ffffff;

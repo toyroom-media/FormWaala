@@ -213,7 +213,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/styles.css?v=20261231i" />
+  <link rel="stylesheet" href="/assets/styles.css?v=20261231j" />
   <script>try{if(localStorage.getItem('fw-theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}</script>
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -317,7 +317,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 
   <div id="toast" role="status" aria-live="polite" class="fixed bottom-20 md:bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-xl"></div>
   <script src="/assets/data.js" defer></script>
-  <script src="/assets/v1.js?v=20261231i" defer></script>
+  <script src="/assets/v1.js?v=20261231j" defer></script>
   ${extraScripts}
 </body>
 </html>`;
@@ -358,37 +358,37 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       </div>
     </section>
 
-    <!-- Section 2: 4 Visual Pillar Cards (2×2 on mobile, 4-col on desktop) -->
+    <!-- Section 2: 4 Visual Pillar Cards (no numbers — icon + arrow + crisp label) -->
     <section class="fw-section">
       <div class="fw-pillar-grid">
         <a href="/jobs/" class="fw-card fw-pillar-card">
           <div class="fw-pillar-top">
-            <span class="fw-pillar-icon fw-pillar-icon-green" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
-            <span class="fw-pillar-num">${JOBS.length}</span>
+            <span class="fw-pillar-icon fw-pillar-icon-green" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+            <span class="fw-pillar-arrow" aria-hidden="true">→</span>
           </div>
           <h2 class="fw-pillar-title" data-en="${esc(EN.home.pillars.jobs_title)}" data-hi="${esc(HI.home.pillars.jobs_title)}">${esc(EN.home.pillars.jobs_title)}</h2>
           <span class="fw-pillar-meta" data-en="${esc(EN.home.pillars.jobs_desc)}" data-hi="${esc(HI.home.pillars.jobs_desc)}">${esc(EN.home.pillars.jobs_desc)}</span>
         </a>
         <a href="/exams/" class="fw-card fw-pillar-card">
           <div class="fw-pillar-top">
-            <span class="fw-pillar-icon fw-pillar-icon-blue" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
-            <span class="fw-pillar-num">${EXAMS.length}</span>
+            <span class="fw-pillar-icon fw-pillar-icon-blue" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+            <span class="fw-pillar-arrow" aria-hidden="true">→</span>
           </div>
           <h2 class="fw-pillar-title" data-en="${esc(EN.home.pillars.exams_title)}" data-hi="${esc(HI.home.pillars.exams_title)}">${esc(EN.home.pillars.exams_title)}</h2>
           <span class="fw-pillar-meta" data-en="${esc(EN.home.pillars.exams_desc)}" data-hi="${esc(HI.home.pillars.exams_desc)}">${esc(EN.home.pillars.exams_desc)}</span>
         </a>
         <a href="/tools/" class="fw-card fw-pillar-card">
           <div class="fw-pillar-top">
-            <span class="fw-pillar-icon fw-pillar-icon-slate" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></span>
-            <span class="fw-pillar-num">${FW_TOOLS.length}</span>
+            <span class="fw-pillar-icon fw-pillar-icon-slate" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></span>
+            <span class="fw-pillar-arrow" aria-hidden="true">→</span>
           </div>
           <h2 class="fw-pillar-title" data-en="${esc(EN.home.pillars.tools_title)}" data-hi="${esc(HI.home.pillars.tools_title)}">${esc(EN.home.pillars.tools_title)}</h2>
           <span class="fw-pillar-meta" data-en="${esc(EN.home.pillars.tools_desc)}" data-hi="${esc(HI.home.pillars.tools_desc)}">${esc(EN.home.pillars.tools_desc)}</span>
         </a>
         <a href="/schemes/" class="fw-card fw-pillar-card">
           <div class="fw-pillar-top">
-            <span class="fw-pillar-icon fw-pillar-icon-amber" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg></span>
-            <span class="fw-pillar-num">${SCHEMES.length}</span>
+            <span class="fw-pillar-icon fw-pillar-icon-amber" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg></span>
+            <span class="fw-pillar-arrow" aria-hidden="true">→</span>
           </div>
           <h2 class="fw-pillar-title" data-en="${esc(EN.home.pillars.schemes_title)}" data-hi="${esc(HI.home.pillars.schemes_title)}">${esc(EN.home.pillars.schemes_title)}</h2>
           <span class="fw-pillar-meta" data-en="${esc(EN.home.pillars.schemes_desc)}" data-hi="${esc(HI.home.pillars.schemes_desc)}">${esc(EN.home.pillars.schemes_desc)}</span>
@@ -405,17 +405,17 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <div class="fw-grid-3">
         ${topJobs
           .map(
-            j => `<a href="/jobs/${j.slug}/" class="fw-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.75rem;">
-              <div style="display:flex;flex-direction:column;gap:0.45rem;">
-                <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;">
+            j => `<a href="/jobs/${j.slug}/" class="fw-card fw-card-hub">
+              <div class="fw-card-stack">
+                <div class="fw-meta-row">
                   <span class="fw-badge fw-badge-slate">${esc(j.board)}</span>
                   ${statusBadge(j.status)}
                 </div>
-                <h3 style="font-size:0.9375rem;font-weight:700;line-height:1.35;color:#0f172a;" data-en="${esc(j.title_en)}" data-hi="${esc(j.title_hi)}">${esc(j.title_en)}</h3>
+                <h3 class="fw-card-title fw-clamp-2" data-en="${esc(j.title_en)}" data-hi="${esc(j.title_hi)}">${esc(j.title_en)}</h3>
               </div>
-              <div style="display:flex;align-items:center;justify-content:space-between;font-size:0.75rem;color:#475569;padding-top:0.5rem;border-top:1px solid #f1f5f9;">
+              <div class="fw-card-foot">
                 <span>${esc(j.qualification)}</span>
-                <span style="font-weight:700;font-variant-numeric:tabular-nums;">${esc(fmtDate(j.dates.last))}</span>
+                <span class="fw-link" data-en="Open →" data-hi="खोलें →">Open →</span>
               </div>
             </a>`
           )
@@ -443,16 +443,18 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
       <div class="fw-grid-3">
         ${topSchemes
           .map(
-            sc => `<a href="/schemes/${sc.slug}/" class="fw-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.75rem;">
-              <div style="display:flex;flex-direction:column;gap:0.45rem;">
-                <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+            sc => `<a href="/schemes/${sc.slug}/" class="fw-card fw-card-hub">
+              <div class="fw-card-stack">
+                <div class="fw-meta-row">
                   <span class="fw-badge ${sc.kind === 'loan' ? 'fw-badge-blue' : 'fw-badge-green'}" data-en="${sc.kind === 'loan' ? 'Govt Loan' : 'Scheme'}" data-hi="${sc.kind === 'loan' ? 'सरकारी लोन' : 'योजना'}">${sc.kind === 'loan' ? 'Govt Loan' : 'Scheme'}</span>
                   <span class="fw-badge fw-badge-slate" data-en="${esc(sc.sector)}" data-hi="${esc(SECTOR_HI[sc.sector] || sc.sector)}">${esc(sc.sector)}</span>
                 </div>
-                <h3 style="font-size:0.9375rem;font-weight:700;line-height:1.35;color:#0f172a;" data-en="${esc(sc.title_en)}" data-hi="${esc(sc.title_hi)}">${esc(sc.title_en)}</h3>
-                <p style="font-size:0.8125rem;color:#475569;line-height:1.45;" data-en="${esc(sc.summary_en)}" data-hi="${esc(sc.summary_hi)}">${esc(sc.summary_en)}</p>
+                <h3 class="fw-card-title fw-clamp-2" data-en="${esc(sc.title_en)}" data-hi="${esc(sc.title_hi)}">${esc(sc.title_en)}</h3>
+                <p class="fw-card-desc fw-clamp-2" data-en="${esc(sc.summary_en)}" data-hi="${esc(sc.summary_hi)}">${esc(sc.summary_en)}</p>
               </div>
-              <span class="fw-link" style="font-size:0.8125rem;" data-en="Check eligibility →" data-hi="पात्रता देखें →">Check eligibility →</span>
+              <div class="fw-card-foot">
+                <span class="fw-link" data-en="Open →" data-hi="खोलें →">Open →</span>
+              </div>
             </a>`
           )
           .join('')}
