@@ -1,0 +1,396 @@
+/* ============================================================================
+   FormWaala — Centralized Material Design 3.0 (M3) Component System
+   Every UI element reads exclusively from --md-sys-* tokens in m3-tokens.css.
+   Zero hardcoded light/dark hex values in component rules.
+   ============================================================================ */
+
+/* --- Global Base --- */
+html {
+  font-family: var(--md-ref-typeface-plain);
+  background-color: var(--md-sys-color-background);
+  color: var(--md-sys-color-on-background);
+}
+body.fw-v1 {
+  background-color: var(--md-sys-color-background);
+  color: var(--md-sys-color-on-background);
+  font-size: var(--md-sys-typescale-body-large-size);
+  line-height: var(--md-sys-typescale-body-large-line);
+}
+html[lang="hi"] body.fw-v1,
+.lang-hi {
+  font-family: var(--md-ref-typeface-hi);
+  line-height: 1.7;
+}
+
+/* --- M3 Typography Roles --- */
+.fw-h1 {
+  font-family: var(--md-ref-typeface-brand);
+  font-size: var(--md-sys-typescale-headline-large-size);
+  line-height: var(--md-sys-typescale-headline-large-line);
+  letter-spacing: var(--md-sys-typescale-headline-large-track);
+  font-weight: 800;
+  color: var(--md-sys-color-on-surface) !important;
+}
+.fw-h2 {
+  font-family: var(--md-ref-typeface-brand);
+  font-size: var(--md-sys-typescale-headline-small-size);
+  line-height: var(--md-sys-typescale-headline-small-line);
+  letter-spacing: var(--md-sys-typescale-headline-small-track);
+  font-weight: 700;
+  color: var(--md-sys-color-on-surface) !important;
+}
+.fw-sub {
+  font-size: var(--md-sys-typescale-body-large-size);
+  line-height: var(--md-sys-typescale-body-large-line);
+  letter-spacing: var(--md-sys-typescale-body-large-track);
+  color: var(--md-sys-color-on-surface-variant) !important;
+  margin-top: var(--md-sys-space-2);
+}
+.fw-link {
+  color: var(--md-sys-color-primary) !important;
+  font-weight: 600;
+}
+.fw-breadcrumb {
+  font-size: var(--md-sys-typescale-label-medium-size);
+  line-height: var(--md-sys-typescale-label-medium-line);
+  color: var(--md-sys-color-on-surface-variant) !important;
+  margin-bottom: var(--md-sys-space-3);
+}
+.fw-breadcrumb a:hover { color: var(--md-sys-color-primary) !important; }
+
+/* --- M3 Top App Bar --- */
+.fw-header {
+  background-color: var(--md-sys-color-glass) !important;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+  color: var(--md-sys-color-on-surface);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.fw-wordmark-form { color: var(--md-sys-color-on-surface); }
+.fw-wordmark-waala { color: var(--md-sys-color-primary); }
+
+.fw-nav-link {
+  font-size: var(--md-sys-typescale-label-large-size);
+  line-height: var(--md-sys-typescale-label-large-line);
+  letter-spacing: var(--md-sys-typescale-label-large-track);
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border-radius: var(--md-sys-shape-corner-full);
+  padding: 0 var(--md-sys-space-4);
+  min-height: 40px;
+  transition: background-color var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard),
+              color var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard);
+}
+.fw-nav-link:hover {
+  background-color: var(--md-sys-color-state-hover) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+.fw-nav-link[aria-current="page"] {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+/* --- M3 Tonal Icon Buttons & Language Toggle --- */
+.fw-icon-btn,
+.fw-lang-btn {
+  background-color: var(--md-sys-color-surface-container) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-full);
+  font-size: var(--md-sys-typescale-label-large-size);
+  min-height: 42px;
+  min-width: 42px;
+  transition: background-color var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard),
+              border-color var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard);
+}
+.fw-lang-btn { padding: 0 var(--md-sys-space-3); }
+.fw-icon-btn:hover,
+.fw-lang-btn:hover {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  border-color: var(--md-sys-color-outline) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+/* --- M3 Bottom Navigation Bar (Mobile) --- */
+.fw-mobile-nav {
+  background-color: var(--md-sys-color-glass) !important;
+  border-top: 1px solid var(--md-sys-color-outline-variant) !important;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  height: calc(64px + env(safe-area-inset-bottom, 0px));
+}
+.fw-mnav-link {
+  font-size: var(--md-sys-typescale-label-small-size);
+  line-height: var(--md-sys-typescale-label-small-line);
+  letter-spacing: var(--md-sys-typescale-label-small-track);
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border-radius: var(--md-sys-shape-corner-lg);
+}
+.fw-mnav-link[aria-current="page"] {
+  color: var(--md-sys-color-on-primary-container) !important;
+  font-weight: 700;
+}
+.fw-mnav-link[aria-current="page"] svg {
+  color: var(--md-sys-color-primary);
+}
+
+/* --- M3 Cards (Unified Sitewide) --- */
+.fw-card {
+  background-color: var(--md-sys-color-surface-container-lowest) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-lg) !important;
+  padding: var(--md-sys-space-5);
+  box-shadow: var(--md-sys-elevation-1);
+  color: var(--md-sys-color-on-surface);
+  transition: border-color var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard),
+              box-shadow var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard),
+              transform var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard);
+}
+@media (min-width: 640px) {
+  .fw-card { padding: var(--md-sys-space-6); }
+}
+a.fw-card:hover {
+  border-color: var(--md-sys-color-primary) !important;
+  box-shadow: var(--md-sys-elevation-2);
+}
+.fw-card-hub {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--md-sys-space-4);
+  height: 100%;
+}
+.fw-card-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--md-sys-space-2);
+}
+.fw-card-title,
+.fw-pillar-title,
+.fw-card h3 {
+  font-family: var(--md-ref-typeface-brand);
+  font-size: var(--md-sys-typescale-title-medium-size) !important;
+  line-height: var(--md-sys-typescale-title-medium-line) !important;
+  letter-spacing: var(--md-sys-typescale-title-medium-track);
+  font-weight: 700 !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+.fw-card-desc,
+.fw-pillar-meta,
+.fw-card p,
+.fw-card li {
+  font-size: var(--md-sys-typescale-body-medium-size) !important;
+  line-height: var(--md-sys-typescale-body-medium-line) !important;
+  letter-spacing: var(--md-sys-typescale-body-medium-track);
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+.fw-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--md-sys-space-3);
+  padding-top: var(--md-sys-space-3);
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+  font-size: var(--md-sys-typescale-label-medium-size);
+  line-height: var(--md-sys-typescale-label-medium-line);
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+/* --- M3 Pillar Icon Containers --- */
+.fw-pillar-icon-green {
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+.fw-pillar-icon-blue {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+.fw-pillar-icon-slate {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+.fw-pillar-icon-amber {
+  background-color: var(--md-sys-color-tertiary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
+}
+.fw-pillar-arrow { color: var(--md-sys-color-on-surface-variant); }
+a.fw-pillar-card:hover .fw-pillar-arrow { color: var(--md-sys-color-primary); }
+
+/* --- M3 Buttons --- */
+.fw-btn-primary {
+  background-color: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  border-radius: var(--md-sys-shape-corner-full);
+  font-size: var(--md-sys-typescale-label-large-size);
+  line-height: var(--md-sys-typescale-label-large-line);
+  font-weight: 600;
+  padding: 0.625rem var(--md-sys-space-6);
+  min-height: 44px;
+  box-shadow: var(--md-sys-elevation-1);
+}
+.fw-btn-primary:hover {
+  box-shadow: var(--md-sys-elevation-2);
+  filter: brightness(1.06);
+}
+.fw-btn-secondary {
+  background-color: var(--md-sys-color-surface-container-lowest) !important;
+  color: var(--md-sys-color-primary) !important;
+  border: 1px solid var(--md-sys-color-outline) !important;
+  border-radius: var(--md-sys-shape-corner-full);
+  font-size: var(--md-sys-typescale-label-large-size);
+  line-height: var(--md-sys-typescale-label-large-line);
+  font-weight: 600;
+  padding: 0.625rem var(--md-sys-space-5);
+  min-height: 44px;
+}
+.fw-btn-secondary:hover {
+  background-color: var(--md-sys-color-state-hover) !important;
+}
+
+/* --- M3 Filter Chips & Segmented Controls --- */
+.fw-chip {
+  background-color: var(--md-sys-color-surface-container-lowest) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-sm);
+  font-size: var(--md-sys-typescale-label-large-size);
+  line-height: var(--md-sys-typescale-label-large-line);
+  font-weight: 600;
+  min-height: 40px;
+}
+.fw-chip:hover {
+  background-color: var(--md-sys-color-state-hover) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-color: var(--md-sys-color-outline) !important;
+}
+.fw-chip[aria-pressed="true"],
+.fw-chip.is-active {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+  border-color: var(--md-sys-color-primary) !important;
+}
+
+.fw-seg {
+  background-color: var(--md-sys-color-surface-container) !important;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-corner-full);
+}
+.fw-seg-btn {
+  color: var(--md-sys-color-on-surface-variant);
+  border-radius: var(--md-sys-shape-corner-full);
+  font-size: var(--md-sys-typescale-label-large-size);
+}
+.fw-seg-btn[aria-pressed="true"] {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+  box-shadow: none;
+}
+
+/* --- M3 Badges & Trust Pills --- */
+.fw-badge,
+.fw-trust-pill {
+  border-radius: var(--md-sys-shape-corner-sm);
+  font-size: var(--md-sys-typescale-label-medium-size);
+  line-height: var(--md-sys-typescale-label-medium-line);
+  letter-spacing: var(--md-sys-typescale-label-medium-track);
+  font-weight: 600;
+}
+.fw-trust-pill {
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+  border: 1px solid transparent;
+  border-radius: var(--md-sys-shape-corner-full);
+}
+.fw-badge-green {
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+.fw-badge-blue {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+.fw-badge-amber {
+  background-color: var(--md-sys-color-tertiary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
+}
+.fw-badge-red {
+  background-color: var(--md-sys-color-error-container) !important;
+  color: var(--md-sys-color-on-error-container) !important;
+}
+.fw-badge-slate {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+/* --- M3 Search Bar (preserves user-requested indigo glow) --- */
+.fw-search-input {
+  background-color: var(--md-sys-color-surface-container-lowest) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-radius: var(--md-sys-shape-corner-xl);
+  font-size: var(--md-sys-typescale-body-large-size);
+}
+.fw-search-results {
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-lg);
+  box-shadow: var(--md-sys-elevation-3);
+}
+.fw-search-item {
+  color: var(--md-sys-color-on-surface);
+  border-bottom-color: var(--md-sys-color-outline-variant);
+}
+.fw-search-item:hover,
+.fw-search-item.is-active {
+  background-color: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+/* --- M3 Tables, Accordions, Dialogs & Footer --- */
+.fw-table-wrap {
+  background-color: var(--md-sys-color-surface-container-lowest) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-lg);
+}
+.fw-table th {
+  background-color: var(--md-sys-color-surface-container) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-bottom-color: var(--md-sys-color-outline-variant) !important;
+  font-size: var(--md-sys-typescale-label-large-size);
+}
+.fw-table td {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border-bottom-color: var(--md-sys-color-outline-variant) !important;
+  font-size: var(--md-sys-typescale-body-medium-size);
+}
+.fw-table td strong { color: var(--md-sys-color-on-surface) !important; }
+
+details {
+  background-color: var(--md-sys-color-surface-container-low);
+  border-color: var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-md) !important;
+  color: var(--md-sys-color-on-surface);
+}
+details summary { color: var(--md-sys-color-on-surface); }
+
+.fw-v1-dialog {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-xl);
+  box-shadow: var(--md-sys-elevation-3);
+}
+.fw-disclaimer-box {
+  background-color: var(--md-sys-color-error-container) !important;
+  border: 1px solid var(--md-sys-color-error) !important;
+  color: var(--md-sys-color-on-error-container) !important;
+  border-radius: var(--md-sys-shape-corner-md);
+}
+.fw-footer {
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  border-top: 1px solid var(--md-sys-color-outline-variant) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+.fw-section {
+  border-color: var(--md-sys-color-outline-variant) !important;
+}

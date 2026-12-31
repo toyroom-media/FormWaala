@@ -1,0 +1,181 @@
+/* ============================================================================
+   FormWaala — Centralized Google Material Design 3.0 (M3) Design Tokens
+   Single source of truth for ALL colors, typography, shape, spacing,
+   elevation, and motion across Light & Dark themes.
+   Seed color: Civic Blue (#2563EB) | Semantic Success: Trust Emerald (#059669)
+   ============================================================================ */
+
+:root {
+  color-scheme: light;
+
+  /* --- M3 Color Roles (Light Scheme) --- */
+  --md-sys-color-primary: #2563EB;
+  --md-sys-color-on-primary: #FFFFFF;
+  --md-sys-color-primary-container: #DBEAFE;
+  --md-sys-color-on-primary-container: #1E3A8A;
+
+  --md-sys-color-secondary: #059669;
+  --md-sys-color-on-secondary: #FFFFFF;
+  --md-sys-color-secondary-container: #D1FAE5;
+  --md-sys-color-on-secondary-container: #064E3B;
+
+  --md-sys-color-tertiary: #B45309;
+  --md-sys-color-on-tertiary: #FFFFFF;
+  --md-sys-color-tertiary-container: #FEF3C7;
+  --md-sys-color-on-tertiary-container: #78350F;
+
+  --md-sys-color-error: #B91C1C;
+  --md-sys-color-on-error: #FFFFFF;
+  --md-sys-color-error-container: #FEE2E2;
+  --md-sys-color-on-error-container: #7F1D1D;
+
+  --md-sys-color-background: #F8FAFC;
+  --md-sys-color-on-background: #0F172A;
+
+  --md-sys-color-surface: #FFFFFF;
+  --md-sys-color-surface-dim: #E2E8F0;
+  --md-sys-color-surface-bright: #FFFFFF;
+  --md-sys-color-surface-container-lowest: #FFFFFF;
+  --md-sys-color-surface-container-low: #F8FAFC;
+  --md-sys-color-surface-container: #F1F5F9;
+  --md-sys-color-surface-container-high: #E2E8F0;
+  --md-sys-color-surface-container-highest: #CBD5E1;
+
+  --md-sys-color-on-surface: #0F172A;
+  --md-sys-color-on-surface-variant: #475569;
+  --md-sys-color-outline: #94A3B8;
+  --md-sys-color-outline-variant: #E2E8F0;
+  --md-sys-color-glass: rgba(255, 255, 255, 0.88);
+  --md-sys-color-state-hover: rgba(15, 23, 42, 0.06);
+  --md-sys-color-state-pressed: rgba(15, 23, 42, 0.10);
+
+  /* --- M3 Typography Font Families --- */
+  --md-ref-typeface-brand: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  --md-ref-typeface-plain: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  --md-ref-typeface-hi: 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  --md-ref-typeface-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* --- M3 Complete Type Scale --- */
+  --md-sys-typescale-display-small-size: clamp(1.875rem, 4vw, 2.5rem);
+  --md-sys-typescale-display-small-line: 1.18;
+  --md-sys-typescale-display-small-track: -0.025em;
+
+  --md-sys-typescale-headline-large-size: clamp(1.625rem, 3.2vw, 2.125rem);
+  --md-sys-typescale-headline-large-line: 1.24;
+  --md-sys-typescale-headline-large-track: -0.02em;
+
+  --md-sys-typescale-headline-small-size: clamp(1.25rem, 2.2vw, 1.5rem);
+  --md-sys-typescale-headline-small-line: 1.32;
+  --md-sys-typescale-headline-small-track: -0.012em;
+
+  --md-sys-typescale-title-large-size: 1.25rem;
+  --md-sys-typescale-title-large-line: 1.75rem;
+  --md-sys-typescale-title-large-track: 0;
+
+  --md-sys-typescale-title-medium-size: 1rem;
+  --md-sys-typescale-title-medium-line: 1.5rem;
+  --md-sys-typescale-title-medium-track: 0.006em;
+
+  --md-sys-typescale-title-small-size: 0.875rem;
+  --md-sys-typescale-title-small-line: 1.25rem;
+  --md-sys-typescale-title-small-track: 0.007em;
+
+  --md-sys-typescale-body-large-size: 1rem;
+  --md-sys-typescale-body-large-line: 1.55rem;
+  --md-sys-typescale-body-large-track: 0.012em;
+
+  --md-sys-typescale-body-medium-size: 0.875rem;
+  --md-sys-typescale-body-medium-line: 1.375rem;
+  --md-sys-typescale-body-medium-track: 0.014em;
+
+  --md-sys-typescale-label-large-size: 0.875rem;
+  --md-sys-typescale-label-large-line: 1.25rem;
+  --md-sys-typescale-label-large-track: 0.007em;
+
+  --md-sys-typescale-label-medium-size: 0.75rem;
+  --md-sys-typescale-label-medium-line: 1rem;
+  --md-sys-typescale-label-medium-track: 0.03em;
+
+  --md-sys-typescale-label-small-size: 0.6875rem;
+  --md-sys-typescale-label-small-line: 1rem;
+  --md-sys-typescale-label-small-track: 0.04em;
+
+  /* --- M3 Shape Scale --- */
+  --md-sys-shape-corner-xs: 4px;
+  --md-sys-shape-corner-sm: 8px;
+  --md-sys-shape-corner-md: 12px;
+  --md-sys-shape-corner-lg: 16px;
+  --md-sys-shape-corner-xl: 28px;
+  --md-sys-shape-corner-full: 9999px;
+
+  /* --- M3 4px Spacing Grid --- */
+  --md-sys-space-1: 0.25rem;   /* 4px */
+  --md-sys-space-2: 0.5rem;    /* 8px */
+  --md-sys-space-3: 0.75rem;   /* 12px */
+  --md-sys-space-4: 1rem;      /* 16px */
+  --md-sys-space-5: 1.25rem;   /* 20px */
+  --md-sys-space-6: 1.5rem;    /* 24px */
+  --md-sys-space-8: 2rem;      /* 32px */
+  --md-sys-space-10: 2.5rem;   /* 40px */
+  --md-sys-space-12: 3rem;     /* 48px */
+
+  /* --- M3 Elevation Scale --- */
+  --md-sys-elevation-0: none;
+  --md-sys-elevation-1: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 3px 1px rgba(15, 23, 42, 0.04);
+  --md-sys-elevation-2: 0 2px 6px 2px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.08);
+  --md-sys-elevation-3: 0 4px 12px 3px rgba(15, 23, 42, 0.08), 0 2px 4px rgba(15, 23, 42, 0.06);
+
+  /* --- M3 Motion --- */
+  --md-sys-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-duration-short: 150ms;
+  --md-sys-motion-duration-medium: 240ms;
+}
+
+/* --- M3 Color Roles (Dark Scheme) --- */
+html.dark {
+  color-scheme: dark;
+
+  --md-sys-color-primary: #93C5FD;
+  --md-sys-color-on-primary: #0F172A;
+  --md-sys-color-primary-container: #1E3A8A;
+  --md-sys-color-on-primary-container: #DBEAFE;
+
+  --md-sys-color-secondary: #6EE7B7;
+  --md-sys-color-on-secondary: #064E3B;
+  --md-sys-color-secondary-container: #064E3B;
+  --md-sys-color-on-secondary-container: #D1FAE5;
+
+  --md-sys-color-tertiary: #FCD34D;
+  --md-sys-color-on-tertiary: #451A03;
+  --md-sys-color-tertiary-container: #451A03;
+  --md-sys-color-on-tertiary-container: #FEF3C7;
+
+  --md-sys-color-error: #FCA5A5;
+  --md-sys-color-on-error: #450A0A;
+  --md-sys-color-error-container: #450A0A;
+  --md-sys-color-on-error-container: #FEE2E2;
+
+  --md-sys-color-background: #0B1120;
+  --md-sys-color-on-background: #F1F5F9;
+
+  --md-sys-color-surface: #0F172A;
+  --md-sys-color-surface-dim: #0B1120;
+  --md-sys-color-surface-bright: #1E293B;
+  --md-sys-color-surface-container-lowest: #0B1120;
+  --md-sys-color-surface-container-low: #0F172A;
+  --md-sys-color-surface-container: #162032;
+  --md-sys-color-surface-container-high: #1E293B;
+  --md-sys-color-surface-container-highest: #334155;
+
+  --md-sys-color-on-surface: #F1F5F9;
+  --md-sys-color-on-surface-variant: #CBD5E1;
+  --md-sys-color-outline: #64748B;
+  --md-sys-color-outline-variant: #334155;
+  --md-sys-color-glass: rgba(15, 23, 42, 0.88);
+  --md-sys-color-state-hover: rgba(248, 250, 252, 0.08);
+  --md-sys-color-state-pressed: rgba(248, 250, 252, 0.14);
+
+  --md-sys-elevation-1: 0 1px 2px rgba(0, 0, 0, 0.35), 0 1px 3px 1px rgba(0, 0, 0, 0.22);
+  --md-sys-elevation-2: 0 3px 8px 2px rgba(0, 0, 0, 0.42), 0 1px 2px rgba(0, 0, 0, 0.30);
+  --md-sys-elevation-3: 0 6px 16px 4px rgba(0, 0, 0, 0.48), 0 2px 6px rgba(0, 0, 0, 0.32);
+}

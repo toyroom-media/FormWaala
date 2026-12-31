@@ -213,7 +213,9 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/styles.css?v=20261231l" />
+  <link rel="stylesheet" href="/assets/m3-tokens.css?v=20261231m" />
+  <link rel="stylesheet" href="/assets/styles.css?v=20261231m" />
+  <link rel="stylesheet" href="/assets/m3-components.css?v=20261231m" />
   <script>try{if(localStorage.getItem('fw-theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}</script>
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
