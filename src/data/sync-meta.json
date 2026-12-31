@@ -1,51 +1,58 @@
 {
-  "started_at": "2026-12-31T06:59:33.143Z",
-  "finished_at": "2026-12-31T06:59:45.215Z",
+  "started_at": "2026-12-31T07:10:54.102Z",
+  "finished_at": "2026-12-31T07:11:43.020Z",
   "overall_status": "partial",
   "dry_run": false,
   "pipelines": {
     "jobs": {
       "pipeline": "jobs",
-      "status": "ok",
+      "status": "partial",
       "sources_checked": 4,
-      "sources_failed": 0,
+      "sources_failed": 1,
       "fetched": 85,
       "added": 12,
       "updated": 0,
       "closed": 0,
       "skipped_invalid": 0,
-      "errors": [],
-      "total": 20,
-      "duration_ms": 6918
+      "errors": [
+        "indgovtjobs-table: HTTP 429"
+      ],
+      "total": 32,
+      "duration_ms": 3582
     },
     "exams": {
       "pipeline": "exams",
       "status": "partial",
       "checked": 6,
-      "verified": 4,
-      "unreachable": 2,
+      "verified": 3,
+      "unreachable": 3,
       "updated": 0,
       "errors": [
-        "ibps-po (https://www.ibps.in/): fetch failed",
+        "ssc-cgl (https://ssc.gov.in/): This operation was aborted",
+        "rrb-ntpc (https://www.rrbapply.gov.in/): HTTP 404",
         "neet-ug (https://exams.nta.ac.in/NEET/): HTTP 404"
       ],
       "total": 6,
-      "duration_ms": 6083
+      "duration_ms": 30110
     },
     "schemes": {
       "pipeline": "schemes",
       "status": "partial",
       "checked": 8,
-      "verified": 5,
-      "unreachable": 3,
+      "verified": 1,
+      "unreachable": 7,
       "updated": 0,
       "errors": [
+        "pmmy-mudra-loan (https://www.jansamarth.in/): HTTP 403",
         "pmegp-loan (https://www.kviconline.gov.in/pmegpeportal/): fetch failed",
+        "pm-vidyalaxmi-education-loan (https://pmvidyalaxmi.co.in/): This operation was aborted",
+        "pm-surya-ghar (https://pmsuryaghar.gov.in/): HTTP 403",
+        "ayushman-vay-vandana (https://beneficiary.nha.gov.in/): HTTP 403",
         "nsp-scholarships (https://scholarships.gov.in/): HTTP 404",
-        "pm-vishwakarma (https://pmvishwakarma.gov.in/): HTTP 404"
+        "pm-vishwakarma (https://pmvishwakarma.gov.in/): This operation was aborted"
       ],
       "total": 8,
-      "duration_ms": 11994
+      "duration_ms": 48869
     }
   },
   "build": {
