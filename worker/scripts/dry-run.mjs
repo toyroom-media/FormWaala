@@ -52,7 +52,7 @@ function parseXml(xml, limit = 15) {
       const controller = new AbortController();
       const t = setTimeout(() => controller.abort(), 12000);
       const res = await fetch(feed, {
-        headers: { 'User-Agent': 'FormWaalaJobBot/1.0 (+https://formwaala.pages.dev/jobs)' },
+        headers: { 'User-Agent': 'FormWaalaJobBot/1.0 (+https://formwaala.com/jobs)' },
         signal: controller.signal,
       });
       clearTimeout(t);
