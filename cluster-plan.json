@@ -1,0 +1,48 @@
+{
+  "site": "https://formwaala.com",
+  "method": "intent-based (from live 923-page architecture; no DataForSEO SERP overlap API configured)",
+  "generated": "2026-12-31",
+  "totalLivePages": 923,
+  "clusters": [
+    {
+      "name": "Photo, Signature & PDF Form Tools",
+      "pillar": "/tools/",
+      "intent": "Transactional / Utility",
+      "liveSpokes": 38,
+      "supportingGuides": 7,
+      "keyGaps": ["Hindi/regional preset guides", "Postcard 4x6 NEET dedicated guide"]
+    },
+    {
+      "name": "Govt Jobs, Admit Cards & Results",
+      "pillar": "/jobs/",
+      "intent": "Navigational / Informational",
+      "liveSpokes": 173,
+      "supportingGuides": 7,
+      "keyGaps": ["ITI/Diploma job hub", "State Police physical standards hub"]
+    },
+    {
+      "name": "Competitive Exams & Syllabus",
+      "pillar": "/exams/",
+      "intent": "Informational",
+      "liveSpokes": 208,
+      "supportingGuides": 5,
+      "keyGaps": ["Syllabus PDF & previous-year pattern deep tables for next 25 exams"]
+    },
+    {
+      "name": "Govt Schemes, Subsidies & Loans",
+      "pillar": "/schemes/",
+      "intent": "Informational / Transactional",
+      "liveSpokes": 467,
+      "supportingGuides": 6,
+      "keyGaps": ["Sector hubs (/schemes/students/, /schemes/farmers/, /schemes/business/)"]
+    },
+    {
+      "name": "Comparisons & Alternatives",
+      "pillar": "/compare/",
+      "intent": "Commercial Investigation",
+      "liveSpokes": 4,
+      "supportingGuides": 0,
+      "keyGaps": ["DigiLocker vs on-device PDF organizer", "NSDL vs UTIITSL PAN application comparison"]
+    }
+  ]
+}
