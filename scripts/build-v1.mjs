@@ -618,10 +618,26 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
   );
   trackUrl('/jobs/', '0.95', 'daily');
 
-  for (const j of JOBS) {
+  for (let jobIdx = 0; jobIdx < JOBS.length; jobIdx++) {
+    const j = JOBS[jobIdx];
     const preset = PRESETS.find(p => p.slug === j.preset_slug) || PRESETS[0];
     const exam = EXAMS.find(e => e.slug === j.exam_slug);
-    const relatedJobs = JOBS.filter(x => x.slug !== j.slug && (x.exam_slug === j.exam_slug || x.qualification === j.qualification)).slice(0, 4);
+    const sameBoard = JOBS.filter(x => x.slug !== j.slug && x.board === j.board);
+    const sameExam = JOBS.filter(x => x.slug !== j.slug && x.board !== j.board && x.exam_slug === j.exam_slug && x.tag === j.tag);
+    const sameTier = JOBS.filter(x => x.slug !== j.slug && x.board !== j.board && x.tag === j.tag && x.qualification === j.qualification);
+    const relatedSet = [];
+    const seenRel = new Set([j.slug]);
+    const pushRel = arr => { for (const item of arr) { if (relatedSet.length >= 4) break; if (!seenRel.has(item.slug)) { seenRel.add(item.slug); relatedSet.push(item); } } };
+    pushRel(sameBoard);
+    pushRel(sameExam);
+    if (relatedSet.length < 4 && sameTier.length) {
+      const start = (jobIdx * 3) % sameTier.length;
+      const rotated = [...sameTier.slice(start), ...sameTier.slice(0, start)];
+      pushRel(rotated);
+    }
+    const relatedJobs = relatedSet;
+    const isSscJob = /ssc/i.test(`${j.board} ${j.title_en}`);
+    const presetLabel = !isSscJob && /^ssc/i.test(preset.title_en) ? `Passport Photo & Sign Resizer (${preset.dims || 'JPG'})` : preset.title_en;
     const closedBanner =
       j.status === 'closed'
         ? `<div class="fw-disclaimer-box" style="margin-bottom:1.25rem;"><strong data-en="${esc(EN.jobs.closed_title)}" data-hi="${esc(HI.jobs.closed_title)}">${esc(EN.jobs.closed_title)}</strong> <span data-en="${esc(EN.jobs.closed_body)}" data-hi="${esc(HI.jobs.closed_body)}">${esc(EN.jobs.closed_body)}</span></div>`
@@ -724,8 +740,8 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 
       <div id="important-links" class="fw-card" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.25rem;">
         <div>
-          <h2 class="fw-h2">${esc(preset.title_en)}</h2>
-          <p>${esc(preset.summary_en)}</p>
+          <h2 class="fw-h2">${esc(presetLabel)}</h2>
+          <p>${esc(!isSscJob && /^ssc/i.test(preset.title_en) ? `Prepare JPG photo and signature for ${j.board} online forms on your device.` : preset.summary_en)}</p>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
           <a href="/tools/presets/${preset.slug}/" class="fw-btn-primary">Resize →</a>
