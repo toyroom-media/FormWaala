@@ -12,6 +12,7 @@ const JOBS = readJson('jobs.json');
 const EXAMS = readJson('exams.json');
 const PRESETS = readJson('presets.json');
 const SCHEMES = readJson('schemes.json');
+const BLOG = fs.existsSync(path.join(ROOT, 'src/data/blog.json')) ? readJson('blog.json') : [];
 const SYNC_META = fs.existsSync(path.join(ROOT, 'src/data/sync-meta.json')) ? readJson('sync-meta.json') : {};
 const EN = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/i18n/en.json'), 'utf8'));
 const HI = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/i18n/hi.json'), 'utf8'));
@@ -129,6 +130,10 @@ const SEARCH_INDEX = [
   ...SCHEMES.map(sc => ({
     t: sc.title_en, th: sc.title_hi, b: sc.kind === 'loan' ? 'Loan' : 'Scheme', bh: sc.kind === 'loan' ? 'लोन' : 'योजना', u: `/schemes/${sc.slug}/`,
     s: `${sc.title_en} ${sc.title_hi} ${sc.sector} ${sc.level || ''} ${sc.state || ''} ${sc.category || ''} ${sc.kind} ${sc.summary_en}`.toLowerCase(),
+  })),
+  ...BLOG.map(post => ({
+    t: post.title_en, th: post.title_hi, b: 'Guide', bh: 'गाइड', u: `/blog/${post.slug}/`,
+    s: `${post.title_en} ${post.title_hi} ${post.category} ${post.summary_en}`.toLowerCase(),
   })),
 ];
 writeFile('assets/search-index.js', `window.FW_SEARCH_INDEX = ${JSON.stringify(SEARCH_INDEX)};\n`);
@@ -269,6 +274,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
           <a href="/exams/" class="hover:underline" data-en="${esc(EN.nav.exams)}" data-hi="${esc(HI.nav.exams)}">${esc(EN.nav.exams)}</a>
           <a href="/tools/" class="hover:underline" data-en="${esc(EN.nav.tools)}" data-hi="${esc(HI.nav.tools)}">${esc(EN.nav.tools)}</a>
           <a href="/schemes/" class="hover:underline" data-en="${esc(EN.nav.schemes_short)}" data-hi="${esc(HI.nav.schemes_short)}">${esc(EN.nav.schemes_short)}</a>
+          <a href="/blog/" class="hover:underline" data-en="Guides" data-hi="गाइड">Guides</a>
           <a href="/trust/" class="fw-link" data-en="${esc(EN.chrome.trust_link)}" data-hi="${esc(HI.chrome.trust_link)}">${esc(EN.chrome.trust_link)}</a>
         </div>
       </div>
@@ -1584,6 +1590,159 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
 }
 
 /* =========================================================================
+   6b. BLOG / VISUAL GUIDES (/blog/ & /blog/{slug}/)
+   ========================================================================= */
+if (BLOG.length > 0) {
+  const cats = ['all', 'Photo & PDF', 'Jobs & Exams', 'Schemes & Loans', 'Safety'];
+  const catHi = { all: 'सभी', 'Photo & PDF': 'फोटो व PDF', 'Jobs & Exams': 'नौकरी व परीक्षा', 'Schemes & Loans': 'योजनाएं व लोन', Safety: 'सुरक्षा' };
+  const blogHubBody = `
+    <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <strong>Guides</strong></nav>
+    <div style="margin-bottom:1.25rem;">
+      <h1 class="fw-h1" data-en="Visual Guides" data-hi="आसान गाइड">Visual Guides</h1>
+      <p class="fw-sub" data-en="Specs tables · Checklists · Official links" data-hi="साइज़ टेबल · चेकलिस्ट · आधिकारिक लिंक">Specs tables · Checklists · Official links</p>
+    </div>
+    <div class="fw-section-head">
+      <div class="fw-pill-strip" role="group" aria-label="Guide categories">
+        ${cats.map((c, i) => `<button type="button" class="fw-chip" data-fgroup-btn="${esc(c)}" aria-pressed="${i === 0}" data-en="${c === 'all' ? `All (${BLOG.length})` : esc(c)}" data-hi="${c === 'all' ? `सभी (${BLOG.length})` : esc(catHi[c] || c)}">${c === 'all' ? `All (${BLOG.length})` : esc(c)}</button>`).join('')}
+      </div>
+      <span id="fw-filter-count" class="fw-badge fw-badge-slate">${BLOG.length} shown</span>
+    </div>
+    <div class="fw-grid-3">
+      ${BLOG.map(post => `<a href="/blog/${post.slug}/" data-filter-item data-fgroup="${esc(post.category)}" data-fsearch="${esc(`${post.title_en} ${post.title_hi} ${post.category} ${post.summary_en}`)}" class="fw-card fw-card-hub">
+        <div class="fw-card-stack">
+          <div class="fw-meta-row">
+            <span class="fw-badge fw-badge-blue" data-en="${esc(post.category)}" data-hi="${esc(post.category_hi || post.category)}">${esc(post.category)}</span>
+            <span class="fw-badge fw-badge-slate">${esc(post.read_time)}</span>
+          </div>
+          <h2 class="fw-card-title" data-en="${esc(post.title_en)}" data-hi="${esc(post.title_hi || post.title_en)}">${esc(post.title_en)}</h2>
+          <p class="fw-card-desc">${esc(post.summary_en)}</p>
+        </div>
+        <div class="fw-card-foot">
+          <span>${esc(fmtDate(post.published))}</span>
+          <span class="fw-link">Read →</span>
+        </div>
+      </a>`).join('')}
+    </div>
+  `;
+  writeFile(
+    'blog/index.html',
+    pageShell({
+      route: '/blog/',
+      nav: 'blog',
+      title: 'Visual Guides — Photo Size, Jobs & Schemes | FormWaala',
+      description: 'Quick visual guides for Indian govt exam photo sizes, PDF compression, 10th/12th govt jobs, PM Mudra, PMAY, NSP & safety checklists.',
+      jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'FormWaala Guides', url: `${SITE_URL}/blog/` },
+      body: blogHubBody,
+    })
+  );
+  trackUrl('/blog/', '0.9', 'weekly', today, 'blog');
+
+  for (const post of BLOG) {
+    const related = BLOG.filter(p => p.slug !== post.slug && p.category === post.category).slice(0, 3);
+    const more = related.length < 3 ? [...related, ...BLOG.filter(p => p.slug !== post.slug && !related.includes(p)).slice(0, 3 - related.length)] : related;
+    const postBody = `
+      <nav class="fw-breadcrumb" aria-label="Breadcrumb"><a href="/">FormWaala</a> <span>/</span> <a href="/blog/">Guides</a> <span>/</span> <strong>${esc(post.category)}</strong></nav>
+      <header style="margin-bottom:1.25rem;">
+        <div class="fw-meta-row" style="margin-bottom:0.5rem;">
+          <span class="fw-badge fw-badge-blue" data-en="${esc(post.category)}" data-hi="${esc(post.category_hi || post.category)}">${esc(post.category)}</span>
+          <span class="fw-badge fw-badge-slate">${esc(post.read_time)}</span>
+          <span class="fw-badge fw-badge-green">Updated ${esc(fmtDate(post.published))}</span>
+        </div>
+        <h1 class="fw-h1" data-en="${esc(post.title_en)}" data-hi="${esc(post.title_hi || post.title_en)}">${esc(post.title_en)}</h1>
+        <p class="fw-sub">${esc(post.summary_en)}</p>
+      </header>
+
+      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.25rem;">
+        ${(post.quick_facts || []).map(f => `<span class="fw-trust-pill">${esc(f)}</span>`).join('')}
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:0.625rem;margin-bottom:1.5rem;">
+        ${(post.cta_links || []).map(l => `<a href="${esc(l.href)}" class="${l.primary ? 'fw-btn-primary' : 'fw-btn-secondary'}">${esc(l.label)}</a>`).join('')}
+      </div>
+
+      ${post.table ? `<section class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;">${esc(post.table.caption)}</h2>
+        <div class="fw-table-wrap">
+          <table class="fw-table">
+            <thead><tr>${post.table.headers.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+            <tbody>${post.table.rows.map(r => `<tr>${r.map((c, ci) => `<td>${ci === 0 ? `<strong>${esc(c)}</strong>` : esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>
+          </table>
+        </div>
+      </section>` : ''}
+
+      <section class="fw-grid-2" style="margin-bottom:1.25rem;">
+        <div class="fw-card">
+          <h2 class="fw-h2" style="margin-bottom:0.75rem;">3 Steps</h2>
+          <ol style="margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:0.5rem;font-size:0.9rem;line-height:1.55;color:#334155;">
+            ${(post.steps || []).map(s => `<li>${esc(s)}</li>`).join('')}
+          </ol>
+        </div>
+        <div class="fw-card">
+          <h2 class="fw-h2" style="margin-bottom:0.75rem;">Quick Tips</h2>
+          <ul style="margin:0;padding-left:1.25rem;list-style:disc;display:flex;flex-direction:column;gap:0.5rem;font-size:0.9rem;line-height:1.55;color:#334155;">
+            ${(post.tips || []).map(t => `<li>${esc(t)}</li>`).join('')}
+          </ul>
+        </div>
+      </section>
+
+      <section class="fw-card" style="margin-bottom:1.25rem;">
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;">FAQs</h2>
+        <div style="display:grid;gap:0.5rem;">
+          ${(post.faqs || []).map(f => `<details style="border:1px solid #e2e8f0;border-radius:10px;padding:0.75rem 1rem;"><summary style="font-weight:700;font-size:0.9rem;cursor:pointer;">${esc(f.q)}</summary><p style="font-size:0.875rem;color:#475569;margin-top:0.5rem;line-height:1.6;">${esc(f.a)}</p></details>`).join('')}
+        </div>
+      </section>
+
+      <section>
+        <h2 class="fw-h2" style="margin-bottom:0.75rem;">More Guides</h2>
+        <div class="fw-grid-3">
+          ${more.map(r => `<a href="/blog/${r.slug}/" class="fw-card fw-card-hub">
+            <span class="fw-badge fw-badge-blue" style="width:fit-content;">${esc(r.category)}</span>
+            <h3 class="fw-card-title">${esc(r.title_en)}</h3>
+            <span class="fw-link" style="font-size:0.8125rem;">Read →</span>
+          </a>`).join('')}
+        </div>
+      </section>
+    `;
+    writeFile(
+      `blog/${post.slug}/index.html`,
+      pageShell({
+        route: `/blog/${post.slug}/`,
+        nav: 'blog',
+        title: `${post.title_en} | FormWaala`,
+        description: post.summary_en,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            breadcrumbLd([['Home', '/'], ['Guides', '/blog/'], [post.title_en, `/blog/${post.slug}/`]]),
+            {
+              '@type': 'Article',
+              headline: post.title_en,
+              description: post.summary_en,
+              datePublished: isoOrToday(post.published),
+              dateModified: isoOrToday(post.published),
+              author: { '@type': 'Organization', name: 'FormWaala', url: SITE_URL },
+              publisher: { '@type': 'Organization', name: 'FormWaala', logo: { '@type': 'ImageObject', url: `${SITE_URL}/icon-512.png` } },
+              mainEntityOfPage: `${SITE_URL}/blog/${post.slug}/`,
+              image: `${SITE_URL}/og-default.png`,
+            },
+            {
+              '@type': 'FAQPage',
+              mainEntity: (post.faqs || []).map(f => ({
+                '@type': 'Question',
+                name: f.q,
+                acceptedAnswer: { '@type': 'Answer', text: f.a },
+              })),
+            },
+          ],
+        },
+        body: postBody,
+      })
+    );
+    trackUrl(`/blog/${post.slug}/`, '0.8', 'monthly', post.published, 'blog');
+  }
+}
+
+/* =========================================================================
    7. robots.txt, Split Sitemaps + sitemap-index.xml + sitemap.xml & _redirects
    ========================================================================= */
 writeFile(
@@ -1600,7 +1759,7 @@ const buildUrlset = urls =>
 writeFile('sitemap.xml', buildUrlset(SITEMAP_URLS));
 
 // Split sitemaps + sitemap-index.xml (since total URLs > 100)
-const buckets = ['core', 'jobs', 'exams', 'tools', 'schemes'];
+const buckets = ['core', 'jobs', 'exams', 'tools', 'schemes', 'blog'];
 for (const b of buckets) {
   writeFile(`sitemap-${b}.xml`, buildUrlset(SITEMAP_URLS.filter(u => u.bucket === b)));
 }

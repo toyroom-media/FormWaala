@@ -1,0 +1,590 @@
+[
+  {
+    "slug": "passport-size-photo-size-india",
+    "category": "Photo & PDF",
+    "category_hi": "फोटो व PDF",
+    "title_en": "Passport Size Photo Size in cm, mm & Pixels (+ 4×6 Sheet)",
+    "title_hi": "पासपोर्ट साइज़ फोटो: cm, mm व पिक्सल (+ 4×6 शीट)",
+    "summary_en": "Exact Indian passport, visa, PAN & govt exam photo dimensions in cm, mm, inches, and 300 DPI pixels with free 4×6 print sheet tool.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["3.5 × 4.5 cm (Standard)", "300 DPI: 413 × 531 px", "4×6 Sheet: 8 Photos", "White / Light BG"],
+    "table": {
+      "caption": "Standard Photo Dimensions (India)",
+      "headers": ["Use Case", "Size (cm / mm)", "Pixels (300 DPI)", "File Limit"],
+      "rows": [
+        ["Indian Passport / Govt Forms", "3.5 × 4.5 cm (35×45 mm)", "413 × 531 px", "20–50 KB"],
+        ["PAN Card (NSDL / UTIITSL)", "2.5 × 3.5 cm (25×35 mm)", "295 × 413 px", "≤ 50 KB"],
+        ["US Visa / OCI / Square", "5.1 × 5.1 cm (2×2 in)", "600 × 600 px", "≤ 240 KB"],
+        ["4×6 Print Sheet", "10.2 × 15.2 cm (4×6 in)", "1200 × 1800 px", "JPG / PDF"]
+      ]
+    },
+    "steps": [
+      "Stand facing natural light with a plain white or light-blue wall behind you.",
+      "Open the FormWaala Passport Photo Maker and pick your exact size preset.",
+      "Download the single JPG or a ready-to-print 4×6 sheet (8 photos with cut lines)."
+    ],
+    "tips": [
+      "Keep eyes level and neutral expression — avoid glasses glare or heavy filters.",
+      "Print the 4×6 sheet at 100% scale (disable 'Fit to Page') at any cyber café."
+    ],
+    "cta_links": [
+      { "label": "Open Passport Photo Maker →", "href": "/tools/passport-photo-maker/", "primary": true },
+      { "label": "4×6 Print Sheet Preset", "href": "/tools/presets/passport-4x6-sheet/" }
+    ],
+    "faqs": [
+      { "q": "How many passport photos fit on a 4×6 sheet?", "a": "8 standard 3.5×4.5 cm photos fit cleanly on one 4×6 inch photo paper with cutting gaps." },
+      { "q": "What DPI is best for printing Indian passport photos?", "a": "300 DPI (413 × 531 pixels for 3.5×4.5 cm) gives sharp studio-grade prints." },
+      { "q": "Can I wear spectacles in govt exam photos?", "a": "Avoid tinted glasses or glare. Most portals like SSC and UPSC recommend removing spectacles if possible." }
+    ]
+  },
+  {
+    "slug": "resize-photo-to-20kb-50kb-online",
+    "category": "Photo & PDF",
+    "category_hi": "फोटो व PDF",
+    "title_en": "How to Resize Photo to 20KB–50KB Online (Phone & PC)",
+    "title_hi": "फोटो को 20KB–50KB में ऑनलाइन कैसे बदलें",
+    "summary_en": "Shrink any mobile photo to exactly 20 KB or 50 KB in seconds on your phone without losing sharpness or uploading to servers.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["100% On-Device", "JPG / PNG / WebP", "Zero Watermark", "Works on 4G"],
+    "table": {
+      "caption": "Common KB Targets for Indian Portals",
+      "headers": ["Portal / Document", "Photo Limit", "Signature Limit", "Format"],
+      "rows": [
+        ["SSC (CGL / CHSL / GD / MTS)", "20–50 KB", "10–20 KB", "JPG"],
+        ["UPSC CSE / NDA / CDS", "20–300 KB", "20–300 KB", "JPG"],
+        ["RRB NTPC / Group D / ALP", "30–70 KB", "30–70 KB", "JPG"],
+        ["IBPS / SBI Bank Exams", "20–50 KB", "10–20 KB", "JPG"]
+      ]
+    },
+    "steps": [
+      "Open Photo Resizer on FormWaala — no app install or login needed.",
+      "Pick your photo from Gallery and set target KB (e.g., 20 KB or 50 KB).",
+      "Check the live size preview and tap Download JPG."
+    ],
+    "tips": [
+      "Crop tightly around face & shoulders first so the face stays crisp at lower KB.",
+      "Always save as JPG (not PNG) for smaller file size and universal portal acceptance."
+    ],
+    "cta_links": [
+      { "label": "Open Photo Resizer →", "href": "/tools/photo-resizer-200kb/", "primary": true },
+      { "label": "Signature Resizer", "href": "/tools/signature-resizer/" }
+    ],
+    "faqs": [
+      { "q": "Are my photos uploaded to a server?", "a": "No. FormWaala resizes everything inside your browser — your photo never leaves your phone or PC." },
+      { "q": "Why does my portal still say 'file too large'?", "a": "Check exact units (KB vs MB) and ensure you downloaded the compressed JPG rather than the original file." },
+      { "q": "How do I avoid a blurry photo at 20 KB?", "a": "Start with good lighting, crop extra background, and keep pixel dimensions around 200×230 to 413×531 px." }
+    ]
+  },
+  {
+    "slug": "compress-pdf-below-200kb-without-blur",
+    "category": "Photo & PDF",
+    "category_hi": "फोटो व PDF",
+    "title_en": "How to Compress PDF Under 200KB Without Blur",
+    "title_hi": "PDF को बिना धुंधला किए 200KB से कम कैसे करें",
+    "summary_en": "Quick guide to shrinking Aadhaar, marksheets, caste certificates, and income proof PDFs below 100 KB, 200 KB, or 500 KB safely.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["Target: 100–500 KB", "No Uploads", "Keep Text Readable", "Works on Mobile"],
+    "table": {
+      "caption": "Typical Govt Portal PDF Limits",
+      "headers": ["Document Type", "Common Limit", "Best Mode"],
+      "rows": [
+        ["PAN / Caste / Income Certificate", "200–300 KB", "Grayscale / 150 DPI"],
+        ["10th / 12th Marksheet", "100–500 KB", "150 DPI Color or Gray"],
+        ["UPSC / State PSC Uploads", "20–300 KB", "Balanced"],
+        ["Scholarship / NSP Docs", "200 KB", "Clear Scan + Compress"]
+      ]
+    },
+    "steps": [
+      "Crop dark desk edges around your document photo before saving as PDF.",
+      "Open FormWaala PDF Compressor and pick your PDF file.",
+      "Select Balanced or Strong compression, inspect text clarity, and download."
+    ],
+    "tips": [
+      "Avoid shooting documents in dim yellow light — bright daylight shrinks PDFs dramatically.",
+      "Need to combine front & back of Aadhaar? Merge into 1 PDF first, then compress."
+    ],
+    "cta_links": [
+      { "label": "Open PDF Compressor →", "href": "/tools/pdf-compressor/", "primary": true },
+      { "label": "Merge PDF", "href": "/tools/pdf-merge/" },
+      { "label": "PDF Scanner", "href": "/tools/pdf-scanner/" }
+    ],
+    "faqs": [
+      { "q": "Is it safe to compress Aadhaar or PAN PDFs here?", "a": "Yes. Everything runs locally on your phone or PC with zero server uploads." },
+      { "q": "Can I unlock a password-protected e-Aadhaar PDF first?", "a": "Save a print-to-PDF copy after unlocking on your device, then compress it safely." },
+      { "q": "What if my PDF is still over 200 KB?", "a": "Use fewer pages, switch to grayscale, or re-scan at 150 DPI instead of 300+ DPI." }
+    ]
+  },
+  {
+    "slug": "ssc-photo-signature-size-rules",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "SSC Photo & Signature Size Rules (CGL, CHSL, GD, MTS)",
+    "title_hi": "SSC फोटो व सिग्नेचर साइज़ नियम (CGL, CHSL, GD, MTS)",
+    "summary_en": "Official ssc.gov.in live photo & signature upload limits for CGL, CHSL, MTS, GD, CPO & JE — plus common rejection mistakes to avoid.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["Live Webcam Photo", "Sign: 10–20 KB", "Sign: 4×2 cm", "Black/Blue Ink"],
+    "table": {
+      "caption": "SSC Official Upload Specifications (ssc.gov.in)",
+      "headers": ["Item", "Size / Limit", "Dimensions", "Key Rule"],
+      "rows": [
+        ["Candidate Photo", "Live capture on portal", "Auto-captured", "Plain light BG, no cap/glasses"],
+        ["Signature", "10–20 KB (JPG)", "4.0 × 2.0 cm (6×2 on some)", "Horizontal, crisp ink, not blurred"]
+      ]
+    },
+    "steps": [
+      "Sign on plain white unlined paper using black or dark blue ballpoint pen.",
+      "Crop tightly around the signature with even white margin.",
+      "Resize to 10–20 KB JPG using FormWaala's SSC Signature Preset."
+    ],
+    "tips": [
+      "Never upload a signature written in ALL CAPS or on ruled notebook paper.",
+      "Check both kb limit AND horizontal aspect ratio so the preview isn't stretched."
+    ],
+    "cta_links": [
+      { "label": "SSC Signature Preset (10–20 KB) →", "href": "/tools/presets/ssc-cgl-signature/", "primary": true },
+      { "label": "SSC CGL Guide", "href": "/exams/ssc-cgl/" },
+      { "label": "Latest SSC Jobs", "href": "/jobs/" }
+    ],
+    "faqs": [
+      { "q": "Does SSC accept uploaded photo files now?", "a": "On the unified ssc.gov.in portal, SSC uses live webcam/app photo capture for most new notifications — always follow the active notice." },
+      { "q": "What is the exact SSC signature size limit?", "a": "10 KB to 20 KB in JPEG/JPG format." },
+      { "q": "Which ink color should I use?", "a": "Black or dark blue pen on plain white paper gives the clearest scan." }
+    ]
+  },
+  {
+    "slug": "pan-card-photo-signature-size-nsdl-uti",
+    "category": "Photo & PDF",
+    "category_hi": "फोटो व PDF",
+    "title_en": "PAN Card Photo & Signature Size (NSDL & UTIITSL)",
+    "title_hi": "पैन कार्ड फोटो व सिग्नेचर साइज़ (NSDL / UTIITSL)",
+    "summary_en": "Exact photo, signature, and supporting PDF size limits for Protean (NSDL) and UTIITSL PAN card new applications and corrections.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["Photo: ≤ 50 KB", "Sign: ≤ 50 KB", "PDF: ≤ 300 KB", "200–300 DPI"],
+    "table": {
+      "caption": "NSDL (Protean) vs UTIITSL Upload Limits",
+      "headers": ["Portal", "Photo Spec", "Signature Spec", "Support PDF"],
+      "rows": [
+        ["NSDL / Protean", "3.5×2.5 cm · ≤ 50 KB JPG", "2×4.5 cm · ≤ 50 KB JPG", "≤ 300 KB PDF"],
+        ["UTIITSL", "213×213 px · ≤ 30 KB JPG", "400×200 px · ≤ 60 KB JPG", "≤ 2 MB PDF"]
+      ]
+    },
+    "steps": [
+      "Check whether your application is on Protean (NSDL) or UTIITSL.",
+      "Resize photo & signature using the PAN Card Preset on FormWaala.",
+      "Compress Aadhaar/ID proof PDF under 300 KB before uploading."
+    ],
+    "tips": [
+      "Match your signature style consistently with your Aadhaar/bank records.",
+      "Use white background and straight-on lighting for fastest approval."
+    ],
+    "cta_links": [
+      { "label": "PAN Card Photo Preset →", "href": "/tools/presets/pan-card-photo/", "primary": true },
+      { "label": "Compress Proof PDF", "href": "/tools/pdf-compressor/" }
+    ],
+    "faqs": [
+      { "q": "Why does UTIITSL reject my photo?", "a": "UTIITSL strictly checks 213×213 px square dimensions and 30 KB max size." },
+      { "q": "Is signature mandatory in black ink?", "a": "Black ink on plain white paper is recommended for the cleanest printed PAN card." },
+      { "q": "Are NSDL and UTIITSL limits identical?", "a": "No — use the table above to match whichever portal you applied through." }
+    ]
+  },
+  {
+    "slug": "jpg-to-pdf-merge-pages-on-phone",
+    "category": "Photo & PDF",
+    "category_hi": "फोटो व PDF",
+    "title_en": "How to Convert JPG to PDF & Merge Pages on Phone",
+    "title_hi": "फोन से JPG को PDF बनाएं और पेज जोड़ें",
+    "summary_en": "Turn phone photos of marksheets, Aadhaar, and certificates into one clean multi-page PDF without watermark or app downloads.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["Multi-Page PDF", "No Watermark", "Reorder Pages", "100% Free"],
+    "table": {
+      "caption": "Which Tool Should You Use?",
+      "headers": ["Task", "Best FormWaala Tool", "Output"],
+      "rows": [
+        ["Scan paper docs with camera", "PDF Scanner", "Clean PDF"],
+        ["Combine 2+ existing PDFs", "Merge PDF", "1 Single PDF"],
+        ["Convert JPG / PNG / WebP", "File Converter", "JPG / PNG / PDF"],
+        ["Shrink final PDF under 200 KB", "PDF Compressor", "Upload-ready PDF"]
+      ]
+    },
+    "steps": [
+      "Capture each document flat in daylight without shadows.",
+      "Open PDF Scanner or Merge PDF on FormWaala and add your pages in order.",
+      "Download the combined PDF and compress it if the portal has a KB cap."
+    ],
+    "tips": [
+      "Always name your file cleanly (e.g., `10th-marksheet.pdf`) before uploading.",
+      "Open the downloaded PDF once to confirm no page is upside down."
+    ],
+    "cta_links": [
+      { "label": "Open PDF Scanner →", "href": "/tools/pdf-scanner/", "primary": true },
+      { "label": "Merge PDF", "href": "/tools/pdf-merge/" },
+      { "label": "File Converter", "href": "/tools/file-converter/" }
+    ],
+    "faqs": [
+      { "q": "Does FormWaala add any watermark?", "a": "Never. All generated PDFs are clean and watermark-free." },
+      { "q": "How many pages can I merge?", "a": "You can merge multiple documents directly inside your browser depending on device memory." },
+      { "q": "Can I combine Aadhaar front and back on one PDF?", "a": "Yes — pick both photos in PDF Scanner or convert and merge into one file." }
+    ]
+  },
+  {
+    "slug": "10th-pass-govt-jobs-india-list",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "10th Pass Govt Jobs in India: Top Exams & Roles",
+    "title_hi": "10वीं पास सरकारी नौकरियाँ: प्रमुख भर्ती व परीक्षाएं",
+    "summary_en": "Clean overview of major matriculation-level central & state government jobs including SSC MTS, GD, Railway Group D, India Post GDS, and CAPFs.",
+    "read_time": "3 min",
+    "published": "2026-12-31",
+    "quick_facts": ["Age: 18–25/33 yrs", "29+ Live Listings", "Central & State", "Official Links Only"],
+    "table": {
+      "caption": "Top Recurring 10th Pass Recruitments",
+      "headers": ["Recruitment", "Board", "Selection Mode", "Official Portal"],
+      "rows": [
+        ["India Post GDS", "Dept. of Posts", "Class 10 Merit (No Exam)", "indiapostgdsonline.gov.in"],
+        ["SSC MTS & Havaldar", "SSC", "CBT (+ PET for Havaldar)", "ssc.gov.in"],
+        ["SSC GD Constable", "SSC / CAPFs", "CBT + PET/PST", "ssc.gov.in"],
+        ["Railway Group D (Level-1)", "RRB / RRC", "CBT + PET", "rrbapply.gov.in"],
+        ["BSF / CRPF / CISF Tradesman", "CAPFs", "PET/PST + Written + Trade", "Official Force Portals"]
+      ]
+    },
+    "steps": [
+      "Keep your 10th marksheet, Aadhaar, caste/EWS certificate, and photo ready.",
+      "Filter FormWaala Jobs by '10th' to find open notifications and last dates.",
+      "Apply strictly on the official .gov.in link listed on each job page."
+    ],
+    "tips": [
+      "Adding an ITI certificate unlocks extra Railway Apprentice, DRDO, and Navy Tradesman vacancies.",
+      "Watch physical standards (height/chest/running) for Police and CAPF posts."
+    ],
+    "cta_links": [
+      { "label": "Browse 10th Pass Jobs →", "href": "/jobs/", "primary": true },
+      { "label": "India Post GDS", "href": "/jobs/india-post-gds-recruitment/" },
+      { "label": "SSC MTS Guide", "href": "/jobs/ssc-mts-havaldar-recruitment/" }
+    ],
+    "faqs": [
+      { "q": "Are there 10th pass govt jobs without a written exam?", "a": "Yes — India Post GDS and most Railway/PSU Act Apprentice drives select candidates on Class 10 / ITI merit." },
+      { "q": "What is the minimum age for 10th pass govt jobs?", "a": "Generally 18 years (with upper age relaxation for OBC/SC/ST/PwBD as per rules)." },
+      { "q": "Can girls apply for SSC MTS, GDS, and Group D?", "a": "Yes — almost all central 10th pass vacancies are open to both male and female candidates." }
+    ]
+  },
+  {
+    "slug": "12th-pass-govt-jobs-india-list",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "12th Pass Govt Jobs: Defence, Police, SSC & Rail",
+    "title_hi": "12वीं पास सरकारी नौकरियाँ: डिफेंस, पुलिस, SSC व रेल",
+    "summary_en": "Best recurring intermediate-level government vacancies — SSC CHSL, Stenographer, NDA, Agniveer, RPF Constable, RRB NTPC UG, and State Police.",
+    "read_time": "3 min",
+    "published": "2026-12-31",
+    "quick_facts": ["Age: 16.5–28+ yrs", "29+ Live Listings", "Any Stream / PCM", "Typing Helps"],
+    "table": {
+      "caption": "Major 12th Pass Govt Job Streams",
+      "headers": ["Exam / Post", "Board", "Stream Needed", "Stage Summary"],
+      "rows": [
+        ["SSC CHSL (LDC / JSA / DEO)", "SSC", "Any (PCM for select DEO)", "Tier-I + Tier-II + Typing"],
+        ["SSC Stenographer C & D", "SSC", "Any", "CBT + Shorthand Skill"],
+        ["RRB NTPC Undergraduate", "RRB", "Any (50% min)", "CBT-1 + CBT-2 + Typing"],
+        ["UPSC NDA & NA", "UPSC", "Any (Army) / PCM (AF, Navy)", "Written + SSB Interview"],
+        ["State Police Constable", "State Boards", "Any", "Written + PET/PST"]
+      ]
+    },
+    "steps": [
+      "Build English/Hindi typing speed (35/30 wpm) — huge edge for LDC, Clerk & JSA posts.",
+      "Filter FormWaala Jobs by '12th' to track live openings and admit cards.",
+      "Prepare exact photo & signature sizes once using FormWaala presets."
+    ],
+    "tips": [
+      "PCM students qualify for extra high-pay entries like NDA Air Force/Navy and Coast Guard Navik GD.",
+      "Keep domicile & category certificates renewed annually."
+    ],
+    "cta_links": [
+      { "label": "Browse 12th Pass Jobs →", "href": "/jobs/", "primary": true },
+      { "label": "SSC CHSL", "href": "/jobs/ssc-chsl-10-plus-2-recruitment/" },
+      { "label": "RRB NTPC UG", "href": "/jobs/rrb-ntpc-undergraduate-recruitment/" }
+    ],
+    "faqs": [
+      { "q": "Which 12th pass govt job has the highest salary?", "a": "Officer entries like UPSC NDA & NA offer top Group-A officer pay; SSC CHSL/Steno Grade C are top clerical posts." },
+      { "q": "Is typing compulsory for all 12th pass jobs?", "a": "Only for clerical posts (CHSL, JSA, Clerk). Defence, Police, and RPF do not require typing." },
+      { "q": "Can Arts/Commerce students apply for NDA?", "a": "Yes — Army Wing accepts any 12th stream. Air Force & Navy require Physics and Mathematics." }
+    ]
+  },
+  {
+    "slug": "govt-exam-photo-signature-size-chart",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "UPSC, SSC, RRB, IBPS & NEET Photo Size Cheat Sheet",
+    "title_hi": "UPSC, SSC, RRB, IBPS व NEET फोटो साइज़ चार्ट",
+    "summary_en": "One-page master comparison chart of photo, signature, and background rules across India's top 5 recruitment & entrance portals.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["5 Major Portals", "Exact KB Limits", "Quick Tool Links", "Updated 2026"],
+    "table": {
+      "caption": "Master Exam Upload Specs Chart",
+      "headers": ["Exam / Body", "Photo Limit", "Signature Limit", "Background"],
+      "rows": [
+        ["SSC (CGL / CHSL / GD)", "Live webcam capture", "10–20 KB JPG", "Light plain"],
+        ["UPSC CSE / NDA / CDS", "20–300 KB JPG", "20–300 KB JPG", "White plain"],
+        ["RRB NTPC / ALP / JE", "30–70 KB JPG", "30–70 KB JPG", "Light plain"],
+        ["IBPS PO / Clerk / SBI", "20–50 KB JPG", "10–20 KB JPG", "Light / White"],
+        ["NEET UG (NTA)", "10–200 KB JPG", "4–30 KB JPG", "White (80% face)"]
+      ]
+    },
+    "steps": [
+      "Find your exam row in the chart above (or check the full 208-exam directory).",
+      "Open the matching FormWaala preset so KB & pixel limits load automatically.",
+      "Double-check the live preview before submitting your form."
+    ],
+    "tips": [
+      "Always verify the current year's official PDF notification — portals occasionally tighten live photo or background rules.",
+      "Bookmark this chart for quick cyber café reference."
+    ],
+    "cta_links": [
+      { "label": "Explore All 208 Exams →", "href": "/exams/", "primary": true },
+      { "label": "UPSC Photo Preset", "href": "/tools/presets/upsc-cse-photo/" },
+      { "label": "IBPS Photo Preset", "href": "/tools/presets/ibps-po-photo/" }
+    ],
+    "faqs": [
+      { "q": "Can I use one photo for SSC, UPSC, and IBPS?", "a": "You can reuse the original high-res photo, then export different KB/pixel copies for each portal (note SSC live capture)." },
+      { "q": "Do exams allow selfies or filters?", "a": "No — always use straight-on passport-style lighting with no beauty filters or sunglasses." },
+      { "q": "Where can I check specs for state PSC exams?", "a": "Search your state PSC inside FormWaala's 208-exam directory at /exams/." }
+    ]
+  },
+  {
+    "slug": "pm-mudra-loan-guide-limits-eligibility",
+    "category": "Schemes & Loans",
+    "category_hi": "योजनाएं व लोन",
+    "title_en": "PM Mudra Loan: Shishu, Kishore, Tarun & Tarun Plus",
+    "title_hi": "PM मुद्रा लोन: शिशु, किशोर, तरुण व तरुण प्लस",
+    "summary_en": "Complete quick guide to collateral-free PMMY business loans up to ₹20 lakh — loan categories, eligibility, papers, and official portal.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["Up to ₹20 Lakh", "No Collateral", "Small Business", "Official: udyamimitra.in"],
+    "table": {
+      "caption": "PMMY Mudra Loan Categories",
+      "headers": ["Category", "Loan Amount", "Best For"],
+      "rows": [
+        ["Shishu", "Up to ₹50,000", "New shops, carts & micro startups"],
+        ["Kishore", "₹50,001 to ₹5 Lakh", "Growing small businesses"],
+        ["Tarun", "₹5 Lakh to ₹10 Lakh", "Established MSMEs expanding"],
+        ["Tarun Plus", "₹10 Lakh to ₹20 Lakh", "Repeat borrowers with clean repayment"]
+      ]
+    },
+    "steps": [
+      "Prepare Aadhaar, PAN, address proof, business proof/Udyam, and 6-month bank statement.",
+      "Shrink supporting PDFs cleanly using FormWaala PDF Compressor.",
+      "Apply online via official udyamimitra.in / jansamarth.in or visit your nearest PSU/private bank."
+    ],
+    "tips": [
+      "There is NO agent commission required — never pay anyone promising guaranteed approval.",
+      "Tarun Plus requires clean repayment of a previous Tarun loan."
+    ],
+    "cta_links": [
+      { "label": "View PMMY Mudra Details →", "href": "/schemes/pmmy-mudra-loan/", "primary": true },
+      { "label": "Compress Loan PDFs", "href": "/tools/pdf-compressor/" }
+    ],
+    "faqs": [
+      { "q": "Is collateral required for PM Mudra Loan?", "a": "No — Mudra loans are collateral-free under CGTMSE/CGFMU coverage." },
+      { "q": "Who is eligible for Tarun Plus (₹20 lakh)?", "a": "Entrepreneurs who have successfully repaid a previous Tarun category loan." },
+      { "q": "What is the official Mudra apply portal?", "a": "Apply via udyamimitra.in, jansamarth.in, or directly at any scheduled bank branch." }
+    ]
+  },
+  {
+    "slug": "pmay-urban-2-eligibility-subsidy-docs",
+    "category": "Schemes & Loans",
+    "category_hi": "योजनाएं व लोन",
+    "title_en": "PM Awas Yojana Urban 2.0: Eligibility & Papers",
+    "title_hi": "PM आवास योजना शहरी 2.0: पात्रता व कागज़",
+    "summary_en": "Income slabs, vertical options (BLC, AHP, ISS), mandatory documents, and official apply portal for PMAY-Urban 2.0.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["EWS / LIG / MIG", "No Pucca House", "Aadhaar Linked", "pmaymis.gov.in"],
+    "table": {
+      "caption": "PMAY-U 2.0 Income Categories",
+      "headers": ["Category", "Annual Family Income", "Who Qualifies"],
+      "rows": [
+        ["EWS", "Up to ₹3 Lakh", "No pucca house anywhere in India"],
+        ["LIG", "₹3 Lakh – ₹6 Lakh", "No pucca house anywhere in India"],
+        ["MIG", "₹6 Lakh – ₹9 Lakh", "First-time homebuyers (ISS subsidy)"]
+      ]
+    },
+    "steps": [
+      "Verify your family does not already own a pucca house in India.",
+      "Keep Aadhaar, income proof, bank passbook, and land/property papers scanned as PDF.",
+      "Apply directly at pmaymis.gov.in or your municipal body / CSC center."
+    ],
+    "tips": [
+      "Use the female head of household as applicant or co-applicant where required.",
+      "Check status online only on pmaymis.gov.in — ignore fake WhatsApp links."
+    ],
+    "cta_links": [
+      { "label": "View PMAY-U 2.0 Guide →", "href": "/schemes/pmay-u-2/", "primary": true },
+      { "label": "PMAY Gramin (Rural)", "href": "/schemes/pmay-gramin/" }
+    ],
+    "faqs": [
+      { "q": "Who cannot apply for PMAY-U 2.0?", "a": "Families already owning a pucca house or who previously received central/state housing assistance." },
+      { "q": "Is there any fee to apply?", "a": "No govt fee on the official portal (nominal CSC service charge may apply if assisted)." },
+      { "q": "Where do I apply officially?", "a": "Only through pmaymis.gov.in or your urban local body." }
+    ]
+  },
+  {
+    "slug": "pm-surya-ghar-muft-bijli-yojana-subsidy",
+    "category": "Schemes & Loans",
+    "category_hi": "योजनाएं व लोन",
+    "title_en": "PM Surya Ghar Muft Bijli Yojana: Subsidy Slab",
+    "title_hi": "PM सूर्य घर मुफ्त बिजली योजना: सब्सिडी स्लैब",
+    "summary_en": "Rooftop solar subsidy chart (up to ₹78,000), electricity bill requirements, and official pmsuryaghar.gov.in application steps.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["Up to ₹78,000 Subsidy", "300 Free Units/mo", "Residential Roof", "pmsuryaghar.gov.in"],
+    "table": {
+      "caption": "Central Rooftop Solar Subsidy",
+      "headers": ["Solar Capacity", "Subsidy Amount", "Typical Home"],
+      "rows": [
+        ["1 kW", "₹30,000", "Small homes (up to 150 units/mo)"],
+        ["2 kW", "₹60,000", "Medium homes (150–300 units/mo)"],
+        ["3 kW or more", "₹78,000 (max cap)", "Larger homes (300+ units/mo)"]
+      ]
+    },
+    "steps": [
+      "Register on pmsuryaghar.gov.in using your state, DISCOM, and consumer number.",
+      "Submit rooftop application, get feasibility approval, and install via an empanelled vendor.",
+      "Upload net-meter details & bank proof — subsidy transfers directly via DBT."
+    ],
+    "tips": [
+      "Only choose DISCOM-empanelled vendors to remain eligible for subsidy.",
+      "Keep your electricity bill and bank passbook scan ready under 200 KB."
+    ],
+    "cta_links": [
+      { "label": "Explore Solar Schemes →", "href": "/schemes/", "primary": true },
+      { "label": "PDF Compressor", "href": "/tools/pdf-compressor/" }
+    ],
+    "faqs": [
+      { "q": "What is the maximum subsidy under PM Surya Ghar?", "a": "₹78,000 for 3 kW or higher residential rooftop systems." },
+      { "q": "Can I get a bank loan for the remaining cost?", "a": "Yes — low-interest collateral-free loans are available via participating banks and JanSamarth." },
+      { "q": "Where do I track my subsidy status?", "a": "Log in directly at pmsuryaghar.gov.in." }
+    ]
+  },
+  {
+    "slug": "nsp-national-scholarship-portal-guide",
+    "category": "Schemes & Loans",
+    "category_hi": "योजनाएं व लोन",
+    "title_en": "NSP Scholarship Guide: Eligibility, OTR & Docs",
+    "title_hi": "NSP छात्रवृत्ति गाइड: पात्रता, OTR व कागज़",
+    "summary_en": "How One-Time Registration (OTR), Aadhaar eKYC, income certificates, and document uploads work on scholarships.gov.in.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["OTR Mandatory", "DBT Bank Account", "Pre & Post-Matric", "scholarships.gov.in"],
+    "table": {
+      "caption": "Documents Required for NSP",
+      "headers": ["Document", "Purpose", "Format Tip"],
+      "rows": [
+        ["Aadhaar Card (seeded)", "OTR & DBT Payment", "Clear scan ≤ 200 KB"],
+        ["Income Certificate", "Eligibility check", "Issued by Tehsildar/SDM"],
+        ["Caste / Minority Cert.", "Reserved schemes", "Valid current certificate"],
+        ["Previous Marksheet", "Academic verification", "PDF under 200 KB"]
+      ]
+    },
+    "steps": [
+      "Generate your 14-digit OTR number using Aadhaar face-auth on scholarships.gov.in.",
+      "Pick your eligible Central, UGC, AICTE, or State scholarship scheme.",
+      "Upload clean PDF proofs and submit for institute verification."
+    ],
+    "tips": [
+      "Link your bank account with NPCI/Aadhaar DBT seeding early so payments don't bounce.",
+      "Double-check IFSC and institution code before final lock."
+    ],
+    "cta_links": [
+      { "label": "Browse Student Schemes →", "href": "/schemes/", "primary": true },
+      { "label": "Scan Docs to PDF", "href": "/tools/pdf-scanner/" }
+    ],
+    "faqs": [
+      { "q": "Is OTR mandatory for NSP scholarships?", "a": "Yes — One-Time Registration (OTR) is required for fresh and renewal applications." },
+      { "q": "Can I apply for two NSP schemes together?", "a": "Generally a student can avail only one government scholarship at a time." },
+      { "q": "What is the official NSP website?", "a": "Only scholarships.gov.in (free — never share OTP with agents)." }
+    ]
+  },
+  {
+    "slug": "neet-ug-jee-cuet-photo-signature-rules",
+    "category": "Jobs & Exams",
+    "category_hi": "नौकरी व परीक्षा",
+    "title_en": "NEET UG, JEE Main & CUET Photo & Sign Rules (NTA)",
+    "title_hi": "NEET UG, JEE Main व CUET फोटो व साइन नियम (NTA)",
+    "summary_en": "Exact NTA passport photo, postcard 4×6 photo, signature, and finger-impression size limits for NEET UG, JEE Main & CUET.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["Passport: 10–200 KB", "Postcard: 4×6 in", "Sign: 4–30 KB", "White Background"],
+    "table": {
+      "caption": "NTA Upload Requirements Summary",
+      "headers": ["Upload Item", "Size Limit", "Format", "Key Rule"],
+      "rows": [
+        ["Passport Photo", "10–200 KB", "JPG", "80% face visible, white BG"],
+        ["Postcard Photo (NEET)", "10–200 KB", "JPG (4×6 in)", "White BG, keep 2+ printed copies"],
+        ["Signature", "4–30 KB", "JPG", "Running hand on white paper"],
+        ["Category / PwD PDF", "50–300 KB", "PDF", "Clear readable scan"]
+      ]
+    },
+    "steps": [
+      "Take a straight-on photo against a plain white wall (both ears visible).",
+      "Use FormWaala NEET UG Preset to auto-hit exact KB limits.",
+      "Keep extra printed copies of the exact same photo for exam-day attendance sheet."
+    ],
+    "tips": [
+      "Check if the active NTA bulletin asks for Name & Date printed beneath the photo.",
+      "Verify live on exams.nta.ac.in before final payment."
+    ],
+    "cta_links": [
+      { "label": "Open NEET UG Preset →", "href": "/tools/presets/neet-ug-photo/", "primary": true },
+      { "label": "NEET Exam Guide", "href": "/exams/neet-ug/" }
+    ],
+    "faqs": [
+      { "q": "What is the postcard photo size for NEET UG?", "a": "4×6 inches, 10–200 KB JPG, with plain white background." },
+      { "q": "Can I wear spectacles in NTA photos?", "a": "Regular prescription glasses are allowed if there is no glare covering the eyes." },
+      { "q": "Are signatures in capital letters accepted?", "a": "No — NTA rejects signatures written in all capital letters." }
+    ]
+  },
+  {
+    "slug": "how-to-spot-fake-govt-job-websites",
+    "category": "Safety",
+    "category_hi": "सुरक्षा",
+    "title_en": "How to Spot Fake Govt Job Websites (.gov.in Checklist)",
+    "title_hi": "फर्जी सरकारी जॉब वेबसाइट कैसे पहचानें (.gov.in जांच)",
+    "summary_en": "5-second checklist to verify real Indian government portals, avoid OTP/UPI scams, and safely submit job or loan applications.",
+    "read_time": "2 min",
+    "published": "2026-12-31",
+    "quick_facts": ["Check .gov.in / .nic.in", "Zero OTP Calls", "No Personal UPI", "Verify Always"],
+    "table": {
+      "caption": "Real Govt Portal vs Fake Scam Site",
+      "headers": ["Check", "Real Official Portal", "Fake / Scam Warning"],
+      "rows": [
+        ["Web Domain", "Ends in .gov.in or .nic.in", ".com / .xyz / .online copycat URL"],
+        ["Payment Mode", "Integrated gateway on portal", "Personal UPI ID / QR on WhatsApp"],
+        ["Job Promise", "Written exam / merit rules", "'Guaranteed job / direct selection'"],
+        ["OTP / Phone Call", "Never asks OTP by call", "Calls asking for OTP or fee refund"]
+      ]
+    },
+    "steps": [
+      "Always inspect the full browser address bar before typing Aadhaar, PAN, or card details.",
+      "Cross-check recruitment notices on the board's main homepage (e.g., ssc.gov.in, upsc.gov.in).",
+      "Report suspected cyber fraud immediately at cybercrime.gov.in or dial 1930."
+    ],
+    "tips": [
+      "FormWaala is an independent helper site — we never collect fees, approve loans, or ask for OTPs.",
+      "Bookmark FormWaala's Official Portal Directory at /trust/."
+    ],
+    "cta_links": [
+      { "label": "View Official Portal Directory →", "href": "/trust/", "primary": true },
+      { "label": "Browse Verified Jobs", "href": "/jobs/" }
+    ],
+    "faqs": [
+      { "q": "Are all genuine Indian govt sites .gov.in?", "a": "Nearly all central and state portals use .gov.in or .nic.in (with select autonomous bodies like ibps.in, sbi.co.in, or .ac.in)." },
+      { "q": "Where do I report a fake job payment scam?", "a": "Call the national cybercrime helpline 1930 or file online at cybercrime.gov.in immediately." },
+      { "q": "Does FormWaala ever charge application fees?", "a": "No. FormWaala is 100% free and always links directly to the real official portal." }
+    ]
+  }
+]
