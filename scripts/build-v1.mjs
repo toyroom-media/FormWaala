@@ -14,6 +14,20 @@ const PRESETS = readJson('presets.json');
 const SCHEMES = readJson('schemes.json');
 const BLOG = fs.existsSync(path.join(ROOT, 'src/data/blog.json')) ? readJson('blog.json') : [];
 const TOOL_SEO = fs.existsSync(path.join(ROOT, 'src/data/tool-seo.json')) ? readJson('tool-seo.json') : {};
+const DEEP = fs.existsSync(path.join(ROOT, 'src/data/deep-details.json')) ? readJson('deep-details.json') : { jobs: {}, exams: {}, schemes: {} };
+const renderDeepTable = d => {
+  if (!d || !d.rows || !d.rows.length) return '';
+  return `<section class="fw-card" style="margin-bottom:1.25rem;">
+    <h2 class="fw-h2" style="margin-bottom:0.75rem;">${esc(d.heading)}</h2>
+    <div class="fw-table-wrap">
+      <table class="fw-table">
+        <thead><tr>${d.headers.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+        <tbody>${d.rows.map(r => `<tr>${r.map((c, i) => `<td>${i === 0 ? `<strong>${esc(c)}</strong>` : esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>
+      </table>
+    </div>
+    ${d.note ? `<p style="margin-top:0.75rem;">${esc(d.note)}</p>` : ''}
+  </section>`;
+};
 const SYNC_META = fs.existsSync(path.join(ROOT, 'src/data/sync-meta.json')) ? readJson('sync-meta.json') : {};
 const EN = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/i18n/en.json'), 'utf8'));
 const HI = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/i18n/hi.json'), 'utf8'));
@@ -677,6 +691,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
       </div>
 
+      ${renderDeepTable(DEEP.jobs?.[j.slug])}
       <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
         <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="${esc(EN.jobs.faqs_heading)}" data-hi="${esc(HI.jobs.faqs_heading)}">${esc(EN.jobs.faqs_heading)}</h2>
         <div style="display:flex;flex-direction:column;gap:0.75rem;">
@@ -918,6 +933,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
       </section>
 
+      ${renderDeepTable(DEEP.exams?.[e.slug])}
       <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
         <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="${esc(EN.jobs.faqs_heading)}" data-hi="${esc(HI.jobs.faqs_heading)}">${esc(EN.jobs.faqs_heading)}</h2>
         <div style="display:flex;flex-direction:column;gap:0.75rem;">
@@ -1374,6 +1390,7 @@ function pageShell({ route, nav, title, description, jsonLd, body, extraScripts 
         </div>
       </div>
 
+      ${renderDeepTable(DEEP.schemes?.[sc.slug])}
       <section id="faqs" class="fw-card" style="margin-bottom:1.25rem;">
         <h2 class="fw-h2" style="margin-bottom:0.75rem;" data-en="${esc(EN.jobs.faqs_heading)}" data-hi="${esc(HI.jobs.faqs_heading)}">${esc(EN.jobs.faqs_heading)}</h2>
         <div style="display:flex;flex-direction:column;gap:0.75rem;">

@@ -1,0 +1,471 @@
+{
+  "jobs": {
+    "up-police-si-sub-inspector": {
+      "heading": "Pay Scale, Age & Physical Standards",
+      "headers": ["Parameter", "Details"],
+      "rows": [
+        ["Pay Scale", "Level-6 (₹35,400–₹1,12,400) + allowances"],
+        ["Age Limit", "21–28 years (SC/ST/OBC UP relaxation per rules)"],
+        ["Male Height / Chest", "168 cm (ST 160 cm) · 79–84 cm"],
+        ["Female Height", "152 cm (ST 147 cm) · Min 40 kg"],
+        ["Running Test (PET)", "Male: 4.8 km in 28 min · Female: 2.4 km in 16 min"]
+      ],
+      "note": "Online written exam covers General Hindi, Law/Constitution/GK, Numerical Ability, and Reasoning (400 marks total)."
+    },
+    "bpssc-bihar-police-si-daroga": {
+      "heading": "Pay Level & PET Standards",
+      "headers": ["Parameter", "Details"],
+      "rows": [
+        ["Pay Level", "Level-6 (₹35,400–₹1,12,400)"],
+        ["Age Limit", "20–37 yrs (Male UR) · 20–40 yrs (Female UR/BC/EBC)"],
+        ["Running (PET)", "Male: 1.6 km in 6m30s · Female: 1 km in 6 min"],
+        ["High Jump / Long Jump", "Male: 4 ft / 12 ft · Female: 3 ft / 9 ft"]
+      ],
+      "note": "Selection includes Prelims (200 marks), Mains Paper-I Hindi (qualifying) + Paper-II GS (200 marks), and PET."
+    },
+    "esic-sso-udc-mts-recruitment": {
+      "heading": "Post-Wise Pay & Qualification",
+      "headers": ["Post", "7th CPC Level", "Qualification"],
+      "rows": [
+        ["SSO (Manager Gr-II)", "Level-7 (₹44,900–₹1,42,400)", "Graduate (Commerce/Law/Mgmt preferred)"],
+        ["Upper Division Clerk (UDC)", "Level-4 (₹25,500–₹81,100)", "Graduate + Computer proficiency"],
+        ["Stenographer", "Level-4 (₹25,500–₹81,100)", "12th + 80 wpm shorthand"],
+        ["MTS", "Level-1 (₹18,000–₹56,900)", "10th Pass (Matriculation)"]
+      ],
+      "note": "Preliminary scores are qualifying; final merit for SSO/UDC depends on Mains + Computer Skill Test."
+    },
+    "ctet-central-teacher-eligibility-test": {
+      "heading": "Paper Structure & Qualifying Marks",
+      "headers": ["Paper", "Teaching Level", "Min Qualifying Score"],
+      "rows": [
+        ["Paper-I (150 Marks)", "Primary (Classes I–V)", "60% UR (90/150) · 55% Reserved (82/150)"],
+        ["Paper-II (150 Marks)", "Elementary (Classes VI–VIII)", "60% UR (90/150) · 55% Reserved (82/150)"],
+        ["Validity", "Lifetime certificate", "Issued via DigiLocker"]
+      ],
+      "note": "Zero negative marking in both Paper-I and Paper-II (2.5 hours offline OMR exam)."
+    },
+    "kvs-prt-tgt-pgt-teacher-recruitment": {
+      "heading": "Teaching Post Pay Matrix",
+      "headers": ["Post", "7th CPC Level", "Basic Pay Range"],
+      "rows": [
+        ["PGT (Post Graduate Teacher)", "Level-8", "₹47,600–₹1,51,100"],
+        ["TGT (Trained Graduate Teacher)", "Level-7", "₹44,900–₹1,42,400"],
+        ["PRT (Primary Teacher)", "Level-6", "₹35,400–₹1,12,400"]
+      ],
+      "note": "Final merit combines CBT written test (70% weightage) and Demo Teaching + Interview (30% weightage)."
+    },
+    "emrs-teaching-non-teaching-recruitment": {
+      "heading": "Key Posts & Pay Levels",
+      "headers": ["Post", "Pay Level", "Qualification"],
+      "rows": [
+        ["Principal", "Level-12 (₹78,800+)", "PG + B.Ed + Experience"],
+        ["PGT", "Level-8 (₹47,600+)", "Master Degree + B.Ed"],
+        ["TGT / Hostel Warden", "Level-7 / Level-5", "Graduate + B.Ed + CTET (TGT)"],
+        ["JSA / Accountant", "Level-2 / Level-6", "12th + Typing / B.Com"]
+      ],
+      "note": "NESTS conducts OMR exams across regional centres; regional language competency applies for TGT/PGT."
+    },
+    "fci-assistant-grade-3-manager": {
+      "heading": "AG-III Stream-Wise Eligibility",
+      "headers": ["Stream", "Degree Required", "Pay Scale (IDA)"],
+      "rows": [
+        ["General / Depot", "Any Graduate + Computer use", "₹28,200–₹79,200"],
+        ["Accounts", "B.Com + Computer use", "₹28,200–₹79,200"],
+        ["Technical", "B.Sc Agri / Botany / Zoology / Chemistry", "₹28,200–₹79,200"],
+        ["Hindi", "BA Hindi + English elective", "₹28,200–₹79,200"]
+      ],
+      "note": "Phase-I is common screening (100 marks); Phase-II tests domain-specific Paper-II for Technical/Accounts/Hindi."
+    },
+    "isro-icrb-scientist-engineer-assistant": {
+      "heading": "Grade & Compensation Snapshot",
+      "headers": ["Post", "Pay Level", "Core Criterion"],
+      "rows": [
+        ["Scientist / Engineer SC", "Level-10 (₹56,100+)", "B.E./B.Tech (65% or 6.84 CGPA)"],
+        ["Technical Assistant", "Level-7 (₹44,900+)", "First-Class Engineering Diploma"],
+        ["Technician B", "Level-3 (₹21,700+)", "10th + ITI (NCVT)"]
+      ],
+      "note": "Written test evaluates core engineering fundamentals; interview carries strong qualifying weight (60% min)."
+    },
+    "iocl-ongc-ntpc-gate-executive-trainee": {
+      "heading": "Top Maharatna PSU Streams",
+      "headers": ["PSU", "Entry Grade", "Selection Basis"],
+      "rows": [
+        ["IOCL / BPCL / HPCL", "Officer / Engineer (E2)", "GATE Score + GD/GT + Interview"],
+        ["ONGC / GAIL / OIL", "AEE / Executive Trainee", "GATE Score + Interview"],
+        ["NTPC / PGCIL / BHEL", "Executive Trainee (E2)", "GATE Score + Interview"]
+      ],
+      "note": "Each PSU publishes its own separate application window after GATE registration opens."
+    },
+    "tnpsc-group-2-group-4-recruitment": {
+      "heading": "Group 2 vs Group 4 Comparison",
+      "headers": ["Exam", "Min Qualification", "Posts Covered"],
+      "rows": [
+        ["Group 2 / 2A", "Bachelor Degree", "Municipal Commissioner, Sub-Registrar, ASO, Revenue Asst"],
+        ["Group 4", "SSLC (10th Pass)", "VAO, Junior Assistant, Typist, Bill Collector"]
+      ],
+      "note": "Tamil Eligibility-cum-Scoring Test (Part A) is mandatory for all TNPSC candidates."
+    },
+    "mpsc-rajyaseva-combined-exam": {
+      "heading": "Maharashtra Services Snapshot",
+      "headers": ["Cadre", "Key Posts", "Language"],
+      "rows": [
+        ["Rajyaseva (Group A/B)", "Deputy Collector, DySP, Tahsildar, BDO", "Marathi + English"],
+        ["Combined Group B", "PSI, STI, ASO, Sub-Registrar", "Marathi + English"],
+        ["Combined Group C", "Clerk-Typist, Tax Assistant, Excise SI", "Marathi + English"]
+      ],
+      "note": "MPSC One-Time Profile creation is mandatory before applying to any advertisement."
+    },
+    "mppsc-state-service-exam": {
+      "heading": "MPPSC Stage Weightage",
+      "headers": ["Stage", "Marks", "Role"],
+      "rows": [
+        ["Prelims (GS + CSAT)", "400 (200+200)", "Screening only (CSAT qualifying)"],
+        ["Mains (6 Papers)", "1,400", "Core merit ranking"],
+        ["Interview", "185", "Combined with Mains (1,585 total)"]
+      ],
+      "note": "MP General Knowledge carries substantial weight across both Prelims GS Paper-I and Mains."
+    },
+    "rpsc-ras-rts-combined-exam": {
+      "heading": "RAS Exam Weightage",
+      "headers": ["Stage", "Marks", "Role"],
+      "rows": [
+        ["Prelims (Single Paper)", "200 (150 Qs)", "Qualifying (1/3 negative marking)"],
+        ["Mains (4 Descriptive Papers)", "800 (4×200)", "Core merit ranking"],
+        ["Personality Interview", "100", "Final merit out of 900"]
+      ],
+      "note": "One-Time Registration (OTR) fee on Rajasthan SSO portal applies once per lifetime."
+    },
+    "ssc-cgl-chsl-mts-result-portal": {
+      "heading": "Result Lists Published by SSC",
+      "headers": ["List Type", "What It Contains"],
+      "rows": [
+        ["List-1 (JSO / AAO)", "Specialised post shortlists (higher cut-off)"],
+        ["List-2 / List-3", "Common Tier-II / DEST / Final merit lists"],
+        ["Write-up PDF", "Category-wise cut-off marks & candidate counts"]
+      ],
+      "note": "Normalized scorecards open inside the candidate dashboard roughly 1–2 weeks after result PDF release."
+    },
+    "upsc-final-result-merit-list-portal": {
+      "heading": "How UPSC Publishes Results",
+      "headers": ["Release", "Format", "Portal"],
+      "rows": [
+        ["Written Result", "Roll-number & Name PDF", "upsc.gov.in"],
+        ["Final Merit List", "Rank-ordered recommendation list", "upsc.gov.in"],
+        ["Cut-Off & Marksheet", "Category cut-off PDF (after cycle)", "upsconline.nic.in"]
+      ],
+      "note": "Reserve list recommendations are issued later when candidates opt out or join higher services."
+    }
+  },
+  "exams": {
+    "ssc-cgl": {
+      "heading": "Tier-I & Tier-II Pattern Breakdown",
+      "headers": ["Tier / Section", "Questions", "Marks", "Duration"],
+      "rows": [
+        ["Tier-I (Quant, Reasoning, Eng, GA)", "100 (4×25)", "200", "60 min"],
+        ["Tier-II Sec-I (Maths + Reasoning)", "60 (30+30)", "180", "60 min"],
+        ["Tier-II Sec-II (English + GA)", "70 (45+25)", "210", "60 min"],
+        ["Computer Knowledge + DEST Typing", "20 Qs + 2000 key dep.", "60 (qualifying)", "15+15 min"]
+      ],
+      "note": "Negative marking: -0.50 in Tier-I, -1.00 in Tier-II Objective sections."
+    },
+    "ssc-chsl": {
+      "heading": "Tier-I & Tier-II Structure",
+      "headers": ["Stage", "Questions", "Marks", "Time"],
+      "rows": [
+        ["Tier-I CBT (4 Sections)", "100", "200", "60 min"],
+        ["Tier-II Module I & II", "135", "405", "135 min"],
+        ["Skill / Typing Test", "35 wpm Eng / 30 wpm Hin", "Qualifying", "10–15 min"]
+      ],
+      "note": "Final selection is determined strictly by Tier-II Session-I marks."
+    },
+    "ssc-mts": {
+      "heading": "Session-I vs Session-II Marking",
+      "headers": ["Session", "Subjects", "Questions / Marks", "Negative Marking"],
+      "rows": [
+        ["Session-I (Qualifying)", "Numerical + Reasoning", "40 Qs / 120 Marks", "None"],
+        ["Session-II (Merit)", "General Awareness + English", "50 Qs / 150 Marks", "-1 per wrong answer"]
+      ],
+      "note": "Havaldar candidates additionally clear PET (1600m walk in 15 min male / 1 km in 20 min female)."
+    },
+    "ssc-gd": {
+      "heading": "CBT Blueprint (80 Questions)",
+      "headers": ["Subject", "Questions", "Marks"],
+      "rows": [
+        ["General Intelligence & Reasoning", "20", "40"],
+        ["General Knowledge & Awareness", "20", "40"],
+        ["Elementary Mathematics", "20", "40"],
+        ["English / Hindi (choose one)", "20", "40"]
+      ],
+      "note": "Total duration 60 minutes; -0.25 negative marking per wrong answer (check active notice)."
+    },
+    "ssc-cpo": {
+      "heading": "Paper-I & Paper-II Scheme",
+      "headers": ["Stage", "Questions", "Marks", "Duration"],
+      "rows": [
+        ["Paper-I (GI, GK, Quant, English)", "200 (4×50)", "200", "120 min"],
+        ["PET / PST", "100m, 1.6km, jumps, shot put", "Qualifying", "Day event"],
+        ["Paper-II (English Comprehension)", "200", "200", "120 min"]
+      ],
+      "note": "Male candidates applying for Delhi Police SI must hold a valid LMV Driving Licence at PET/MST."
+    },
+    "ssc-je": {
+      "heading": "Paper-I & Paper-II Breakdown",
+      "headers": ["Paper", "Subjects", "Marks", "Duration"],
+      "rows": [
+        ["Paper-I CBT", "GI (50) + GA (50) + Engg Branch (100)", "200", "120 min"],
+        ["Paper-II CBT", "Core Civil / Mech / Electrical", "300 (100 Qs)", "120 min"]
+      ],
+      "note": "Paper-I deducts 0.25; Paper-II deducts 1 mark for each incorrect response."
+    },
+    "ssc-stenographer": {
+      "heading": "CBT & Shorthand Skill Test",
+      "headers": ["Component", "Details", "Marks / Speed"],
+      "rows": [
+        ["GI & Reasoning", "50 Questions", "50 Marks"],
+        ["General Awareness", "50 Questions", "50 Marks"],
+        ["English Language & Comp.", "100 Questions", "100 Marks"],
+        ["Skill Test (Transcription)", "Grade C / Grade D", "100 wpm / 80 wpm"]
+      ],
+      "note": "Duration: 120 minutes for 200 CBT questions (-0.25 negative marking)."
+    },
+    "upsc-cse": {
+      "heading": "Prelims, Mains & Interview Marks",
+      "headers": ["Stage", "Papers", "Marks", "Role"],
+      "rows": [
+        ["Prelims", "GS-I + CSAT (33% qual.)", "400 (200+200)", "Screening"],
+        ["Mains (Written)", "Essay + GS I–IV + 2 Optional + 2 Lang.", "1,750", "Merit"],
+        ["Personality Test", "Interview Board", "275", "Merit (Total 2,025)"]
+      ],
+      "note": "Qualifying Indian Language & English papers (300 marks each) are not counted in final rank."
+    },
+    "upsc-nda": {
+      "heading": "Written & SSB Allocation",
+      "headers": ["Paper", "Marks", "Duration"],
+      "rows": [
+        ["Mathematics", "300 (120 Qs)", "150 min"],
+        ["General Ability Test (Eng + GS)", "600 (150 Qs)", "150 min"],
+        ["SSB Interview & Tests", "900", "5 days"]
+      ],
+      "note": "Final merit combines Written (900) + SSB (900) = 1,800 marks."
+    },
+    "upsc-cds": {
+      "heading": "IMA/INA/AFA vs OTA Written Marks",
+      "headers": ["Academy", "Papers", "Written Total", "SSB Total"],
+      "rows": [
+        ["IMA / INA / AFA", "English + GK + Elementary Maths", "300 (3×100)", "300"],
+        ["OTA (Men & Women)", "English + GK", "200 (2×100)", "200"]
+      ],
+      "note": "Each objective paper runs 2 hours with 1/3 negative marking."
+    },
+    "rrb-ntpc": {
+      "heading": "CBT-1 & CBT-2 Structure",
+      "headers": ["Stage", "GA", "Maths", "Reasoning", "Total / Time"],
+      "rows": [
+        ["CBT-1 (Screening)", "40", "30", "30", "100 Qs / 90 min"],
+        ["CBT-2 (Merit)", "50", "35", "35", "120 Qs / 90 min"]
+      ],
+      "note": "1/3 mark deducted per wrong answer; CBAT/Typing test follows for specific posts."
+    },
+    "rrb-alp": {
+      "heading": "ALP 3-Stage Blueprint",
+      "headers": ["Stage", "Questions", "Duration", "Merit Weight"],
+      "rows": [
+        ["CBT-1", "75 Qs", "60 min", "Qualifying only"],
+        ["CBT-2 Part A", "100 Qs", "90 min", "70% of final merit"],
+        ["CBT-2 Part B (Trade)", "75 Qs", "60 min", "35% qualifying"],
+        ["CBAT (Psycho)", "5 Test Batteries", "~70 min", "30% of final merit"]
+      ],
+      "note": "Strict A-1 visual acuity medical standard is mandatory before appointment."
+    },
+    "rrb-group-d": {
+      "heading": "Level-1 CBT Distribution",
+      "headers": ["Section", "Questions", "Marks"],
+      "rows": [
+        ["General Science (NCERT 10th)", "25", "25"],
+        ["Mathematics", "25", "25"],
+        ["General Intelligence & Reasoning", "30", "30"],
+        ["General Awareness & Current Affairs", "20", "20"]
+      ],
+      "note": "Duration: 90 minutes, 1/3 negative marking, followed by PET (35 kg lift + 1000m run for males)."
+    },
+    "ibps-po": {
+      "heading": "Prelims, Mains & Interview",
+      "headers": ["Stage", "Questions", "Marks", "Time"],
+      "rows": [
+        ["Prelims (Eng, Quant, Reasoning)", "100", "100", "60 min (sectional)"],
+        ["Mains (Obj + Descriptive)", "155 + 2", "200 + 25", "180 + 30 min"],
+        ["Interview", "Panel", "100", "80:20 (Mains:Int)"]
+      ],
+      "note": "Sectional cut-offs apply in both IBPS PO Prelims and Mains."
+    },
+    "neet-ug": {
+      "heading": "NTA NEET UG Pattern (720 Marks)",
+      "headers": ["Subject", "Questions", "Marks"],
+      "rows": [
+        ["Physics", "45", "180"],
+        ["Chemistry", "45", "180"],
+        ["Biology (Botany + Zoology)", "90", "360"]
+      ],
+      "note": "Total 180 compulsory MCQs in 180 minutes (+4 correct, -1 incorrect; pen-paper OMR)."
+    }
+  },
+  "schemes": {
+    "pmmy-mudra-loan": {
+      "heading": "PMMY Loan Slabs & Collateral Rules",
+      "headers": ["Category", "Limit", "Collateral", "Ideal Applicant"],
+      "rows": [
+        ["Shishu", "Up to ₹50,000", "None", "Micro / first-time shop or vendor"],
+        ["Kishore", "₹50,001–₹5 Lakh", "None", "Active small business scaling"],
+        ["Tarun", "₹5–₹10 Lakh", "None", "Established MSME / unit"],
+        ["Tarun Plus", "₹10–₹20 Lakh", "None", "Repeat borrower (repaid Tarun cleanly)"]
+      ],
+      "note": "Apply via udyamimitra.in, jansamarth.in, or any scheduled commercial/RRB bank branch."
+    },
+    "pmegp-loan": {
+      "heading": "PMEGP Subsidy Matrix",
+      "headers": ["Category", "Urban Subsidy", "Rural Subsidy", "Own Contribution"],
+      "rows": [
+        ["General Category", "15%", "25%", "10%"],
+        ["Special (SC/ST/OBC/Women/NER/PwD)", "25%", "35%", "5%"]
+      ],
+      "note": "Max project cost: ₹50 lakh (manufacturing) and ₹20 lakh (service) via kviconline.gov.in."
+    },
+    "pm-vidyalaxmi-education-loan": {
+      "heading": "Key Education Loan Terms",
+      "headers": ["Feature", "Detail"],
+      "rows": [
+        ["Eligible Institutions", "Top 860 Quality Higher Education Institutions (QHEIs)"],
+        ["Collateral", "Collateral-free & guarantor-free"],
+        ["Credit Guarantee", "75% guarantee up to ₹7.5 lakh loan"],
+        ["Interest Subvention", "3% for family income up to ₹8 lakh (up to ₹10 lakh loan)"]
+      ],
+      "note": "Submit applications online via the unified pmvidyalaxmi.co.in portal."
+    },
+    "pmay-u-2": {
+      "heading": "PMAY-U 2.0 Four Verticals",
+      "headers": ["Vertical", "Target Group", "Support Type"],
+      "rows": [
+        ["BLC", "EWS with own land", "Up to ₹2.5 lakh construction aid"],
+        ["AHP", "Landless EWS", "Subsidised flats with public/private partners"],
+        ["ARH", "Urban migrants / workers", "Affordable rental housing"],
+        ["ISS", "EWS / LIG / MIG homebuyers", "4% interest subsidy on first ₹8 lakh loan"]
+      ],
+      "note": "Apply strictly on pmaymis.gov.in; beneficiary family must own no pucca house in India."
+    },
+    "pm-surya-ghar": {
+      "heading": "Central Rooftop Subsidy Slabs",
+      "headers": ["System Size", "Direct Subsidy (DBT)", "Typical Monthly Bill Saved"],
+      "rows": [
+        ["1 kW", "₹30,000", "Up to ~120 units"],
+        ["2 kW", "₹60,000", "Up to ~240 units"],
+        ["3 kW+", "₹78,000 (capped)", "300+ units"]
+      ],
+      "note": "Vendor must be DISCOM-empanelled on pmsuryaghar.gov.in to unlock central DBT subsidy."
+    },
+    "ayushman-vay-vandana": {
+      "heading": "Senior Citizen Health Cover",
+      "headers": ["Parameter", "Benefit"],
+      "rows": [
+        ["Age Group", "All Indian citizens aged 70+"],
+        ["Income Limit", "None (regardless of income or existing cover)"],
+        ["Annual Cover", "₹5 lakh per family/year (top-up if already under AB PM-JAY)"],
+        ["Registration", "beneficiary.nha.gov.in / Ayushman App"]
+      ],
+      "note": "Keep Aadhaar ready for instant eKYC card generation with zero enrolment fee."
+    },
+    "pm-vishwakarma": {
+      "heading": "Artisan Support Package",
+      "headers": ["Benefit", "Amount / Term"],
+      "rows": [
+        ["Toolkit Incentive", "₹15,000 e-voucher after skill verification"],
+        ["Skill Stipend", "₹500/day during basic/advanced training"],
+        ["Tranche-1 Loan", "Up to ₹1 lakh @ 5% fixed interest (18 months)"],
+        ["Tranche-2 Loan", "Up to ₹2 lakh @ 5% fixed interest (30 months)"]
+      ],
+      "note": "Covers 18 traditional trades (carpenter, tailor, blacksmith, mason, barber, goldsmith, etc.)."
+    },
+    "pm-kisan": {
+      "heading": "Installment Schedule & Helpline",
+      "headers": ["Detail", "Information"],
+      "rows": [
+        ["Annual Benefit", "₹6,000/year in 3 equal ₹2,000 DBT installments"],
+        ["Mandatory Steps", "eKYC + Land Seeding + Aadhaar-NPCI Bank Link"],
+        ["Official Helpline", "155261 / 011-24300606"],
+        ["Portal", "pmkisan.gov.in"]
+      ],
+      "note": "Institutional landholders and income-taxpayers are excluded under scheme guidelines."
+    },
+    "pm-svanidhi": {
+      "heading": "Street Vendor Working Capital Tranches",
+      "headers": ["Tranche", "Loan Amount", "Key Incentive"],
+      "rows": [
+        ["1st Loan", "Up to ₹10,000 (12 mo)", "7% annual interest subsidy"],
+        ["2nd Loan", "Up to ₹20,000 (18 mo)", "Unlocked after timely 1st repayment"],
+        ["3rd Loan", "Up to ₹50,000 (36 mo)", "Digital cashback up to ₹1,200/yr"]
+      ],
+      "note": "No collateral required; apply through pmsvanidhi.mohua.gov.in or urban local body."
+    },
+    "stand-up-india": {
+      "heading": "SC/ST & Women Enterprise Loan",
+      "headers": ["Parameter", "Rule"],
+      "rows": [
+        ["Loan Size", "₹10 lakh to ₹1 crore (composite term + WC)"],
+        ["Beneficiary", "At least 1 SC/ST & 1 Woman per bank branch"],
+        ["Project Type", "Greenfield manufacturing, service, trading, or agri-allied"],
+        ["Repayment", "Up to 7 years (max 18-month moratorium)"]
+      ],
+      "note": "Margin money requirement is generally 15% (can be converged with eligible subsidies)."
+    },
+    "kisan-credit-card": {
+      "heading": "KCC Interest Subvention Rates",
+      "headers": ["Feature", "Effective Rate / Limit"],
+      "rows": [
+        ["Standard Rate", "7% p.a. up to ₹3 lakh short-term crop loan"],
+        ["Prompt Repayment Incentive", "3% rebate → effective 4% p.a."],
+        ["Collateral-Free Limit", "Up to ₹2 lakh (revised RBI limit)"],
+        ["Validity", "5 years (annual review)"]
+      ],
+      "note": "Extends to animal husbandry, dairy, and fisheries farmers."
+    },
+    "pm-apy-pension": {
+      "heading": "Atal Pension Yojana Guaranteed Slabs",
+      "headers": ["Monthly Pension (Age 60)", "Entry Age", "Taxpayer Rule"],
+      "rows": [
+        ["₹1,000 / ₹2,000 / ₹3,000", "18–40 years", "Non-income-taxpayers only (since Oct 2022)"],
+        ["₹4,000 / ₹5,000", "18–40 years", "Same guaranteed payout to spouse on death"]
+      ],
+      "note": "Auto-debit from savings account; corpus returns to nominee after both subscribers."
+    },
+    "pmjjby-life": {
+      "heading": "PM Jeevan Jyoti Bima Snapshot",
+      "headers": ["Feature", "Detail"],
+      "rows": [
+        ["Annual Premium", "₹436/year (auto-debit)"],
+        ["Life Cover", "₹2 lakh (death from any cause)"],
+        ["Eligible Age", "18–50 years (renewable up to 55)"]
+      ],
+      "note": "30-day lien period applies from enrolment date (waived for accidental death)."
+    },
+    "pmsby-accident": {
+      "heading": "PM Suraksha Bima Snapshot",
+      "headers": ["Feature", "Detail"],
+      "rows": [
+        ["Annual Premium", "₹20/year (auto-debit)"],
+        ["Accidental Death / Total Disability", "₹2 lakh"],
+        ["Partial Permanent Disability", "₹1 lakh"],
+        ["Eligible Age", "18–70 years"]
+      ],
+      "note": "Renewable annually between May 25 and May 31 via any participating bank or post office."
+    },
+    "udyam-registration": {
+      "heading": "MSME Classification Limits (Udyam)",
+      "headers": ["Category", "Investment Cap", "Turnover Cap"],
+      "rows": [
+        ["Micro", "Up to ₹1 crore", "Up to ₹5 crore"],
+        ["Small", "Up to ₹10 crore", "Up to ₹50 crore"],
+        ["Medium", "Up to ₹50 crore", "Up to ₹250 crore"]
+      ],
+      "note": "Free, paperless, instant e-certificate exclusively at udyamregistration.gov.in."
+    }
+  }
+}
